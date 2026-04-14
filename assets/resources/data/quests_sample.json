@@ -1,0 +1,453 @@
+{
+  "quests": [
+    {
+      "id": "welcome_to_garden",
+      "title": "庭園へようこそ",
+      "description": "あなたの庭園管理の旅が始まります。基本を学びましょう。",
+      "questType": "tutorial",
+      "difficulty": "beginner",
+      "requirements": {
+        "playerLevel": 1
+      },
+      "objectives": [
+        {
+          "id": "plant_first_seed",
+          "description": "最初の種を植える",
+          "type": "plant_seed",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "water_plant",
+          "description": "植物に水をやる",
+          "type": "water_plant",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "harvest_crop",
+          "description": "作物を収穫する",
+          "type": "harvest",
+          "targetAmount": 1,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 50,
+        "coins": 100,
+        "items": [
+          { "id": "seed_pack", "amount": 5 }
+        ]
+      },
+      "nextQuest": "expanding_garden"
+    },
+    {
+      "id": "expanding_garden",
+      "title": "庭を広げよう",
+      "description": "庭のタイルを増やして、より多くの作物を育てられるようにしましょう。",
+      "questType": "main",
+      "difficulty": "beginner",
+      "requirements": {
+        "playerLevel": 2,
+        "completedQuests": ["welcome_to_garden"]
+      },
+      "objectives": [
+        {
+          "id": "unlock_tiles",
+          "description": "新しいタイルを3つ開放する",
+          "type": "unlock_tile",
+          "targetAmount": 3,
+          "currentAmount": 0
+        },
+        {
+          "id": "plant_variety",
+          "description": "3種類の異なる作物を植える",
+          "type": "plant_variety",
+          "targetAmount": 3,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 100,
+        "coins": 200,
+        "purificationPoints": 50,
+        "items": [
+          { "id": "fertilizer", "amount": 10 }
+        ]
+      },
+      "nextQuest": "first_purification"
+    },
+    {
+      "id": "first_purification",
+      "title": "最初の浄化",
+      "description": "浄化ポイントを集めて、庭園の汚染を取り除きましょう。",
+      "questType": "main",
+      "difficulty": "beginner",
+      "requirements": {
+        "playerLevel": 3,
+        "completedQuests": ["expanding_garden"]
+      },
+      "objectives": [
+        {
+          "id": "earn_pp",
+          "description": "浄化ポイントを100集める",
+          "type": "earn_purification",
+          "targetAmount": 100,
+          "currentAmount": 0
+        },
+        {
+          "id": "cleanse_tile",
+          "description": "汚染されたタイルを浄化する",
+          "type": "cleanse_tile",
+          "targetAmount": 5,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 150,
+        "coins": 300,
+        "divineEssence": 1,
+        "unlocks": ["purification_upgrade_1"]
+      },
+      "nextQuest": "meet_first_god"
+    },
+    {
+      "id": "meet_first_god",
+      "title": "神との出会い",
+      "description": "初めて神を庭に迎え、供物を捧げましょう。",
+      "questType": "main",
+      "difficulty": "intermediate",
+      "requirements": {
+        "playerLevel": 5,
+        "completedQuests": ["first_purification"]
+      },
+      "objectives": [
+        {
+          "id": "craft_offering",
+          "description": "供物を作る",
+          "type": "craft_offering",
+          "targetItem": "flower_crown",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "present_offering",
+          "description": "神に供物を捧げる",
+          "type": "present_offering",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "talk_to_god",
+          "description": "神と会話する",
+          "type": "dialogue",
+          "targetAmount": 1,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 300,
+        "coins": 500,
+        "divineEssence": 3,
+        "friendship": {
+          "godId": "mizuki",
+          "amount": 100
+        }
+      },
+      "nextQuest": "trial_of_fire"
+    },
+    {
+      "id": "moon_festival",
+      "title": "月見の宴",
+      "description": "満月の夜、月見団子を作って月の女神をおもてなししましょう。",
+      "questType": "side",
+      "difficulty": "intermediate",
+      "requirements": {
+        "playerLevel": 5,
+        "timeOfDay": "night",
+        "season": "autumn"
+      },
+      "objectives": [
+        {
+          "id": "gather_rice",
+          "description": "米を5つ集める",
+          "type": "collect_item",
+          "targetItem": "rice",
+          "targetAmount": 5,
+          "currentAmount": 0
+        },
+        {
+          "id": "craft_moon_dango",
+          "description": "月見団子を作る",
+          "type": "craft_offering",
+          "targetItem": "moon_dango",
+          "targetAmount": 1,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 200,
+        "divineEssence": 2,
+        "unlocks": ["moon_dango_recipe"],
+        "friendship": {
+          "godId": "shirogane",
+          "amount": 200
+        }
+      },
+      "repeatable": false
+    },
+    {
+      "id": "trial_of_fire",
+      "title": "炎の試練",
+      "description": "暁の出す試練に挑み、炎の力を証明しましょう。",
+      "questType": "challenge",
+      "difficulty": "hard",
+      "requirements": {
+        "playerLevel": 7,
+        "purificationPoints": 1000
+      },
+      "objectives": [
+        {
+          "id": "purify_high_pollution",
+          "description": "高汚染タイルを10個浄化する",
+          "type": "cleanse_tile",
+          "minPollutionLevel": 80,
+          "targetAmount": 10,
+          "currentAmount": 0
+        },
+        {
+          "id": "craft_fire_crystal",
+          "description": "炎の結晶を作る",
+          "type": "craft_offering",
+          "targetItem": "fire_crystal",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "present_to_akatsuki",
+          "description": "暁に炎の結晶を捧げる",
+          "type": "present_to_god",
+          "targetGod": "akatsuki",
+          "targetItem": "fire_crystal",
+          "targetAmount": 1,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 500,
+        "divineEssence": 10,
+        "unlocks": ["akatsuki_god", "fire_crystal_recipe"],
+        "friendship": {
+          "godId": "akatsuki",
+          "amount": 500
+        }
+      }
+    },
+    {
+      "id": "master_craftsman",
+      "title": "匠の技",
+      "description": "最高級の供物を作れる職人を目指しましょう。",
+      "questType": "progression",
+      "difficulty": "hard",
+      "requirements": {
+        "playerLevel": 15,
+        "totalCraftedOfferings": 50
+      },
+      "objectives": [
+        {
+          "id": "craft_rare_offerings",
+          "description": "レア以上の供物を10個作る",
+          "type": "craft_rarity",
+          "minRarity": "rare",
+          "targetAmount": 10,
+          "currentAmount": 0
+        },
+        {
+          "id": "craft_crystal_flower",
+          "description": "水晶の花を作る",
+          "type": "craft_offering",
+          "targetItem": "crystal_flower",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "max_crafting_queue",
+          "description": "同時に5つのクラフトを進行させる",
+          "type": "crafting_queue",
+          "targetAmount": 5,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 1000,
+        "divineEssence": 20,
+        "coins": 5000,
+        "unlocks": ["crystal_flower_recipe", "master_craftsman_title"],
+        "permanentBonus": {
+          "craftingSpeed": 20
+        }
+      }
+    },
+    {
+      "id": "garden_beautification",
+      "title": "美しき庭園",
+      "description": "装飾と植物で庭園を美しく飾りましょう。",
+      "questType": "side",
+      "difficulty": "easy",
+      "requirements": {
+        "playerLevel": 4
+      },
+      "objectives": [
+        {
+          "id": "place_decorations",
+          "description": "装飾品を5つ配置する",
+          "type": "place_decoration",
+          "targetAmount": 5,
+          "currentAmount": 0
+        },
+        {
+          "id": "plant_flowers",
+          "description": "花を10本植える",
+          "type": "plant_flower",
+          "targetAmount": 10,
+          "currentAmount": 0
+        },
+        {
+          "id": "beauty_rating",
+          "description": "庭園美化度を50にする",
+          "type": "garden_beauty",
+          "targetAmount": 50,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 150,
+        "coins": 400,
+        "items": [
+          { "id": "decorative_stone", "amount": 3 },
+          { "id": "rare_flower_seed", "amount": 5 }
+        ]
+      },
+      "repeatable": true,
+      "repeatCooldown": 86400
+    },
+    {
+      "id": "moon_pilgrimage",
+      "title": "月への巡礼",
+      "description": "すべての月の神々と友好を深め、月読の降臨を願いましょう。",
+      "questType": "legendary",
+      "difficulty": "mythical",
+      "requirements": {
+        "playerLevel": 20,
+        "completedQuests": ["meet_first_god", "moon_festival"],
+        "friendshipLevel": {
+          "shirogane": 10
+        }
+      },
+      "objectives": [
+        {
+          "id": "max_shirogane",
+          "description": "白銀との友好度を最大にする",
+          "type": "friendship_level",
+          "targetGod": "shirogane",
+          "targetAmount": 10,
+          "currentAmount": 0
+        },
+        {
+          "id": "craft_ancient_scroll",
+          "description": "古代の巻物を作る",
+          "type": "craft_offering",
+          "targetItem": "ancient_scroll",
+          "targetAmount": 1,
+          "currentAmount": 0
+        },
+        {
+          "id": "divine_essence_collection",
+          "description": "神性エッセンスを100集める",
+          "type": "collect_resource",
+          "targetItem": "divine_essence",
+          "targetAmount": 100,
+          "currentAmount": 0
+        },
+        {
+          "id": "full_moon_night",
+          "description": "満月の夜に供物を捧げる",
+          "type": "special_event",
+          "requiresFullMoon": true,
+          "requiresNight": true,
+          "targetAmount": 1,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 5000,
+        "divineEssence": 100,
+        "coins": 10000,
+        "unlocks": ["tsukuyomi_god", "lunar_blessing", "time_manipulation"],
+        "specialReward": "Tsukuyomi's Divine Protection"
+      }
+    },
+    {
+      "id": "daily_harvest",
+      "title": "日々の収穫",
+      "description": "毎日の収穫を欠かさず行いましょう。",
+      "questType": "daily",
+      "difficulty": "beginner",
+      "requirements": {
+        "playerLevel": 1
+      },
+      "objectives": [
+        {
+          "id": "harvest_crops",
+          "description": "作物を10個収穫する",
+          "type": "harvest",
+          "targetAmount": 10,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 50,
+        "coins": 100,
+        "items": [
+          { "id": "random_seed", "amount": 3 }
+        ]
+      },
+      "repeatable": true,
+      "repeatCooldown": 86400
+    },
+    {
+      "id": "weekly_purification",
+      "title": "週間浄化目標",
+      "description": "今週の浄化ノルマを達成しましょう。",
+      "questType": "weekly",
+      "difficulty": "intermediate",
+      "requirements": {
+        "playerLevel": 5
+      },
+      "objectives": [
+        {
+          "id": "earn_weekly_pp",
+          "description": "浄化ポイントを1000集める",
+          "type": "earn_purification",
+          "targetAmount": 1000,
+          "currentAmount": 0
+        },
+        {
+          "id": "cleanse_weekly_tiles",
+          "description": "タイルを50個浄化する",
+          "type": "cleanse_tile",
+          "targetAmount": 50,
+          "currentAmount": 0
+        }
+      ],
+      "rewards": {
+        "experience": 500,
+        "coins": 1000,
+        "divineEssence": 5,
+        "purificationPoints": 500
+      },
+      "repeatable": true,
+      "repeatCooldown": 604800
+    }
+  ]
+}

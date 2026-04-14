@@ -1,0 +1,343 @@
+{
+  "fish": [
+    {
+      "id": "koi_common",
+      "name": "錦鯉（普通）",
+      "nameEn": "Common Koi",
+      "description": "美しい色合いの鯉。庭園の池によく見られる。",
+      "rarity": "common",
+      "category": "fish",
+      "size": "medium",
+      "sellPrice": 50,
+      "shadowSize": "medium",
+      "availability": {
+        "seasons": ["spring", "summer", "autumn"],
+        "timeOfDay": ["morning", "day", "evening"],
+        "weather": ["clear", "rain"]
+      },
+      "catchDifficulty": 1,
+      "spawnChance": 0.35,
+      "habitat": "pond",
+      "museumDescription": "日本の庭園で愛されてきた観賞魚。様々な色彩パターンがある。"
+    },
+    {
+      "id": "golden_koi",
+      "name": "黄金鯉",
+      "nameEn": "Golden Koi",
+      "description": "まばゆい金色に輝く幸運の鯉。",
+      "rarity": "rare",
+      "category": "fish",
+      "size": "large",
+      "sellPrice": 500,
+      "shadowSize": "large",
+      "availability": {
+        "seasons": ["summer"],
+        "timeOfDay": ["day"],
+        "weather": ["clear"]
+      },
+      "catchDifficulty": 4,
+      "spawnChance": 0.05,
+      "habitat": "pond",
+      "museumDescription": "極めて珍しい金色の鯉。幸運と繁栄の象徴とされる。",
+      "specialEffect": "luck_boost"
+    },
+    {
+      "id": "carp",
+      "name": "鯉",
+      "nameEn": "Carp",
+      "description": "ごく普通の鯉。",
+      "rarity": "common",
+      "category": "fish",
+      "size": "medium",
+      "sellPrice": 30,
+      "shadowSize": "medium",
+      "availability": {
+        "seasons": ["spring", "summer", "autumn", "winter"],
+        "timeOfDay": ["morning", "day", "evening"],
+        "weather": ["clear", "rain", "cloudy"]
+      },
+      "catchDifficulty": 1,
+      "spawnChance": 0.40,
+      "habitat": "river",
+      "museumDescription": "最も一般的な淡水魚の一つ。力強い泳ぎが特徴。"
+    },
+    {
+      "id": "rainbow_trout",
+      "name": "ニジマス",
+      "nameEn": "Rainbow Trout",
+      "description": "虹色に輝く美しいマス。",
+      "rarity": "uncommon",
+      "category": "fish",
+      "size": "medium",
+      "sellPrice": 150,
+      "shadowSize": "medium",
+      "availability": {
+        "seasons": ["spring", "autumn"],
+        "timeOfDay": ["morning", "evening"],
+        "weather": ["clear", "cloudy"]
+      },
+      "catchDifficulty": 3,
+      "spawnChance": 0.15,
+      "habitat": "river",
+      "museumDescription": "側面に虹色の帯を持つ美しいマス。清流に生息する。"
+    },
+    {
+      "id": "moonfish",
+      "name": "月魚",
+      "nameEn": "Moonfish",
+      "description": "月光を浴びて輝く神秘的な魚。",
+      "rarity": "legendary",
+      "category": "fish",
+      "size": "small",
+      "sellPrice": 2000,
+      "shadowSize": "small",
+      "availability": {
+        "seasons": ["autumn"],
+        "timeOfDay": ["night"],
+        "weather": ["clear"],
+        "requiresFullMoon": true
+      },
+      "catchDifficulty": 5,
+      "spawnChance": 0.01,
+      "habitat": "pond",
+      "museumDescription": "満月の夜にのみ姿を現す伝説の魚。月の女神の使いと言われる。",
+      "specialEffect": "divine_essence_boost",
+      "godPreference": ["shirogane", "tsukuyomi"]
+    },
+    {
+      "id": "catfish",
+      "name": "ナマズ",
+      "nameEn": "Catfish",
+      "description": "大きなひげを持つ底生魚。",
+      "rarity": "common",
+      "category": "fish",
+      "size": "large",
+      "sellPrice": 80,
+      "shadowSize": "large",
+      "availability": {
+        "seasons": ["summer", "autumn"],
+        "timeOfDay": ["evening", "night"],
+        "weather": ["rain", "cloudy"]
+      },
+      "catchDifficulty": 2,
+      "spawnChance": 0.20,
+      "habitat": "river",
+      "museumDescription": "夜行性の底生魚。長いひげで獲物を探す。"
+    },
+    {
+      "id": "cherry_salmon",
+      "name": "桜鱒",
+      "nameEn": "Cherry Salmon",
+      "description": "桜の季節に現れる美しい鱒。",
+      "rarity": "rare",
+      "category": "fish",
+      "size": "large",
+      "sellPrice": 600,
+      "shadowSize": "large",
+      "availability": {
+        "seasons": ["spring"],
+        "timeOfDay": ["morning", "day"],
+        "weather": ["clear"]
+      },
+      "catchDifficulty": 4,
+      "spawnChance": 0.08,
+      "habitat": "river",
+      "museumDescription": "春の清流を遡上する美しい鱒。桜色の体が特徴。"
+    }
+  ],
+  "bugs": [
+    {
+      "id": "butterfly_common",
+      "name": "モンシロチョウ",
+      "nameEn": "Common Butterfly",
+      "description": "よく見かける白い蝶。",
+      "rarity": "common",
+      "category": "bug",
+      "size": "small",
+      "sellPrice": 20,
+      "availability": {
+        "seasons": ["spring", "summer"],
+        "timeOfDay": ["morning", "day"],
+        "weather": ["clear"]
+      },
+      "catchDifficulty": 1,
+      "spawnChance": 0.45,
+      "habitat": "flower_field",
+      "behavior": "flying",
+      "museumDescription": "最も一般的な蝶の一つ。花畑でよく見られる。"
+    },
+    {
+      "id": "firefly",
+      "name": "ホタル",
+      "nameEn": "Firefly",
+      "description": "夏の夜に光る幻想的な虫。",
+      "rarity": "uncommon",
+      "category": "bug",
+      "size": "tiny",
+      "sellPrice": 200,
+      "availability": {
+        "seasons": ["summer"],
+        "timeOfDay": ["night"],
+        "weather": ["clear"]
+      },
+      "catchDifficulty": 2,
+      "spawnChance": 0.15,
+      "habitat": "water_edge",
+      "behavior": "glowing",
+      "museumDescription": "夏の夜を彩る光の虫。清流のそばに生息する。",
+      "specialEffect": "light_source"
+    },
+    {
+      "id": "dragonfly",
+      "name": "オニヤンマ",
+      "nameEn": "Dragonfly",
+      "description": "大型で力強いトンボ。",
+      "rarity": "uncommon",
+      "category": "bug",
+      "size": "medium",
+      "sellPrice": 120,
+      "availability": {
+        "seasons": ["summer", "autumn"],
+        "timeOfDay": ["day", "evening"],
+        "weather": ["clear", "cloudy"]
+      },
+      "catchDifficulty": 3,
+      "spawnChance": 0.12,
+      "habitat": "pond",
+      "behavior": "fast_flying",
+      "museumDescription": "日本最大級のトンボ。縄張り意識が強い。"
+    },
+    {
+      "id": "cicada",
+      "name": "ミンミンゼミ",
+      "nameEn": "Cicada",
+      "description": "夏を代表する鳴く虫。",
+      "rarity": "common",
+      "category": "bug",
+      "size": "medium",
+      "sellPrice": 40,
+      "availability": {
+        "seasons": ["summer"],
+        "timeOfDay": ["day"],
+        "weather": ["clear", "hot"]
+      },
+      "catchDifficulty": 2,
+      "spawnChance": 0.30,
+      "habitat": "tree",
+      "behavior": "clinging",
+      "museumDescription": "夏の日差しの中で大きな声で鳴く。樹液を吸う。"
+    },
+    {
+      "id": "rainbow_stag_beetle",
+      "name": "虹色クワガタ",
+      "nameEn": "Rainbow Stag Beetle",
+      "description": "虹色に輝く珍しいクワガタ。",
+      "rarity": "legendary",
+      "category": "bug",
+      "size": "large",
+      "sellPrice": 3000,
+      "availability": {
+        "seasons": ["summer"],
+        "timeOfDay": ["night"],
+        "weather": ["clear"],
+        "requiresSpecialTree": true
+      },
+      "catchDifficulty": 5,
+      "spawnChance": 0.02,
+      "habitat": "sacred_tree",
+      "behavior": "aggressive",
+      "museumDescription": "伝説の虹色に輝くクワガタ。神聖な木にのみ現れる。",
+      "specialEffect": "divine_essence_boost",
+      "godPreference": ["mizuki"]
+    },
+    {
+      "id": "ladybug",
+      "name": "テントウムシ",
+      "nameEn": "Ladybug",
+      "description": "赤くて小さな可愛い虫。",
+      "rarity": "common",
+      "category": "bug",
+      "size": "tiny",
+      "sellPrice": 15,
+      "availability": {
+        "seasons": ["spring", "summer", "autumn"],
+        "timeOfDay": ["morning", "day"],
+        "weather": ["clear", "cloudy"]
+      },
+      "catchDifficulty": 1,
+      "spawnChance": 0.35,
+      "habitat": "plant",
+      "behavior": "crawling",
+      "museumDescription": "幸運のシンボル。アブラムシを食べる益虫。"
+    },
+    {
+      "id": "winter_moth",
+      "name": "雪蛾",
+      "nameEn": "Winter Moth",
+      "description": "雪の降る夜に現れる白い蛾。",
+      "rarity": "rare",
+      "category": "bug",
+      "size": "small",
+      "sellPrice": 400,
+      "availability": {
+        "seasons": ["winter"],
+        "timeOfDay": ["night"],
+        "weather": ["snow"]
+      },
+      "catchDifficulty": 3,
+      "spawnChance": 0.10,
+      "habitat": "anywhere",
+      "behavior": "slow_flying",
+      "museumDescription": "冬の夜にのみ現れる神秘的な白い蛾。雪の精の化身とも。"
+    },
+    {
+      "id": "autumn_cricket",
+      "name": "スズムシ",
+      "nameEn": "Autumn Cricket",
+      "description": "秋の夜に美しい音色で鳴く。",
+      "rarity": "uncommon",
+      "category": "bug",
+      "size": "small",
+      "sellPrice": 100,
+      "availability": {
+        "seasons": ["autumn"],
+        "timeOfDay": ["evening", "night"],
+        "weather": ["clear", "cloudy"]
+      },
+      "catchDifficulty": 2,
+      "spawnChance": 0.20,
+      "habitat": "grass",
+      "behavior": "hiding",
+      "museumDescription": "秋の夜長を彩る美しい鳴き声。古来より愛でられてきた。"
+    },
+    {
+      "id": "spirit_butterfly",
+      "name": "精霊蝶",
+      "nameEn": "Spirit Butterfly",
+      "description": "神聖な光を放つ蝶。神々の使いと言われる。",
+      "rarity": "mythical",
+      "category": "bug",
+      "size": "medium",
+      "sellPrice": 5000,
+      "availability": {
+        "seasons": ["spring"],
+        "timeOfDay": ["dawn"],
+        "weather": ["clear"],
+        "requiresHighPurity": true
+      },
+      "catchDifficulty": 5,
+      "spawnChance": 0.005,
+      "habitat": "sacred_garden",
+      "behavior": "graceful_flying",
+      "museumDescription": "極めて希少な神聖な蝶。庭園の浄化度が最高に達した時のみ現れる。",
+      "specialEffect": "purification_boost",
+      "godPreference": ["shirogane", "tsukuyomi", "mizuki"],
+      "cannotSell": true,
+      "uniqueReward": {
+        "type": "blessing",
+        "id": "spirit_blessing",
+        "description": "永続的に浄化ポイント生成 +10%"
+      }
+    }
+  ]
+}
