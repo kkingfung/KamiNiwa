@@ -1,0 +1,296 @@
+{
+  "offerings": [
+    {
+      "id": "moon_dango",
+      "name": "月見団子",
+      "nameEn": "Moon Dango",
+      "description": "月を見ながら食べる伝統的な団子。白銀の好物。",
+      "rarity": "rare",
+      "category": "food",
+      "baseValue": 500,
+      "preferredGods": ["shirogane", "tsukuyomi"],
+      "friendshipBonus": 15,
+      "craftingRecipe": {
+        "craftTime": 300,
+        "resources": [
+          { "resourceId": "rice", "amount": 5 },
+          { "resourceId": "sugar", "amount": 3 },
+          { "resourceId": "moonstone_powder", "amount": 1 }
+        ],
+        "requiredLevel": 5,
+        "unlockQuest": "moon_festival"
+      },
+      "effects": {
+        "purificationBonus": 10,
+        "duration": 3600
+      }
+    },
+    {
+      "id": "flower_crown",
+      "name": "花冠",
+      "nameEn": "Flower Crown",
+      "description": "季節の花で編んだ美しい冠。瑞樹が喜ぶ。",
+      "rarity": "common",
+      "category": "decoration",
+      "baseValue": 150,
+      "preferredGods": ["mizuki"],
+      "friendshipBonus": 10,
+      "craftingRecipe": {
+        "craftTime": 120,
+        "resources": [
+          { "resourceId": "wildflower", "amount": 10 },
+          { "resourceId": "vine", "amount": 3 }
+        ],
+        "requiredLevel": 2
+      },
+      "effects": {
+        "gardenBeauty": 5
+      }
+    },
+    {
+      "id": "fire_crystal",
+      "name": "炎の結晶",
+      "nameEn": "Fire Crystal",
+      "description": "純粋な炎のエネルギーを閉じ込めた結晶。暁の力の源。",
+      "rarity": "epic",
+      "category": "material",
+      "baseValue": 800,
+      "preferredGods": ["akatsuki"],
+      "friendshipBonus": 20,
+      "craftingRecipe": {
+        "craftTime": 600,
+        "resources": [
+          { "resourceId": "ruby", "amount": 1 },
+          { "resourceId": "flame_essence", "amount": 5 },
+          { "resourceId": "coal", "amount": 10 }
+        ],
+        "requiredLevel": 10,
+        "unlockQuest": "forge_master"
+      },
+      "effects": {
+        "purificationPower": 50,
+        "duration": 7200
+      }
+    },
+    {
+      "id": "herbal_tea",
+      "name": "薬草茶",
+      "nameEn": "Herbal Tea",
+      "description": "庭で採れた薬草で淹れた健康的なお茶。",
+      "rarity": "common",
+      "category": "food",
+      "baseValue": 80,
+      "preferredGods": ["mizuki", "shirogane"],
+      "friendshipBonus": 5,
+      "craftingRecipe": {
+        "craftTime": 60,
+        "resources": [
+          { "resourceId": "medicinal_herb", "amount": 3 },
+          { "resourceId": "water", "amount": 1 }
+        ],
+        "requiredLevel": 1
+      },
+      "effects": {
+        "healing": 20
+      }
+    },
+    {
+      "id": "silver_sake",
+      "name": "銀の酒",
+      "nameEn": "Silver Sake",
+      "description": "月光で醸造された特別な日本酒。神々の好む味。",
+      "rarity": "rare",
+      "category": "drink",
+      "baseValue": 600,
+      "preferredGods": ["shirogane", "tsukuyomi"],
+      "friendshipBonus": 18,
+      "craftingRecipe": {
+        "craftTime": 1800,
+        "resources": [
+          { "resourceId": "rice", "amount": 10 },
+          { "resourceId": "pure_water", "amount": 5 },
+          { "resourceId": "moonstone_powder", "amount": 2 }
+        ],
+        "requiredLevel": 8,
+        "requiresNight": true
+      },
+      "effects": {
+        "divineEssence": 5,
+        "duration": 3600
+      }
+    },
+    {
+      "id": "candy_assortment",
+      "name": "飴の詰め合わせ",
+      "nameEn": "Candy Assortment",
+      "description": "カラフルで甘い飴のセット。ちびっこ精霊の大好物。",
+      "rarity": "common",
+      "category": "food",
+      "baseValue": 50,
+      "preferredGods": ["chibi_spirit"],
+      "friendshipBonus": 12,
+      "craftingRecipe": {
+        "craftTime": 90,
+        "resources": [
+          { "resourceId": "sugar", "amount": 5 },
+          { "resourceId": "fruit_juice", "amount": 3 },
+          { "resourceId": "colorful_petals", "amount": 2 }
+        ],
+        "requiredLevel": 3
+      },
+      "effects": {
+        "happiness": 10
+      }
+    },
+    {
+      "id": "spicy_ramen",
+      "name": "激辛ラーメン",
+      "nameEn": "Spicy Ramen",
+      "description": "唐辛子たっぷりの超激辛ラーメン。暁が愛する味。",
+      "rarity": "uncommon",
+      "category": "food",
+      "baseValue": 200,
+      "preferredGods": ["akatsuki"],
+      "friendshipBonus": 15,
+      "craftingRecipe": {
+        "craftTime": 180,
+        "resources": [
+          { "resourceId": "noodles", "amount": 1 },
+          { "resourceId": "spicy_pepper", "amount": 10 },
+          { "resourceId": "bone_broth", "amount": 1 }
+        ],
+        "requiredLevel": 4
+      },
+      "effects": {
+        "energy": 30,
+        "duration": 1800
+      }
+    },
+    {
+      "id": "crystal_flower",
+      "name": "水晶の花",
+      "nameEn": "Crystal Flower",
+      "description": "永遠に枯れない美しい水晶の花。高位の神々への供物。",
+      "rarity": "legendary",
+      "category": "decoration",
+      "baseValue": 1500,
+      "preferredGods": ["shirogane", "tsukuyomi"],
+      "friendshipBonus": 30,
+      "craftingRecipe": {
+        "craftTime": 1200,
+        "resources": [
+          { "resourceId": "crystal", "amount": 5 },
+          { "resourceId": "rare_flower", "amount": 1 },
+          { "resourceId": "divine_essence", "amount": 3 }
+        ],
+        "requiredLevel": 15,
+        "unlockQuest": "master_craftsman"
+      },
+      "effects": {
+        "gardenBeauty": 20,
+        "purificationBonus": 15,
+        "permanent": true
+      }
+    },
+    {
+      "id": "fresh_fruit_basket",
+      "name": "新鮮なフルーツバスケット",
+      "nameEn": "Fresh Fruit Basket",
+      "description": "庭で採れたばかりの新鮮なフルーツの盛り合わせ。",
+      "rarity": "common",
+      "category": "food",
+      "baseValue": 120,
+      "preferredGods": ["mizuki"],
+      "friendshipBonus": 8,
+      "craftingRecipe": {
+        "craftTime": 30,
+        "resources": [
+          { "resourceId": "apple", "amount": 3 },
+          { "resourceId": "peach", "amount": 2 },
+          { "resourceId": "berries", "amount": 5 }
+        ],
+        "requiredLevel": 1
+      },
+      "effects": {
+        "health": 15
+      }
+    },
+    {
+      "id": "ancient_scroll",
+      "name": "古代の巻物",
+      "nameEn": "Ancient Scroll",
+      "description": "失われた知識が記された貴重な巻物。月読への最高の供物。",
+      "rarity": "mythical",
+      "category": "treasure",
+      "baseValue": 3000,
+      "preferredGods": ["tsukuyomi"],
+      "friendshipBonus": 50,
+      "craftingRecipe": {
+        "craftTime": 3600,
+        "resources": [
+          { "resourceId": "ancient_paper", "amount": 1 },
+          { "resourceId": "sacred_ink", "amount": 1 },
+          { "resourceId": "divine_essence", "amount": 10 },
+          { "resourceId": "moonstone", "amount": 3 }
+        ],
+        "requiredLevel": 20,
+        "unlockQuest": "secrets_of_ancients",
+        "requiresNight": true
+      },
+      "effects": {
+        "wisdom": 100,
+        "divineEssence": 20,
+        "permanent": true
+      }
+    },
+    {
+      "id": "rainbow_toy",
+      "name": "虹色のおもちゃ",
+      "nameEn": "Rainbow Toy",
+      "description": "キラキラ光る楽しいおもちゃ。子供の精霊が大喜び。",
+      "rarity": "uncommon",
+      "category": "toy",
+      "baseValue": 100,
+      "preferredGods": ["chibi_spirit"],
+      "friendshipBonus": 10,
+      "craftingRecipe": {
+        "craftTime": 150,
+        "resources": [
+          { "resourceId": "wood", "amount": 3 },
+          { "resourceId": "colorful_paint", "amount": 5 },
+          { "resourceId": "bells", "amount": 2 }
+        ],
+        "requiredLevel": 3
+      },
+      "effects": {
+        "joy": 20
+      }
+    },
+    {
+      "id": "divine_sake",
+      "name": "神酒",
+      "nameEn": "Divine Sake",
+      "description": "最高級の神聖な日本酒。最高位の神々のみが飲む。",
+      "rarity": "legendary",
+      "category": "drink",
+      "baseValue": 2000,
+      "preferredGods": ["tsukuyomi"],
+      "friendshipBonus": 40,
+      "craftingRecipe": {
+        "craftTime": 7200,
+        "resources": [
+          { "resourceId": "sacred_rice", "amount": 20 },
+          { "resourceId": "spring_water", "amount": 10 },
+          { "resourceId": "divine_essence", "amount": 5 }
+        ],
+        "requiredLevel": 18,
+        "requiresSpecialEvent": "harvest_festival"
+      },
+      "effects": {
+        "divineEssence": 15,
+        "allStats": 10,
+        "duration": 10800
+      }
+    }
+  ]
+}

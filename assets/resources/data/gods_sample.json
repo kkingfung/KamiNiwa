@@ -1,0 +1,343 @@
+{
+  "gods": [
+    {
+      "id": "shirogane",
+      "name": "白銀（しろがね）",
+      "nameEn": "Shirogane",
+      "title": "月の守護神",
+      "description": "静かな夜を司る月の女神。銀色の髪と優雅な振る舞いが特徴。",
+      "rarity": "legendary",
+      "element": "water",
+      "personality": "calm",
+      "favoriteSeasons": ["autumn", "winter"],
+      "favoriteWeather": ["clear", "snow"],
+      "favoriteOfferings": ["moon_dango", "silver_sake", "crystal_flower"],
+      "dislikedOfferings": ["spicy_food", "loud_bells"],
+      "baseVisitChance": 0.05,
+      "visitDurationMinutes": 180,
+      "unlockConditions": {
+        "playerLevel": 10,
+        "requiredFriendship": {
+          "mizuki": 5
+        },
+        "requiredOfferings": ["moon_dango"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "moonstone",
+            "amount": 1
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "recipe",
+            "id": "moon_dango_recipe"
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "decoration",
+            "id": "moon_lantern"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "lunar_blessing",
+            "description": "夜間の浄化ポイント生成 +50%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "美しい月夜ですね…",
+          "また会えて嬉しいです",
+          "あなたの庭は心が安らぎます"
+        ],
+        "offering_liked": [
+          "まあ、これは私の好物…ありがとう",
+          "素晴らしい供物ですね",
+          "あなたの心遣いに感謝します"
+        ],
+        "offering_disliked": [
+          "これは…少し苦手かもしれません",
+          "お気持ちだけ受け取ります"
+        ],
+        "farewell": [
+          "また月夜にお会いしましょう",
+          "良き夢を",
+          "さようなら…"
+        ]
+      }
+    },
+    {
+      "id": "mizuki",
+      "name": "瑞樹（みずき）",
+      "nameEn": "Mizuki",
+      "title": "森の精霊",
+      "description": "若々しい森の守り神。植物の成長を促し、自然と調和する。",
+      "rarity": "rare",
+      "element": "nature",
+      "personality": "cheerful",
+      "favoriteSeasons": ["spring", "summer"],
+      "favoriteWeather": ["rain", "clear"],
+      "favoriteOfferings": ["fresh_fruit", "flower_crown", "herbal_tea"],
+      "dislikedOfferings": ["meat", "fire_offerings"],
+      "baseVisitChance": 0.15,
+      "visitDurationMinutes": 120,
+      "unlockConditions": {
+        "playerLevel": 3,
+        "gardenPurity": 50
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "item",
+            "id": "rare_seed",
+            "amount": 3
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "plant_growth_boost",
+            "description": "植物の成長速度 +20%"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "decoration",
+            "id": "spirit_tree"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "やあ！今日も良い天気だね！",
+          "あなたの庭、すごく綺麗！",
+          "植物たちが喜んでるよ"
+        ],
+        "offering_liked": [
+          "わあ、大好き！ありがとう！",
+          "これ最高だよ！",
+          "嬉しいな〜"
+        ],
+        "offering_disliked": [
+          "う〜ん、これはちょっと…",
+          "ごめん、これは苦手なんだ"
+        ],
+        "farewell": [
+          "また来るね！",
+          "じゃあね〜！",
+          "楽しかった！"
+        ]
+      }
+    },
+    {
+      "id": "akatsuki",
+      "name": "暁（あかつき）",
+      "nameEn": "Akatsuki",
+      "title": "炎の番人",
+      "description": "情熱的な火の神。浄化の炎を司り、邪気を焼き払う。",
+      "rarity": "epic",
+      "element": "fire",
+      "personality": "passionate",
+      "favoriteSeasons": ["summer"],
+      "favoriteWeather": ["clear", "hot"],
+      "favoriteOfferings": ["spicy_food", "fire_crystal", "red_flowers"],
+      "dislikedOfferings": ["ice_offerings", "cold_sake"],
+      "baseVisitChance": 0.08,
+      "visitDurationMinutes": 90,
+      "unlockConditions": {
+        "playerLevel": 7,
+        "purificationPoints": 5000,
+        "completedQuests": ["trial_of_fire"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "flame_essence",
+            "amount": 5
+          }
+        },
+        {
+          "level": 6,
+          "reward": {
+            "type": "ability",
+            "id": "purification_boost",
+            "description": "浄化ポイント生成 +30%"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "transformation",
+            "id": "flame_form",
+            "description": "炎の姿に変身可能"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "燃え上がれ！",
+          "今日も熱く行こうぜ！",
+          "いい気合だな！"
+        ],
+        "offering_liked": [
+          "これだよこれ！最高だ！",
+          "俺の魂が燃える！",
+          "気に入ったぜ！"
+        ],
+        "offering_disliked": [
+          "冷たすぎるな…",
+          "もっと熱いものが好みだ"
+        ],
+        "farewell": [
+          "また会おう！",
+          "熱く生きろよ！",
+          "じゃあな！"
+        ]
+      }
+    },
+    {
+      "id": "chibi_spirit",
+      "name": "ちびっこ精霊",
+      "nameEn": "Chibi Spirit",
+      "title": "いたずら好きの子守神",
+      "description": "小さくてかわいい精霊。好奇心旺盛でいたずら好き。",
+      "rarity": "common",
+      "element": "none",
+      "personality": "playful",
+      "favoriteSeasons": ["spring", "summer", "autumn", "winter"],
+      "favoriteWeather": ["clear", "rain", "snow"],
+      "favoriteOfferings": ["candy", "toys", "colorful_items"],
+      "dislikedOfferings": ["bitter_food", "serious_offerings"],
+      "baseVisitChance": 0.30,
+      "visitDurationMinutes": 60,
+      "unlockConditions": {
+        "playerLevel": 1
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "coins",
+            "amount": 100
+          }
+        },
+        {
+          "level": 4,
+          "reward": {
+            "type": "item",
+            "id": "random_treasure",
+            "amount": 1
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "pet",
+            "id": "mini_spirit"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "やっほー！",
+          "遊ぼ遊ぼ！",
+          "何してるの〜？"
+        ],
+        "offering_liked": [
+          "わーい！すごーい！",
+          "だいすき！",
+          "えへへ〜"
+        ],
+        "offering_disliked": [
+          "えー、これやだー",
+          "おいしくなーい"
+        ],
+        "farewell": [
+          "ばいばーい！",
+          "またねー！",
+          "たのしかったー！"
+        ]
+      }
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "月読（つくよみ）",
+      "nameEn": "Tsukuyomi",
+      "title": "夜の統治者",
+      "description": "古の月神。時の流れと運命を司る最高位の神。",
+      "rarity": "mythical",
+      "element": "cosmic",
+      "personality": "mysterious",
+      "favoriteSeasons": ["autumn"],
+      "favoriteWeather": ["clear"],
+      "favoriteOfferings": ["moon_dango", "divine_sake", "ancient_scroll"],
+      "dislikedOfferings": ["common_items"],
+      "baseVisitChance": 0.01,
+      "visitDurationMinutes": 240,
+      "unlockConditions": {
+        "playerLevel": 20,
+        "requiredFriendship": {
+          "shirogane": 10,
+          "mizuki": 10,
+          "akatsuki": 10
+        },
+        "divineEssence": 100,
+        "completedQuests": ["moon_pilgrimage"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 5,
+          "reward": {
+            "type": "blessing",
+            "id": "time_manipulation",
+            "description": "時間経過速度を調整可能"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "ultimate",
+            "id": "lunar_domain",
+            "description": "庭全体を月の領域に変化させる"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "久しいな、庭守よ…",
+          "時は流れ、また巡り会う",
+          "運命に導かれて参った"
+        ],
+        "offering_liked": [
+          "見事な供物だ",
+          "汝の誠意、確かに受け取った",
+          "古き者も満足しておる"
+        ],
+        "offering_disliked": [
+          "…物足りぬな",
+          "もう少し心を込めよ"
+        ],
+        "farewell": [
+          "また月の下で会おう",
+          "時は待ってくれぬぞ",
+          "さらばだ"
+        ]
+      }
+    }
+  ]
+}
