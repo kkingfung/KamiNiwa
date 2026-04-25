@@ -1,0 +1,89 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Shop.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="ShopWindow" class="shop-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="shop-header row space-between">
+                <ui:VisualElement name="MerchantInfo" class="merchant-info row">
+                    <ui:VisualElement name="MerchantIcon" class="merchant-icon" />
+                    <ui:VisualElement name="MerchantText" class="column">
+                        <ui:Label text="Traveling Merchant" name="MerchantName" class="merchant-name text-header" />
+                        <ui:Label text="Leaves in 2 days" name="MerchantTime" class="text-small" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Tab Buttons -->
+            <ui:VisualElement name="Tabs" class="tab-container">
+                <ui:Button text="Buy" name="BuyTab" class="tab-button tab-button-active" />
+                <ui:Button text="Sell" name="SellTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Main Content -->
+            <ui:VisualElement name="Content" class="shop-content row">
+                <!-- Left: Item List -->
+                <ui:VisualElement name="ItemList" class="shop-item-list">
+                    <ui:ScrollView name="ItemScrollView" class="shop-scroll">
+                        <!-- Items added dynamically -->
+                        <ui:VisualElement name="ShopItems" class="shop-items">
+                            <!-- Sample shop item -->
+                            <ui:VisualElement name="ShopItem1" class="shop-item list-item">
+                                <ui:VisualElement name="ItemIcon1" class="shop-item-icon" />
+                                <ui:VisualElement name="ItemInfo" class="shop-item-info flex-grow">
+                                    <ui:Label text="Rice Seeds" name="ItemName1" class="shop-item-name text-body" />
+                                    <ui:Label text="x5 in stock" name="ItemStock1" class="shop-item-stock text-small" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="PriceInfo" class="shop-price-info column">
+                                    <ui:Label text="50 PP" name="ItemPrice1" class="shop-item-price text-body" />
+                                    <ui:Button text="Buy" name="BuyButton1" class="shop-buy-button button-success button-small" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+
+                <!-- Right: Transaction Summary -->
+                <ui:VisualElement name="TransactionPanel" class="transaction-panel panel">
+                    <ui:Label text="Transaction" name="TransactionTitle" class="text-header" />
+
+                    <!-- Selected Item Details -->
+                    <ui:VisualElement name="SelectedItem" class="selected-item">
+                        <ui:Label text="No item selected" name="NoSelection" class="text-body text-center" />
+
+                        <!-- Item Details (hidden until selection) -->
+                        <ui:VisualElement name="ItemDetails" class="item-details hidden">
+                            <ui:VisualElement name="LargeIcon" class="item-icon-large" />
+                            <ui:Label text="Item Name" name="DetailName" class="text-header" />
+                            <ui:Label text="Description here" name="DetailDescription" class="text-body detail-description" />
+
+                            <!-- Quantity Selector -->
+                            <ui:VisualElement name="QuantitySelector" class="quantity-selector row center">
+                                <ui:Button text="-" name="DecreaseButton" class="quantity-button button-secondary" />
+                                <ui:Label text="1" name="QuantityLabel" class="quantity-label text-header" />
+                                <ui:Button text="+" name="IncreaseButton" class="quantity-button button-secondary" />
+                            </ui:VisualElement>
+
+                            <!-- Total Price -->
+                            <ui:VisualElement name="TotalPrice" class="total-price">
+                                <ui:Label text="Total:" class="text-body" />
+                                <ui:Label text="50 PP" name="TotalAmount" class="total-amount text-header" />
+                            </ui:VisualElement>
+
+                            <!-- Confirm Button -->
+                            <ui:Button text="Confirm Purchase" name="ConfirmButton" class="button-primary confirm-button" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Footer: Player Resources -->
+            <ui:VisualElement name="Footer" class="shop-footer row space-between">
+                <ui:Label text="Your Money: 1000 PP" name="PlayerMoney" class="text-body" />
+                <ui:Label text="Inventory: 45/100" name="InventorySpace" class="text-body" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

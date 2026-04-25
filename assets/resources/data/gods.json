@@ -1,0 +1,1026 @@
+{
+  "gods": [
+    {
+      "id": "chibi_spirit",
+      "name": "ちびっこ精霊",
+      "nameEn": "Chibi Spirit",
+      "title": "いたずら好きの子守神",
+      "description": "小さくてかわいい精霊。好奇心旺盛でいたずら好き。",
+      "rarity": "common",
+      "element": "none",
+      "personality": "playful",
+      "favoriteSeasons": ["spring", "summer", "autumn", "winter"],
+      "favoriteWeather": ["clear", "rain", "snow"],
+      "favoriteOfferings": ["candy", "toys", "colorful_items"],
+      "dislikedOfferings": ["bitter_food", "serious_offerings"],
+      "baseVisitChance": 0.30,
+      "visitDurationMinutes": 60,
+      "unlockConditions": {
+        "playerLevel": 1
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "coins",
+            "amount": 100
+          }
+        },
+        {
+          "level": 4,
+          "reward": {
+            "type": "item",
+            "id": "random_treasure",
+            "amount": 1
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "pet",
+            "id": "mini_spirit"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "やっほー！",
+          "遊ぼ遊ぼ！",
+          "何してるの〜？"
+        ],
+        "offering_liked": [
+          "わーい！すごーい！",
+          "だいすき！",
+          "えへへ〜"
+        ],
+        "offering_disliked": [
+          "えー、これやだー",
+          "おいしくなーい"
+        ],
+        "farewell": [
+          "ばいばーい！",
+          "またねー！",
+          "たのしかったー！"
+        ]
+      }
+    },
+    {
+      "id": "mizuki",
+      "name": "瑞樹（みずき）",
+      "nameEn": "Mizuki",
+      "title": "森の精霊",
+      "description": "若々しい森の守り神。植物の成長を促し、自然と調和する。",
+      "rarity": "rare",
+      "element": "nature",
+      "personality": "cheerful",
+      "favoriteSeasons": ["spring", "summer"],
+      "favoriteWeather": ["rain", "clear"],
+      "favoriteOfferings": ["fresh_fruit", "flower_crown", "herbal_tea"],
+      "dislikedOfferings": ["meat", "fire_offerings"],
+      "baseVisitChance": 0.15,
+      "visitDurationMinutes": 120,
+      "unlockConditions": {
+        "playerLevel": 3,
+        "gardenPurity": 50
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "item",
+            "id": "rare_seed",
+            "amount": 3
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "plant_growth_boost",
+            "description": "植物の成長速度 +20%"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "decoration",
+            "id": "spirit_tree"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "やあ！今日も良い天気だね！",
+          "あなたの庭、すごく綺麗！",
+          "植物たちが喜んでるよ"
+        ],
+        "offering_liked": [
+          "わあ、大好き！ありがとう！",
+          "これ最高だよ！",
+          "嬉しいな〜"
+        ],
+        "offering_disliked": [
+          "う〜ん、これはちょっと…",
+          "ごめん、これは苦手なんだ"
+        ],
+        "farewell": [
+          "また来るね！",
+          "じゃあね〜！",
+          "楽しかった！"
+        ]
+      }
+    },
+    {
+      "id": "akatsuki",
+      "name": "暁（あかつき）",
+      "nameEn": "Akatsuki",
+      "title": "炎の番人",
+      "description": "情熱的な火の神。浄化の炎を司り、邪気を焼き払う。",
+      "rarity": "epic",
+      "element": "fire",
+      "personality": "passionate",
+      "favoriteSeasons": ["summer"],
+      "favoriteWeather": ["clear", "hot"],
+      "favoriteOfferings": ["spicy_food", "fire_crystal", "red_flowers"],
+      "dislikedOfferings": ["ice_offerings", "cold_sake"],
+      "baseVisitChance": 0.08,
+      "visitDurationMinutes": 90,
+      "unlockConditions": {
+        "playerLevel": 7,
+        "purificationPoints": 5000,
+        "completedQuests": ["trial_of_fire"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "flame_essence",
+            "amount": 5
+          }
+        },
+        {
+          "level": 6,
+          "reward": {
+            "type": "ability",
+            "id": "purification_boost",
+            "description": "浄化ポイント生成 +30%"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "transformation",
+            "id": "flame_form",
+            "description": "炎の姿に変身可能"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "燃え上がれ！",
+          "今日も熱く行こうぜ！",
+          "いい気合だな！"
+        ],
+        "offering_liked": [
+          "これだよこれ！最高だ！",
+          "俺の魂が燃える！",
+          "気に入ったぜ！"
+        ],
+        "offering_disliked": [
+          "冷たすぎるな…",
+          "もっと熱いものが好みだ"
+        ],
+        "farewell": [
+          "また会おう！",
+          "熱く生きろよ！",
+          "じゃあな！"
+        ]
+      }
+    },
+    {
+      "id": "shirogane",
+      "name": "白銀（しろがね）",
+      "nameEn": "Shirogane",
+      "title": "月の守護神",
+      "description": "静かな夜を司る月の女神。銀色の髪と優雅な振る舞いが特徴。",
+      "rarity": "legendary",
+      "element": "water",
+      "personality": "calm",
+      "favoriteSeasons": ["autumn", "winter"],
+      "favoriteWeather": ["clear", "snow"],
+      "favoriteOfferings": ["moon_dango", "silver_sake", "crystal_flower"],
+      "dislikedOfferings": ["spicy_food", "loud_bells"],
+      "baseVisitChance": 0.05,
+      "visitDurationMinutes": 180,
+      "unlockConditions": {
+        "playerLevel": 10,
+        "requiredFriendship": {
+          "mizuki": 5
+        },
+        "requiredOfferings": ["moon_dango"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "moonstone",
+            "amount": 1
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "recipe",
+            "id": "moon_dango_recipe"
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "decoration",
+            "id": "moon_lantern"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "lunar_blessing",
+            "description": "夜間の浄化ポイント生成 +50%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "美しい月夜ですね…",
+          "また会えて嬉しいです",
+          "あなたの庭は心が安らぎます"
+        ],
+        "offering_liked": [
+          "まあ、これは私の好物…ありがとう",
+          "素晴らしい供物ですね",
+          "あなたの心遣いに感謝します"
+        ],
+        "offering_disliked": [
+          "これは…少し苦手かもしれません",
+          "お気持ちだけ受け取ります"
+        ],
+        "farewell": [
+          "また月夜にお会いしましょう",
+          "良き夢を",
+          "さようなら…"
+        ]
+      }
+    },
+    {
+      "id": "amaterasu",
+      "name": "天照（あまてらす）",
+      "nameEn": "Amaterasu",
+      "title": "太陽の女神",
+      "description": "光と生命を司る最高神。温かな光で全てを照らし、慈愛に満ちている。",
+      "rarity": "legendary",
+      "element": "light",
+      "personality": "gracious",
+      "favoriteSeasons": ["spring", "summer"],
+      "favoriteWeather": ["clear"],
+      "favoriteOfferings": ["sacred_rice", "golden_sake", "sunflower", "mirror_offering"],
+      "dislikedOfferings": ["dark_offerings", "spoiled_food"],
+      "baseVisitChance": 0.04,
+      "visitDurationMinutes": 200,
+      "unlockConditions": {
+        "playerLevel": 12,
+        "gardenPurity": 80,
+        "requiredFriendship": {
+          "mizuki": 7,
+          "shirogane": 5
+        }
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "solar_crystal",
+            "amount": 1
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "sunlight_blessing",
+            "description": "昼間の作物成長速度 +30%"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "decoration",
+            "id": "sacred_mirror"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "divine_radiance",
+            "description": "全浄化効果 +40%, 汚染進行 -50%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "光あれ。よく参られました",
+          "この庭に光が満ちていますね",
+          "あなたの心の光が眩しい"
+        ],
+        "offering_liked": [
+          "清らかな供物、有難く受け取ります",
+          "あなたの誠意は光のごとく",
+          "素晴らしい…心より感謝します"
+        ],
+        "offering_disliked": [
+          "光が曇っていますね…",
+          "もう少し心を込めて"
+        ],
+        "farewell": [
+          "光と共にあれ",
+          "また陽の光の下で",
+          "祝福を"
+        ]
+      }
+    },
+    {
+      "id": "inari",
+      "name": "稲荷（いなり）",
+      "nameEn": "Inari",
+      "title": "五穀豊穣の神",
+      "description": "農業と商売繁盛を司る狐の神。豊かな収穫と繁栄をもたらす。",
+      "rarity": "epic",
+      "element": "earth",
+      "personality": "wise",
+      "favoriteSeasons": ["autumn", "spring"],
+      "favoriteWeather": ["clear", "rain"],
+      "favoriteOfferings": ["inari_sushi", "rice", "sake", "fried_tofu"],
+      "dislikedOfferings": ["meat", "fish"],
+      "baseVisitChance": 0.12,
+      "visitDurationMinutes": 150,
+      "unlockConditions": {
+        "playerLevel": 8,
+        "totalHarvests": 100,
+        "coins": 5000
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "item",
+            "id": "blessed_seed_pack",
+            "amount": 5
+          }
+        },
+        {
+          "level": 4,
+          "reward": {
+            "type": "ability",
+            "id": "abundant_harvest",
+            "description": "収穫量 +25%"
+          }
+        },
+        {
+          "level": 6,
+          "reward": {
+            "type": "item",
+            "id": "golden_fertilizer",
+            "amount": 10
+          }
+        },
+        {
+          "level": 9,
+          "reward": {
+            "type": "blessing",
+            "id": "prosperity_blessing",
+            "description": "作物売却価格 +30%, 稀少種出現率 +15%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "豊かな実りを",
+          "良い畑ですね",
+          "収穫の喜びを共に"
+        ],
+        "offering_liked": [
+          "これは美味しそうだ",
+          "いい供物だね",
+          "豊穣の恵みに感謝"
+        ],
+        "offering_disliked": [
+          "これは好みではないな",
+          "もっと良いものがあるでしょう"
+        ],
+        "farewell": [
+          "豊作を祈ります",
+          "また収穫の時に",
+          "商売繁盛を"
+        ]
+      }
+    },
+    {
+      "id": "susanoo",
+      "name": "須佐之男（すさのお）",
+      "nameEn": "Susanoo",
+      "title": "嵐の神",
+      "description": "荒々しい海と嵐を司る武神。豪快で気性が荒いが、義理堅い。",
+      "rarity": "epic",
+      "element": "storm",
+      "personality": "fierce",
+      "favoriteSeasons": ["summer", "autumn"],
+      "favoriteWeather": ["storm", "rain"],
+      "favoriteOfferings": ["strong_sake", "grilled_fish", "storm_crystal"],
+      "dislikedOfferings": ["sweet_food", "delicate_items"],
+      "baseVisitChance": 0.06,
+      "visitDurationMinutes": 100,
+      "unlockConditions": {
+        "playerLevel": 10,
+        "purificationPoints": 10000,
+        "requiredFriendship": {
+          "akatsuki": 6
+        },
+        "completedQuests": ["storm_trial"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "thunder_stone",
+            "amount": 3
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "storm_resistance",
+            "description": "悪天候時の作業効率 +50%"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "weapon",
+            "id": "grass_cutter_sword",
+            "description": "伝説の草薙剣"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "storm_blessing",
+            "description": "雨天時の浄化ポイント +100%, 稀少虫出現率 +20%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "おお、お前か！",
+          "今日は嵐だな！",
+          "面白そうなことしてるな"
+        ],
+        "offering_liked": [
+          "これはいい！気に入ったぞ！",
+          "豪快だな、好きだぜ！",
+          "うまい！もっとくれ！"
+        ],
+        "offering_disliked": [
+          "甘ったるいな…",
+          "もっと男らしいもんはないのか"
+        ],
+        "farewell": [
+          "じゃあな！",
+          "また荒れてやろう！",
+          "面白かったぜ！"
+        ]
+      }
+    },
+    {
+      "id": "benzaiten",
+      "name": "弁財天（べんざいてん）",
+      "nameEn": "Benzaiten",
+      "title": "芸術と水の女神",
+      "description": "音楽、芸術、知恵を司る美しい女神。清らかな水を愛する。",
+      "rarity": "legendary",
+      "element": "water",
+      "personality": "elegant",
+      "favoriteSeasons": ["spring", "summer"],
+      "favoriteWeather": ["rain", "clear"],
+      "favoriteOfferings": ["music_box", "beautiful_flower", "pure_water", "art_piece"],
+      "dislikedOfferings": ["ugly_items", "crude_offerings"],
+      "baseVisitChance": 0.07,
+      "visitDurationMinutes": 180,
+      "unlockConditions": {
+        "playerLevel": 13,
+        "gardenBeauty": 100,
+        "totalFlowersPlanted": 50,
+        "requiredFriendship": {
+          "shirogane": 6,
+          "mizuki": 6
+        }
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "pearl",
+            "amount": 3
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "artistic_sense",
+            "description": "花の品質 +30%, 美化度上昇 +40%"
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "decoration",
+            "id": "sacred_fountain"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "artist_blessing",
+            "description": "レア花出現率 +25%, 音楽演奏で浄化ポイント獲得"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "美しい庭ですこと",
+          "芸術の香りがしますわ",
+          "あら、あなたでしたか"
+        ],
+        "offering_liked": [
+          "まあ、素敵！",
+          "センスがありますわね",
+          "美しい…心が洗われます"
+        ],
+        "offering_disliked": [
+          "これは…ちょっと",
+          "もう少し美意識を"
+        ],
+        "farewell": [
+          "ごきげんよう",
+          "また美しいものを見せてくださいね",
+          "さようなら"
+        ]
+      }
+    },
+    {
+      "id": "ebisu",
+      "name": "恵比寿（えびす）",
+      "nameEn": "Ebisu",
+      "title": "漁業と商売の神",
+      "description": "釣りと商売繁盛を司る福神。いつも笑顔で鯛を抱えている。",
+      "rarity": "rare",
+      "element": "water",
+      "personality": "jolly",
+      "favoriteSeasons": ["spring", "summer", "autumn"],
+      "favoriteWeather": ["clear", "rain"],
+      "favoriteOfferings": ["fish", "sake", "sea_bream", "lucky_charm"],
+      "dislikedOfferings": ["meat", "rotten_food"],
+      "baseVisitChance": 0.14,
+      "visitDurationMinutes": 120,
+      "unlockConditions": {
+        "playerLevel": 6,
+        "totalFishCaught": 50,
+        "coins": 3000
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "item",
+            "id": "lucky_coin",
+            "amount": 10
+          }
+        },
+        {
+          "level": 4,
+          "reward": {
+            "type": "ability",
+            "id": "fishing_luck",
+            "description": "レア魚出現率 +20%, 釣り成功率 +15%"
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "tool",
+            "id": "blessed_fishing_rod"
+          }
+        },
+        {
+          "level": 9,
+          "reward": {
+            "type": "blessing",
+            "id": "prosperity_luck",
+            "description": "アイテム売却価格 +25%, 幸運 +10"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "おお、よく来たな！",
+          "今日はいい釣り日和だ！",
+          "はっはっは！元気そうだな！"
+        ],
+        "offering_liked": [
+          "これはいい！ありがとう！",
+          "美味そうだな！",
+          "商売繁盛するぞ！"
+        ],
+        "offering_disliked": [
+          "うーん、これはちょっと",
+          "もっといいのがあるだろう"
+        ],
+        "farewell": [
+          "また来いよ！",
+          "大漁を祈る！",
+          "商売繁盛！"
+        ]
+      }
+    },
+    {
+      "id": "fujin",
+      "name": "風神（ふうじん）",
+      "nameEn": "Fujin",
+      "title": "風の神",
+      "description": "風を司る神。自由奔放で、どこへでも風と共に旅する。",
+      "rarity": "epic",
+      "element": "wind",
+      "personality": "free-spirited",
+      "favoriteSeasons": ["spring", "autumn"],
+      "favoriteWeather": ["cloudy", "clear"],
+      "favoriteOfferings": ["wind_chime", "feather", "light_fabric"],
+      "dislikedOfferings": ["heavy_items", "stone_offerings"],
+      "baseVisitChance": 0.10,
+      "visitDurationMinutes": 90,
+      "unlockConditions": {
+        "playerLevel": 9,
+        "gardenPurity": 70,
+        "totalBugsCaught": 80
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "wind_essence",
+            "amount": 5
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "swift_movement",
+            "description": "移動速度 +30%, スタミナ消費 -20%"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "decoration",
+            "id": "sacred_wind_chime"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "wind_blessing",
+            "description": "風の日の虫出現率 +30%, 花粉散布で種自動入手"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "おや、久しぶり",
+          "風に乗ってきたよ",
+          "自由っていいね"
+        ],
+        "offering_liked": [
+          "軽やかでいいね",
+          "風のように心地よい",
+          "気に入ったよ"
+        ],
+        "offering_disliked": [
+          "重たいな…",
+          "もっと軽やかなものが好きだ"
+        ],
+        "farewell": [
+          "じゃ、風と共に",
+          "また風に乗って",
+          "自由に生きろよ"
+        ]
+      }
+    },
+    {
+      "id": "kagutsuchi",
+      "name": "火之迦具土（かぐつち）",
+      "nameEn": "Kagutsuchi",
+      "title": "炎の創造神",
+      "description": "火そのものの化身。破壊と創造、両面の力を持つ古き神。",
+      "rarity": "legendary",
+      "element": "fire",
+      "personality": "intense",
+      "favoriteSeasons": ["summer"],
+      "favoriteWeather": ["clear", "hot"],
+      "favoriteOfferings": ["fire_crystal", "molten_ore", "phoenix_feather"],
+      "dislikedOfferings": ["water_offerings", "ice_items"],
+      "baseVisitChance": 0.03,
+      "visitDurationMinutes": 120,
+      "unlockConditions": {
+        "playerLevel": 15,
+        "purificationPoints": 20000,
+        "requiredFriendship": {
+          "akatsuki": 10
+        },
+        "completedQuests": ["flame_awakening"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 4,
+          "reward": {
+            "type": "item",
+            "id": "eternal_flame",
+            "amount": 1
+          }
+        },
+        {
+          "level": 7,
+          "reward": {
+            "type": "ability",
+            "id": "forge_master",
+            "description": "クラフト速度 +50%, レアクラフト成功率 +30%"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "creation_flame",
+            "description": "汚染を炎で浄化可能、浄化効果 +60%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "燃え続ける炎…それが我が本質",
+          "破壊と創造は表裏一体",
+          "熱き者よ、参ったか"
+        ],
+        "offering_liked": [
+          "良い。炎の力を感じる",
+          "創造の炎が燃え上がる",
+          "この供物、気に入った"
+        ],
+        "offering_disliked": [
+          "冷たき物は好まぬ",
+          "炎を侮るな"
+        ],
+        "farewell": [
+          "炎と共にあれ",
+          "燃え続けよ",
+          "創造の炎を絶やすな"
+        ]
+      }
+    },
+    {
+      "id": "raijin",
+      "name": "雷神（らいじん）",
+      "nameEn": "Raijin",
+      "title": "雷鳴の神",
+      "description": "雷と稲妻を司る神。太鼓を打ち鳴らして雷を呼ぶ。",
+      "rarity": "epic",
+      "element": "lightning",
+      "personality": "energetic",
+      "favoriteSeasons": ["summer"],
+      "favoriteWeather": ["storm", "rain"],
+      "favoriteOfferings": ["thunder_drum", "lightning_crystal", "electric_eel"],
+      "dislikedOfferings": ["rubber_items", "insulated_offerings"],
+      "baseVisitChance": 0.08,
+      "visitDurationMinutes": 100,
+      "unlockConditions": {
+        "playerLevel": 11,
+        "weatherEvents": {
+          "storm": 10
+        },
+        "requiredFriendship": {
+          "susanoo": 5,
+          "fujin": 5
+        }
+      },
+      "friendshipRewards": [
+        {
+          "level": 3,
+          "reward": {
+            "type": "item",
+            "id": "lightning_shard",
+            "amount": 5
+          }
+        },
+        {
+          "level": 6,
+          "reward": {
+            "type": "ability",
+            "id": "thunder_strike",
+            "description": "雷雨時に浄化速度 +80%"
+          }
+        },
+        {
+          "level": 9,
+          "reward": {
+            "type": "blessing",
+            "id": "lightning_blessing",
+            "description": "嵐の日の全作業効率 +100%, 稀少種出現率 +25%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "ドーン！来たぞ！",
+          "雷鳴轟かせ！",
+          "エネルギッシュに行こうぜ！"
+        ],
+        "offering_liked": [
+          "バチバチするな！最高！",
+          "これは痺れる！",
+          "雷のごとき供物だ！"
+        ],
+        "offering_disliked": [
+          "電気を通さないな…",
+          "もっと刺激が欲しい"
+        ],
+        "farewell": [
+          "またバリバリやろうぜ！",
+          "雷鳴と共に！",
+          "ドカーン！"
+        ]
+      }
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "月読（つくよみ）",
+      "nameEn": "Tsukuyomi",
+      "title": "夜の統治者",
+      "description": "古の月神。時の流れと運命を司る最高位の神。",
+      "rarity": "mythical",
+      "element": "cosmic",
+      "personality": "mysterious",
+      "favoriteSeasons": ["autumn"],
+      "favoriteWeather": ["clear"],
+      "favoriteOfferings": ["moon_dango", "divine_sake", "ancient_scroll"],
+      "dislikedOfferings": ["common_items"],
+      "baseVisitChance": 0.01,
+      "visitDurationMinutes": 240,
+      "unlockConditions": {
+        "playerLevel": 20,
+        "requiredFriendship": {
+          "shirogane": 10,
+          "mizuki": 10,
+          "akatsuki": 10,
+          "amaterasu": 8
+        },
+        "divineEssence": 100,
+        "completedQuests": ["moon_pilgrimage"]
+      },
+      "friendshipRewards": [
+        {
+          "level": 5,
+          "reward": {
+            "type": "blessing",
+            "id": "time_manipulation",
+            "description": "時間経過速度を調整可能"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "ultimate",
+            "id": "lunar_domain",
+            "description": "庭全体を月の領域に変化させる"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "久しいな、庭守よ…",
+          "時は流れ、また巡り会う",
+          "運命に導かれて参った"
+        ],
+        "offering_liked": [
+          "見事な供物だ",
+          "汝の誠意、確かに受け取った",
+          "古き者も満足しておる"
+        ],
+        "offering_disliked": [
+          "…物足りぬな",
+          "もう少し心を込めよ"
+        ],
+        "farewell": [
+          "また月の下で会おう",
+          "時は待ってくれぬぞ",
+          "さらばだ"
+        ]
+      }
+    },
+    {
+      "id": "yuki_onna",
+      "name": "雪女（ゆきおんな）",
+      "nameEn": "Yuki-Onna",
+      "title": "雪と氷の精霊",
+      "description": "冬の雪を司る美しく冷たい精霊。寂しがりやだが心優しい。",
+      "rarity": "rare",
+      "element": "ice",
+      "personality": "lonely",
+      "favoriteSeasons": ["winter"],
+      "favoriteWeather": ["snow"],
+      "favoriteOfferings": ["ice_crystal", "winter_flower", "hot_tea"],
+      "dislikedOfferings": ["fire_offerings", "hot_food"],
+      "baseVisitChance": 0.20,
+      "visitDurationMinutes": 150,
+      "onlyAppearsInSeason": "winter",
+      "unlockConditions": {
+        "playerLevel": 7,
+        "season": "winter",
+        "gardenPurity": 60
+      },
+      "friendshipRewards": [
+        {
+          "level": 2,
+          "reward": {
+            "type": "item",
+            "id": "ice_shard",
+            "amount": 10
+          }
+        },
+        {
+          "level": 5,
+          "reward": {
+            "type": "ability",
+            "id": "frost_preservation",
+            "description": "冬季の作物枯れ防止、保存期間無限"
+          }
+        },
+        {
+          "level": 8,
+          "reward": {
+            "type": "decoration",
+            "id": "ice_sculpture"
+          }
+        },
+        {
+          "level": 10,
+          "reward": {
+            "type": "blessing",
+            "id": "eternal_winter",
+            "description": "冬を任意延長可能、氷系レア種出現率 +50%"
+          }
+        }
+      ],
+      "dialogue": {
+        "greeting": [
+          "…久しぶりね",
+          "寒い日は好き？",
+          "一緒にいてくれる？"
+        ],
+        "offering_liked": [
+          "ありがとう…温かいわ",
+          "これ、好き…",
+          "嬉しい"
+        ],
+        "offering_disliked": [
+          "熱すぎる…",
+          "ごめんなさい、苦手"
+        ],
+        "farewell": [
+          "また…冬に",
+          "寂しい…でもまた会えるよね",
+          "さようなら"
+        ]
+      }
+    }
+  ]
+}

@@ -140,6 +140,27 @@ export class PlayerData {
     @property
     public tutorialSkipped: boolean = false;  // すべてのチュートリアルをスキップしたか
 
+    // プレイヤーカスタマイズデータ
+    @property
+    public playerCustomization: any = null;  // PlayerCustomizationSystemで初期化
+
+    // 家カスタマイズデータ
+    @property
+    public houseCustomization: any = null;  // HouseCustomizationSystemで初期化
+
+    // 実績システムデータ
+    @property
+    public achievementProgress: Map<string, number> = new Map();  // 実績ID -> 進捗値
+
+    @property
+    public consecutiveDays: number = 1;  // 連続プレイ日数
+
+    @property
+    public lastPlayDate: number = Date.now();  // 最後のプレイ日
+
+    @property
+    public plantsGrown: number = 0;  // 育てた植物の数
+
     // タイムスタンプ
     @property
     public lastSaveTime: number = Date.now();
@@ -237,6 +258,20 @@ export class PlayerData {
         data.completedTutorials = json.completedTutorials || [];
         data.tutorialSkipped = json.tutorialSkipped || false;
 
+        // プレイヤーカスタマイズデータ
+        data.playerCustomization = json.playerCustomization || null;
+
+        // 家カスタマイズデータ
+        data.houseCustomization = json.houseCustomization || null;
+
+        // 実績システムデータ
+        if (json.achievementProgress) {
+            data.achievementProgress = new Map(Object.entries(json.achievementProgress));
+        }
+        data.consecutiveDays = json.consecutiveDays || 1;
+        data.lastPlayDate = json.lastPlayDate || Date.now();
+        data.plantsGrown = json.plantsGrown || 0;
+
         // タイムスタンプ
         data.lastSaveTime = json.lastSaveTime || data.lastSaveTime;
         data.firstPlayTime = json.firstPlayTime || data.firstPlayTime;
@@ -276,6 +311,12 @@ export class PlayerData {
             craftingQueue: this.craftingQueue,
             completedTutorials: this.completedTutorials,
             tutorialSkipped: this.tutorialSkipped,
+            playerCustomization: this.playerCustomization,
+            houseCustomization: this.houseCustomization,
+            achievementProgress: Object.fromEntries(this.achievementProgress),
+            consecutiveDays: this.consecutiveDays,
+            lastPlayDate: this.lastPlayDate,
+            plantsGrown: this.plantsGrown,
             lastSaveTime: this.lastSaveTime,
             firstPlayTime: this.firstPlayTime,
         };

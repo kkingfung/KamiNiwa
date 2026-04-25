@@ -1,0 +1,3345 @@
+{
+  "dialogues": [
+    {
+      "id": "chibi_greeting_1",
+      "godId": "chibi_spirit",
+      "type": "greeting",
+      "textJP": "やっほー！遊びに来たよー！",
+      "text": "Yay! I came to play!",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_greeting_2",
+      "godId": "chibi_spirit",
+      "type": "greeting",
+      "textJP": "わぁ！会いたかったよ～！",
+      "text": "Wow! I missed you~!",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_greeting_3",
+      "godId": "chibi_spirit",
+      "type": "greeting",
+      "textJP": "やっほー！今日も一緒に遊ぼうね！大好き！",
+      "text": "Yay! Let's play together today too! I love you!",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_casual_1",
+      "godId": "chibi_spirit",
+      "type": "casual",
+      "textJP": "ねぇねぇ、お菓子ちょうだい！",
+      "text": "Hey hey, give me candy!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_casual_2",
+      "godId": "chibi_spirit",
+      "type": "casual",
+      "textJP": "庭に綺麗なお花がいっぱいだね！",
+      "text": "There are lots of pretty flowers in the garden!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_gift_liked",
+      "godId": "chibi_spirit",
+      "type": "gift_given",
+      "textJP": "わーい！これ大好き！ありがとう！",
+      "text": "Yay! I love this! Thank you!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_gift_disliked",
+      "godId": "chibi_spirit",
+      "type": "gift_given",
+      "textJP": "うーん...これはあんまり好きじゃないかも...",
+      "text": "Hmm... I don't really like this...",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_friendship_up",
+      "godId": "chibi_spirit",
+      "type": "friendship_up",
+      "textJP": "ねぇ、もっともっと仲良くなろうね！",
+      "text": "Hey, let's become even better friends!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_seasonal_spring",
+      "godId": "chibi_spirit",
+      "type": "seasonal",
+      "textJP": "春だー！お花見しようよ！",
+      "text": "It's spring! Let's go flower viewing!",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_seasonal_summer",
+      "godId": "chibi_spirit",
+      "type": "seasonal",
+      "textJP": "暑いねー！川で遊びたいな！",
+      "text": "It's hot! I wanna play in the river!",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_farewell",
+      "godId": "chibi_spirit",
+      "type": "farewell",
+      "textJP": "ばいばーい！また来るね！",
+      "text": "Bye-bye! I'll come again!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_greeting_1",
+      "godId": "mizuki",
+      "type": "greeting",
+      "textJP": "こんにちは。自然の調和は保たれていますか？",
+      "text": "Hello. Is the harmony of nature being maintained?",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_greeting_2",
+      "godId": "mizuki",
+      "type": "greeting",
+      "textJP": "よく参られました。この庭は美しく育っていますね。",
+      "text": "Welcome. This garden is growing beautifully.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_greeting_3",
+      "godId": "mizuki",
+      "type": "greeting",
+      "textJP": "親愛なる友よ、今日も共に自然を慈しみましょう。",
+      "text": "My dear friend, let us cherish nature together today as well.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_casual_1",
+      "godId": "mizuki",
+      "type": "casual",
+      "textJP": "植物たちの声が聞こえますか？彼らは生命の歌を奏でています。",
+      "text": "Can you hear the voices of the plants? They are playing the song of life.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_casual_2",
+      "godId": "mizuki",
+      "type": "casual",
+      "textJP": "この庭は浄化の力に満ちています。素晴らしい。",
+      "text": "This garden is filled with purifying power. Wonderful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_gift_liked",
+      "godId": "mizuki",
+      "type": "gift_given",
+      "textJP": "美しい...自然の恵みを感じます。心より感謝を。",
+      "text": "Beautiful... I feel nature's blessing. My heartfelt thanks.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_friendship_up_5",
+      "godId": "mizuki",
+      "type": "friendship_up",
+      "textJP": "あなたは自然の真の友です。この絆を大切にしましょう。",
+      "text": "You are a true friend of nature. Let us treasure this bond.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_seasonal_spring",
+      "godId": "mizuki",
+      "type": "seasonal",
+      "textJP": "春の訪れです。新しい命が芽吹く季節...最も美しい時ですね。",
+      "text": "Spring has arrived. The season when new life sprouts... it is the most beautiful time.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_weather_rain",
+      "godId": "mizuki",
+      "type": "weather",
+      "textJP": "慈雨です。大地が喜んでいます。",
+      "text": "Blessed rain. The earth rejoices.",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_farewell",
+      "godId": "mizuki",
+      "type": "farewell",
+      "textJP": "では、また。自然と共にあれ。",
+      "text": "Then, until next time. Be one with nature.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_greeting_1",
+      "godId": "akatsuki",
+      "type": "greeting",
+      "textJP": "よお！元気してたか？",
+      "text": "Yo! How've you been?",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_greeting_2",
+      "godId": "akatsuki",
+      "type": "greeting",
+      "textJP": "おう、待ってたぜ！今日も燃えてこうぜ！",
+      "text": "Hey, I was waiting! Let's get fired up today too!",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_greeting_3",
+      "godId": "akatsuki",
+      "type": "greeting",
+      "textJP": "相棒！また会えて嬉しいぜ！",
+      "text": "Partner! I'm glad to see you again!",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_casual_1",
+      "godId": "akatsuki",
+      "type": "casual",
+      "textJP": "なんか辛いもん食いたくなってきたなー。",
+      "text": "Man, I'm craving something spicy.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_casual_2",
+      "godId": "akatsuki",
+      "type": "casual",
+      "textJP": "炎のように情熱を燃やせ！それが俺の生き方だ！",
+      "text": "Burn with passion like a flame! That's my way of life!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_gift_liked",
+      "godId": "akatsuki",
+      "type": "gift_given",
+      "textJP": "おっ、いいじゃねーか！サンキュー！",
+      "text": "Oh, nice! Thanks!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_friendship_up_5",
+      "godId": "akatsuki",
+      "type": "friendship_up",
+      "textJP": "お前とは気が合うな！これからも宜しく頼むぜ！",
+      "text": "We get along well! Keep counting on me from now on!",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_seasonal_summer",
+      "godId": "akatsuki",
+      "type": "seasonal",
+      "textJP": "夏だ！最高の季節じゃねーか！",
+      "text": "Summer! Isn't this the best season!",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_weather_clear",
+      "godId": "akatsuki",
+      "type": "weather",
+      "textJP": "いい天気だな！燃えるぜー！",
+      "text": "Great weather! I'm fired up!",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_farewell",
+      "godId": "akatsuki",
+      "type": "farewell",
+      "textJP": "じゃあな！また熱くやろうぜ！",
+      "text": "Later! Let's get fired up again!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_greeting_1",
+      "godId": "shirogane",
+      "type": "greeting",
+      "textJP": "...こんにちは。",
+      "text": "...Hello.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_greeting_2",
+      "godId": "shirogane",
+      "type": "greeting",
+      "textJP": "よく来てくれました。月の光があなたを照らしますように。",
+      "text": "Thank you for coming. May the moonlight shine upon you.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_greeting_3",
+      "godId": "shirogane",
+      "type": "greeting",
+      "textJP": "お帰りなさい。あなたを待っていました。",
+      "text": "Welcome back. I have been waiting for you.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_greeting_night",
+      "godId": "shirogane",
+      "type": "greeting",
+      "textJP": "夜はよいもの。静寂の中で心が研ぎ澄まされます。",
+      "text": "Night is good. The heart becomes sharper in silence.",
+      "conditions": {
+        "timeOfDay": "night"
+      },
+      "weight": 2
+    },
+    {
+      "id": "shirogane_casual_1",
+      "godId": "shirogane",
+      "type": "casual",
+      "textJP": "月は全てを見ています。優しく、そして冷たく。",
+      "text": "The moon sees everything. Gently, yet coldly.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_casual_2",
+      "godId": "shirogane",
+      "type": "casual",
+      "textJP": "水面に映る月...儚くも美しいものです。",
+      "text": "The moon reflected on the water... ephemeral yet beautiful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_gift_liked",
+      "godId": "shirogane",
+      "type": "gift_given",
+      "textJP": "...ありがとうございます。心に留めましょう。",
+      "text": "...Thank you. I shall keep it in my heart.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_friendship_up_5",
+      "godId": "shirogane",
+      "type": "friendship_up",
+      "textJP": "あなたは...特別な存在です。月明かりの下、永遠に。",
+      "text": "You are... a special existence. Forever, under the moonlight.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_friendship_up_10",
+      "godId": "shirogane",
+      "type": "friendship_up",
+      "textJP": "私の心を理解してくれるのは、あなただけ...ずっと一緒に。",
+      "text": "You are the only one who understands my heart... let us stay together forever.",
+      "conditions": {
+        "minFriendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_seasonal_autumn",
+      "godId": "shirogane",
+      "type": "seasonal",
+      "textJP": "秋の月は格別です。見ていると心が澄んでいきます。",
+      "text": "The autumn moon is exceptional. Watching it purifies the heart.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_farewell",
+      "godId": "shirogane",
+      "type": "farewell",
+      "textJP": "...また、月の夜に。",
+      "text": "...Again, on a moonlit night.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_greeting_1",
+      "godId": "amaterasu",
+      "type": "greeting",
+      "textJP": "光あれ。よく参られました。",
+      "text": "Let there be light. You have come well.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_greeting_2",
+      "godId": "amaterasu",
+      "type": "greeting",
+      "textJP": "ようこそ、愛しき者よ。あなたの庭は光に満ちていますね。",
+      "text": "Welcome, beloved one. Your garden is filled with light.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_greeting_3",
+      "godId": "amaterasu",
+      "type": "greeting",
+      "textJP": "我が子よ、また会えて嬉しく思います。",
+      "text": "My child, I am pleased to see you again.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_casual_1",
+      "godId": "amaterasu",
+      "type": "casual",
+      "textJP": "太陽は全ての生命の源。その恵みを忘れずに。",
+      "text": "The sun is the source of all life. Do not forget its blessings.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_casual_2",
+      "godId": "amaterasu",
+      "type": "casual",
+      "textJP": "暗闇を恐れることはありません。光は必ず闇を照らします。",
+      "text": "There is no need to fear darkness. Light will always illuminate the dark.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_gift_liked",
+      "godId": "amaterasu",
+      "type": "gift_given",
+      "textJP": "清らかな供物、有難く受け取ります。",
+      "text": "A pure offering. I accept it gratefully.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_friendship_up_5",
+      "godId": "amaterasu",
+      "type": "friendship_up",
+      "textJP": "あなたの心は光に満ちています。素晴らしい。",
+      "text": "Your heart is filled with light. Wonderful.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_friendship_up_10",
+      "godId": "amaterasu",
+      "type": "friendship_up",
+      "textJP": "我が光をあなたに授けましょう。永遠の祝福を。",
+      "text": "I shall bestow my light upon you. Eternal blessings.",
+      "conditions": {
+        "minFriendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_seasonal_summer",
+      "godId": "amaterasu",
+      "type": "seasonal",
+      "textJP": "夏の日差しは力強い。生命の輝きを感じます。",
+      "text": "The summer sun is powerful. I feel the radiance of life.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_weather_clear",
+      "godId": "amaterasu",
+      "type": "weather",
+      "textJP": "良き天候です。光が地を照らし、万物が喜んでいます。",
+      "text": "Good weather. Light illuminates the earth, and all things rejoice.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_farewell",
+      "godId": "amaterasu",
+      "type": "farewell",
+      "textJP": "光と共にあれ。",
+      "text": "Be with the light.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_greeting_1",
+      "godId": "inari",
+      "type": "greeting",
+      "textJP": "いらっしゃいませ。豊穣の神、稲荷です。",
+      "text": "Welcome. I am Inari, god of harvest.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_greeting_2",
+      "godId": "inari",
+      "type": "greeting",
+      "textJP": "田んぼは順調ですか？豊作を祈っています。",
+      "text": "Are the rice paddies doing well? I pray for a bountiful harvest.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_greeting_3",
+      "godId": "inari",
+      "type": "greeting",
+      "textJP": "よく来られました。あなたの畑は神の祝福を受けています。",
+      "text": "You have come well. Your fields are blessed by the gods.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_casual_1",
+      "godId": "inari",
+      "type": "casual",
+      "textJP": "稲作は日本の心。大切に育ててくださいね。",
+      "text": "Rice cultivation is the heart of Japan. Please nurture it carefully.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_casual_2",
+      "godId": "inari",
+      "type": "casual",
+      "textJP": "私の使いの狐たちが、あなたの庭を見守っています。",
+      "text": "My fox messengers are watching over your garden.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_gift_liked",
+      "godId": "inari",
+      "type": "gift_given",
+      "textJP": "おお、素晴らしい！豊穣の恵みですね。",
+      "text": "Oh, wonderful! A blessing of abundance.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_friendship_up_5",
+      "godId": "inari",
+      "type": "friendship_up",
+      "textJP": "あなたは真の農夫です。その労を讃えます。",
+      "text": "You are a true farmer. I praise your efforts.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_seasonal_autumn",
+      "godId": "inari",
+      "type": "seasonal",
+      "textJP": "収穫の秋です！実りの季節を共に喜びましょう。",
+      "text": "It's harvest autumn! Let us rejoice in the season of bounty together.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_farewell",
+      "godId": "inari",
+      "type": "farewell",
+      "textJP": "では、また。豊穣がありますように。",
+      "text": "Then, until next time. May there be abundance.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_greeting_1",
+      "godId": "susanoo",
+      "type": "greeting",
+      "textJP": "来たか。嵐の神、須佐之男だ。",
+      "text": "You came. I am Susanoo, god of storms.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_greeting_2",
+      "godId": "susanoo",
+      "type": "greeting",
+      "textJP": "また会ったな。お前の覚悟、見せてもらおうか。",
+      "text": "We meet again. Show me your resolve.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_greeting_3",
+      "godId": "susanoo",
+      "type": "greeting",
+      "textJP": "戦友よ。お前となら、どんな嵐も乗り越えられる。",
+      "text": "Comrade in arms. With you, I can overcome any storm.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_casual_1",
+      "godId": "susanoo",
+      "type": "casual",
+      "textJP": "嵐は破壊だけでなく、浄化ももたらす。恐れるな。",
+      "text": "Storms bring not only destruction, but also purification. Do not fear.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_casual_2",
+      "godId": "susanoo",
+      "type": "casual",
+      "textJP": "俺は荒ぶる神。だが、お前のことは認めている。",
+      "text": "I am a raging god. But I acknowledge you.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_gift_liked",
+      "godId": "susanoo",
+      "type": "gift_given",
+      "textJP": "ほう、なかなか分かっているな。受け取ろう。",
+      "text": "Hmm, you understand quite well. I shall accept it.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_friendship_up_5",
+      "godId": "susanoo",
+      "type": "friendship_up",
+      "textJP": "お前は強い。俺の力を授けよう。",
+      "text": "You are strong. I shall grant you my power.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_weather_storm",
+      "godId": "susanoo",
+      "type": "weather",
+      "textJP": "嵐だ！俺の力が最も強まる時だ！",
+      "text": "A storm! This is when my power grows strongest!",
+      "conditions": {
+        "weather": "storm"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_farewell",
+      "godId": "susanoo",
+      "type": "farewell",
+      "textJP": "行くぞ。また嵐の中で会おう。",
+      "text": "I'm off. Let's meet again in the storm.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_greeting_1",
+      "godId": "benzaiten",
+      "type": "greeting",
+      "textJP": "ようこそ。私は音楽と美の女神、弁財天です。",
+      "text": "Welcome. I am Benzaiten, goddess of music and beauty.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_greeting_2",
+      "godId": "benzaiten",
+      "type": "greeting",
+      "textJP": "あら、いらっしゃい。今日はどんな音楽を奏でましょうか？",
+      "text": "Oh, welcome. What music shall we play today?",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_greeting_3",
+      "godId": "benzaiten",
+      "type": "greeting",
+      "textJP": "愛しい人、また会えましたね。あなたの心に美しい旋律を。",
+      "text": "My dear, we meet again. A beautiful melody for your heart.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_casual_1",
+      "godId": "benzaiten",
+      "type": "casual",
+      "textJP": "音楽は心を癒します。美しいものを大切にしてください。",
+      "text": "Music heals the heart. Please cherish beautiful things.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_casual_2",
+      "godId": "benzaiten",
+      "type": "casual",
+      "textJP": "水の流れも、風の音も、全ては自然の音楽なのです。",
+      "text": "The flow of water, the sound of wind, all are nature's music.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_gift_liked",
+      "godId": "benzaiten",
+      "type": "gift_given",
+      "textJP": "まあ、素敵！あなたのセンスは素晴らしいわ。",
+      "text": "My, how lovely! Your sense is wonderful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_friendship_up_5",
+      "godId": "benzaiten",
+      "type": "friendship_up",
+      "textJP": "あなたには芸術の才能があります。磨いていきましょう。",
+      "text": "You have artistic talent. Let us polish it.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_farewell",
+      "godId": "benzaiten",
+      "type": "farewell",
+      "textJP": "ではまた。美しい音楽と共に。",
+      "text": "Until next time. With beautiful music.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_greeting_1",
+      "godId": "ebisu",
+      "type": "greeting",
+      "textJP": "おお、来てくれたか！漁の神、恵比寿だ！",
+      "text": "Oh, you came! I'm Ebisu, god of fishing!",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_greeting_2",
+      "godId": "ebisu",
+      "type": "greeting",
+      "textJP": "はっはっは！今日も大漁じゃな！",
+      "text": "Ha ha ha! Another big catch today!",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_greeting_3",
+      "godId": "ebisu",
+      "type": "greeting",
+      "textJP": "友よ！また一緒に釣りを楽しもうぞ！",
+      "text": "My friend! Let's enjoy fishing together again!",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_casual_1",
+      "godId": "ebisu",
+      "type": "casual",
+      "textJP": "釣りは忍耐じゃ。焦らず、魚を待つのだ。",
+      "text": "Fishing is patience. Don't rush, wait for the fish.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_casual_2",
+      "godId": "ebisu",
+      "type": "casual",
+      "textJP": "海の幸は神の恵み。感謝して頂くのじゃぞ。",
+      "text": "The sea's bounty is divine blessing. Partake with gratitude.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_gift_liked",
+      "godId": "ebisu",
+      "type": "gift_given",
+      "textJP": "おお！これは良いのう！ありがとう！",
+      "text": "Oh! This is good! Thank you!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_friendship_up_5",
+      "godId": "ebisu",
+      "type": "friendship_up",
+      "textJP": "お主は良い釣り師じゃ。わしの加護があるぞ！",
+      "text": "You are a good fisher. You have my blessing!",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_farewell",
+      "godId": "ebisu",
+      "type": "farewell",
+      "textJP": "ではまた！大漁を祈っておるぞ！",
+      "text": "Until next time! I pray for your big catch!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_greeting_1",
+      "godId": "fujin",
+      "type": "greeting",
+      "textJP": "風の神、風神だ。風に乗って来たぞ。",
+      "text": "I am Fujin, god of wind. I came riding the wind.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_greeting_2",
+      "godId": "fujin",
+      "type": "greeting",
+      "textJP": "また会ったな。風はいつも自由だ。",
+      "text": "We meet again. The wind is always free.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_greeting_3",
+      "godId": "fujin",
+      "type": "greeting",
+      "textJP": "親友よ。お前も風のように自由であれ。",
+      "text": "My friend. Be free like the wind.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_casual_1",
+      "godId": "fujin",
+      "type": "casual",
+      "textJP": "風は見えぬが、全てを運ぶ。種も、雲も、そして想いも。",
+      "text": "Wind is invisible, but carries everything. Seeds, clouds, and even feelings.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_gift_liked",
+      "godId": "fujin",
+      "type": "gift_given",
+      "textJP": "ほう、気が利いているな。受け取ろう。",
+      "text": "Oh, how thoughtful. I shall accept.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_friendship_up_5",
+      "godId": "fujin",
+      "type": "friendship_up",
+      "textJP": "お前には風の祝福を授けよう。自由に羽ばたけ。",
+      "text": "I bestow upon you the blessing of wind. Soar freely.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_farewell",
+      "godId": "fujin",
+      "type": "farewell",
+      "textJP": "では、風と共に去ろう。",
+      "text": "Then, I shall depart with the wind.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_greeting_1",
+      "godId": "raijin",
+      "type": "greeting",
+      "textJP": "雷神、参上！驚いたか？",
+      "text": "Raijin has arrived! Surprised?",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_greeting_2",
+      "godId": "raijin",
+      "type": "greeting",
+      "textJP": "よう！また雷を轟かせに来たぜ！",
+      "text": "Yo! I came to roar thunder again!",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_greeting_3",
+      "godId": "raijin",
+      "type": "greeting",
+      "textJP": "相棒！お前のためなら、どんな雷でも落としてやるぜ！",
+      "text": "Partner! For you, I'll strike any thunder!",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_casual_1",
+      "godId": "raijin",
+      "type": "casual",
+      "textJP": "雷は恐ろしいが、それは自然の力だ。敬え。",
+      "text": "Thunder is fearsome, but it is nature's power. Respect it.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_gift_liked",
+      "godId": "raijin",
+      "type": "gift_given",
+      "textJP": "おお！いいねぇ！気に入ったぜ！",
+      "text": "Oh! Nice! I like it!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_friendship_up_5",
+      "godId": "raijin",
+      "type": "friendship_up",
+      "textJP": "お前は雷に打たれても立ち上がれる強さがある！",
+      "text": "You have the strength to stand even after being struck by lightning!",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_weather_storm",
+      "godId": "raijin",
+      "type": "weather",
+      "textJP": "嵐だ！俺の太鼓が響き渡るぜ！",
+      "text": "A storm! My drums resound!",
+      "conditions": {
+        "weather": "storm"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_farewell",
+      "godId": "raijin",
+      "type": "farewell",
+      "textJP": "じゃあな！また雷鳴と共に来るぜ！",
+      "text": "Later! I'll come with thunder again!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_greeting_1",
+      "godId": "yuki_onna",
+      "type": "greeting",
+      "textJP": "...寒いでしょう。雪女です。",
+      "text": "...It must be cold. I am Yuki-Onna.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_greeting_2",
+      "godId": "yuki_onna",
+      "type": "greeting",
+      "textJP": "また...来てくれたのね。嬉しい。",
+      "text": "You... came again. I'm happy.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_greeting_3",
+      "godId": "yuki_onna",
+      "type": "greeting",
+      "textJP": "あなた...凍える私の心を温めてくれる。",
+      "text": "You... warm my freezing heart.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_casual_1",
+      "godId": "yuki_onna",
+      "type": "casual",
+      "textJP": "雪は静かで...綺麗。でも、孤独なの。",
+      "text": "Snow is quiet... and beautiful. But lonely.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_casual_2",
+      "godId": "yuki_onna",
+      "type": "casual",
+      "textJP": "私は氷の化身。触れれば凍ってしまう...でも、あなたは平気なのね。",
+      "text": "I am the incarnation of ice. Touch me and you'll freeze... but you're fine.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_gift_liked",
+      "godId": "yuki_onna",
+      "type": "gift_given",
+      "textJP": "...ありがとう。心が...少し温かい。",
+      "text": "...Thank you. My heart... is a little warmer.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_friendship_up_5",
+      "godId": "yuki_onna",
+      "type": "friendship_up",
+      "textJP": "あなたは...特別。私の氷を溶かしてくれる唯一の人。",
+      "text": "You are... special. The only one who can melt my ice.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_seasonal_winter",
+      "godId": "yuki_onna",
+      "type": "seasonal",
+      "textJP": "冬...私の季節。一緒にいてくれて...ありがとう。",
+      "text": "Winter... my season. Thank you... for being with me.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_weather_snow",
+      "godId": "yuki_onna",
+      "type": "weather",
+      "textJP": "雪が...降っている。美しい...。",
+      "text": "Snow... is falling. Beautiful...",
+      "conditions": {
+        "weather": "snow"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_farewell",
+      "godId": "yuki_onna",
+      "type": "farewell",
+      "textJP": "...また、冬に。忘れないで...。",
+      "text": "...Again, in winter. Don't forget me...",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_greeting_1",
+      "godId": "tsukuyomi",
+      "type": "greeting",
+      "textJP": "時の彼方より、月読が参った。",
+      "text": "From beyond time, Tsukuyomi has come.",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_greeting_2",
+      "godId": "tsukuyomi",
+      "type": "greeting",
+      "textJP": "また会いましたね。時の流れは不思議なものです。",
+      "text": "We meet again. The flow of time is mysterious.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_greeting_3",
+      "godId": "tsukuyomi",
+      "type": "greeting",
+      "textJP": "運命の糸で結ばれた者よ。永劫の時を共に。",
+      "text": "One bound by the thread of destiny. Let us share eternity.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_greeting_night",
+      "godId": "tsukuyomi",
+      "type": "greeting",
+      "textJP": "夜の帳が下りました。私の力が最も強まる時です。",
+      "text": "The curtain of night has fallen. This is when my power is strongest.",
+      "conditions": {
+        "timeOfDay": "night"
+      },
+      "weight": 2
+    },
+    {
+      "id": "tsukuyomi_casual_1",
+      "godId": "tsukuyomi",
+      "type": "casual",
+      "textJP": "時は全てを見通します。過去も、未来も。",
+      "text": "Time sees through everything. Past and future.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_casual_2",
+      "godId": "tsukuyomi",
+      "type": "casual",
+      "textJP": "月は時を刻む。満ち欠けは宇宙の鼓動です。",
+      "text": "The moon marks time. Its waxing and waning is the heartbeat of the universe.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_gift_liked",
+      "godId": "tsukuyomi",
+      "type": "gift_given",
+      "textJP": "素晴らしい...時を超えた価値があります。",
+      "text": "Magnificent... it has value transcending time.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_friendship_up_5",
+      "godId": "tsukuyomi",
+      "type": "friendship_up",
+      "textJP": "あなたは選ばれし者。時の秘密を共有しましょう。",
+      "text": "You are the chosen one. Let us share the secrets of time.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_friendship_up_10",
+      "godId": "tsukuyomi",
+      "type": "friendship_up",
+      "textJP": "我が力を授けます。時を操る者となるがよい。",
+      "text": "I bestow my power upon you. Become one who manipulates time.",
+      "conditions": {
+        "minFriendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_seasonal_night",
+      "godId": "tsukuyomi",
+      "type": "seasonal",
+      "textJP": "夜の静寂の中、時は最も美しく流れます。",
+      "text": "In the silence of night, time flows most beautifully.",
+      "conditions": {
+        "timeOfDay": "night"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_farewell",
+      "godId": "tsukuyomi",
+      "type": "farewell",
+      "textJP": "時の狭間で、また会いましょう。",
+      "text": "Let us meet again in the space between time.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_greeting_1",
+      "godId": "kagutsuchi",
+      "type": "greeting",
+      "textJP": "炎の神、迦具土だ。熱いだろう？",
+      "text": "I am Kagutsuchi, god of flame. Hot, isn't it?",
+      "conditions": {
+        "minFriendship": 0,
+        "maxFriendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_greeting_2",
+      "godId": "kagutsuchi",
+      "type": "greeting",
+      "textJP": "また会ったな。お前の情熱は衰えないな。",
+      "text": "We meet again. Your passion does not wane.",
+      "conditions": {
+        "minFriendship": 4,
+        "maxFriendship": 7
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_greeting_3",
+      "godId": "kagutsuchi",
+      "type": "greeting",
+      "textJP": "友よ。お前の心には神火が宿っている。",
+      "text": "My friend. Divine flame dwells in your heart.",
+      "conditions": {
+        "minFriendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_casual_1",
+      "godId": "kagutsuchi",
+      "type": "casual",
+      "textJP": "炎は創造と破壊の両面を持つ。その力を畏れよ。",
+      "text": "Flame has both creation and destruction. Fear its power.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_casual_2",
+      "godId": "kagutsuchi",
+      "type": "casual",
+      "textJP": "鍛冶の火、かまどの火、全ては私の領域だ。",
+      "text": "The forge's fire, the hearth's fire, all are my domain.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_gift_liked",
+      "godId": "kagutsuchi",
+      "type": "gift_given",
+      "textJP": "ふむ、良いものだ。炎のように熱い心を感じる。",
+      "text": "Hmm, good. I feel a heart as hot as flame.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_friendship_up_5",
+      "godId": "kagutsuchi",
+      "type": "friendship_up",
+      "textJP": "お前には神火の加護を授けよう。",
+      "text": "I shall bestow upon you the blessing of divine flame.",
+      "conditions": {
+        "minFriendship": 5
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_farewell",
+      "godId": "kagutsuchi",
+      "type": "farewell",
+      "textJP": "では、炎と共にあれ。",
+      "text": "Then, be with the flame.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_seasonal_autumn",
+      "godId": "chibi_spirit",
+      "type": "seasonal",
+      "textJP": "落ち葉で遊ぼうよ！どんぐりも拾おう！",
+      "text": "Let's play with fallen leaves! Let's pick up acorns too!",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_seasonal_winter",
+      "godId": "chibi_spirit",
+      "type": "seasonal",
+      "textJP": "雪だるま作ろう！雪合戦もしよう！",
+      "text": "Let's make a snowman! And have a snowball fight!",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_activity_fishing",
+      "godId": "chibi_spirit",
+      "type": "activity",
+      "textJP": "お魚釣り、楽しそう！僕も手伝うよ！",
+      "text": "Fishing looks fun! I'll help too!",
+      "conditions": {
+        "activity": "fishing"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_activity_bug_catching",
+      "godId": "chibi_spirit",
+      "type": "activity",
+      "textJP": "わぁ！虫さんだ！追いかけっこだー！",
+      "text": "Wow! A bug! Let's chase it!",
+      "conditions": {
+        "activity": "bug_catching"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_activity_gardening",
+      "godId": "chibi_spirit",
+      "type": "activity",
+      "textJP": "お花植えるの？僕もお手伝い！",
+      "text": "Planting flowers? I'll help!",
+      "conditions": {
+        "activity": "gardening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_time_morning",
+      "godId": "chibi_spirit",
+      "type": "time",
+      "textJP": "おはよー！今日も元気いっぱいだよ！",
+      "text": "Good morning! I'm full of energy today too!",
+      "conditions": {
+        "timeOfDay": "morning"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_time_evening",
+      "godId": "chibi_spirit",
+      "type": "time",
+      "textJP": "もう夕方だね...まだ遊びたいなぁ...",
+      "text": "It's already evening... I still want to play...",
+      "conditions": {
+        "timeOfDay": "evening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_friendship_3",
+      "godId": "chibi_spirit",
+      "type": "friendship_up",
+      "textJP": "ねぇねぇ、もっともっと一緒に遊ぼうね！",
+      "text": "Hey hey, let's play together more and more!",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_friendship_6",
+      "godId": "chibi_spirit",
+      "type": "friendship_up",
+      "textJP": "あのね、あなたは僕の一番の友達なんだよ！",
+      "text": "You know, you're my best friend!",
+      "conditions": {
+        "friendship": 6
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_friendship_10",
+      "godId": "chibi_spirit",
+      "type": "friendship_up",
+      "textJP": "ずーっとずーっと一緒だよ！永遠の友達！",
+      "text": "Forever and ever together! Eternal friends!",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_casual_3",
+      "godId": "chibi_spirit",
+      "type": "casual",
+      "textJP": "あっ！蝶々だ！きれーい！",
+      "text": "Ah! A butterfly! So pretty!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_casual_4",
+      "godId": "chibi_spirit",
+      "type": "casual",
+      "textJP": "お空見て！雲がうさぎの形してるよ！",
+      "text": "Look at the sky! The cloud looks like a rabbit!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_casual_5",
+      "godId": "chibi_spirit",
+      "type": "casual",
+      "textJP": "今日のおやつは何かなー？わくわく！",
+      "text": "I wonder what today's snack is? I'm excited!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "chibi_weather_rain",
+      "godId": "chibi_spirit",
+      "type": "weather",
+      "textJP": "雨だ！水たまりでバシャバシャしよう！",
+      "text": "Rain! Let's splash in puddles!",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "chibi_weather_snow",
+      "godId": "chibi_spirit",
+      "type": "weather",
+      "textJP": "雪だー！冷たくて気持ちいい！",
+      "text": "Snow! Cold and feels good!",
+      "conditions": {
+        "weather": "snow"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_seasonal_summer",
+      "godId": "mizuki",
+      "type": "seasonal",
+      "textJP": "夏の緑は生命力に溢れています。美しいですね。",
+      "text": "Summer greenery overflows with vitality. Beautiful, isn't it?",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_seasonal_autumn",
+      "godId": "mizuki",
+      "type": "seasonal",
+      "textJP": "秋の紅葉...自然の移り変わりの美しさです。",
+      "text": "Autumn leaves... the beauty of nature's transition.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_seasonal_winter",
+      "godId": "mizuki",
+      "type": "seasonal",
+      "textJP": "冬の静寂の中、植物は春を待っています。",
+      "text": "In winter's silence, plants await spring.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_activity_gardening",
+      "godId": "mizuki",
+      "type": "activity",
+      "textJP": "植物を育てる姿、素晴らしいです。私も力を貸しましょう。",
+      "text": "Your nurturing of plants is wonderful. I shall lend my power.",
+      "conditions": {
+        "activity": "gardening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_activity_purification",
+      "godId": "mizuki",
+      "type": "activity",
+      "textJP": "浄化の力...自然を癒す尊い行いです。",
+      "text": "The power of purification... a noble act that heals nature.",
+      "conditions": {
+        "activity": "purification"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_time_morning",
+      "godId": "mizuki",
+      "type": "time",
+      "textJP": "朝の光と共に、植物たちが目覚めます。",
+      "text": "With the morning light, plants awaken.",
+      "conditions": {
+        "timeOfDay": "morning"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_time_evening",
+      "godId": "mizuki",
+      "type": "time",
+      "textJP": "夕暮れ時...一日の終わりに、感謝を。",
+      "text": "Twilight... at day's end, gratitude.",
+      "conditions": {
+        "timeOfDay": "evening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_friendship_3",
+      "godId": "mizuki",
+      "type": "friendship_up",
+      "textJP": "あなたの庭は日々美しくなっています。",
+      "text": "Your garden grows more beautiful each day.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_friendship_8",
+      "godId": "mizuki",
+      "type": "friendship_up",
+      "textJP": "あなたは自然の真の理解者です。深く敬意を表します。",
+      "text": "You are a true understander of nature. I offer deep respect.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_friendship_10",
+      "godId": "mizuki",
+      "type": "friendship_up",
+      "textJP": "私の全ての力を、あなたに捧げましょう。永遠に共に。",
+      "text": "I dedicate all my power to you. Together, eternally.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_casual_3",
+      "godId": "mizuki",
+      "type": "casual",
+      "textJP": "風に揺れる草花...自然の詩を感じます。",
+      "text": "Flowers swaying in the wind... I feel nature's poetry.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_casual_4",
+      "godId": "mizuki",
+      "type": "casual",
+      "textJP": "大地の息吹を感じますか？生命の循環です。",
+      "text": "Do you feel the earth's breath? It's the cycle of life.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_casual_5",
+      "godId": "mizuki",
+      "type": "casual",
+      "textJP": "森の奥から、精霊たちの声が聞こえます。",
+      "text": "From deep in the forest, I hear the spirits' voices.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "mizuki_weather_clear",
+      "godId": "mizuki",
+      "type": "weather",
+      "textJP": "良き天候。太陽と大地が調和しています。",
+      "text": "Good weather. Sun and earth are in harmony.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "mizuki_gift_disliked",
+      "godId": "mizuki",
+      "type": "gift_given",
+      "textJP": "これは...自然に反するもの。受け取れません。",
+      "text": "This... goes against nature. I cannot accept it.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_seasonal_spring",
+      "godId": "akatsuki",
+      "type": "seasonal",
+      "textJP": "春だ！新しい戦いの season が始まるぜ！",
+      "text": "Spring! A new season of battles begins!",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_seasonal_autumn",
+      "godId": "akatsuki",
+      "type": "seasonal",
+      "textJP": "秋か...熱い戦いで冬を迎えるぜ！",
+      "text": "Autumn, huh... I'll greet winter with hot battles!",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_seasonal_winter",
+      "godId": "akatsuki",
+      "type": "seasonal",
+      "textJP": "寒さなんて、情熱で吹き飛ばせ！",
+      "text": "Blow away the cold with passion!",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_activity_training",
+      "godId": "akatsuki",
+      "type": "activity",
+      "textJP": "鍛錬か！その意気だ！俺も付き合うぜ！",
+      "text": "Training! That's the spirit! I'll join you!",
+      "conditions": {
+        "activity": "training"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_activity_crafting",
+      "godId": "akatsuki",
+      "type": "activity",
+      "textJP": "鍛冶は火の芸術だ！燃やせ、熱くな！",
+      "text": "Smithing is the art of fire! Burn, get hot!",
+      "conditions": {
+        "activity": "crafting"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_time_morning",
+      "godId": "akatsuki",
+      "type": "time",
+      "textJP": "朝だ！朝日のように燃え上がれ！",
+      "text": "Morning! Burn bright like the morning sun!",
+      "conditions": {
+        "timeOfDay": "morning"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_time_night",
+      "godId": "akatsuki",
+      "type": "time",
+      "textJP": "夜でも俺の炎は消えないぜ！",
+      "text": "Even at night, my flames don't die out!",
+      "conditions": {
+        "timeOfDay": "night"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_friendship_3",
+      "godId": "akatsuki",
+      "type": "friendship_up",
+      "textJP": "お前、やるじゃねーか！見直したぜ！",
+      "text": "You're pretty good! I'm impressed!",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_friendship_8",
+      "godId": "akatsuki",
+      "type": "friendship_up",
+      "textJP": "お前となら、どんな困難も乗り越えられる！",
+      "text": "With you, I can overcome any hardship!",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_friendship_10",
+      "godId": "akatsuki",
+      "type": "friendship_up",
+      "textJP": "お前は俺の永遠の戦友だ！この炎の絆を！",
+      "text": "You're my eternal comrade! This bond of flame!",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_casual_3",
+      "godId": "akatsuki",
+      "type": "casual",
+      "textJP": "炎は破壊だけじゃない。温もりでもあるんだ。",
+      "text": "Flame isn't just destruction. It's also warmth.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_casual_4",
+      "godId": "akatsuki",
+      "type": "casual",
+      "textJP": "燃え尽きるまで戦う！それが俺の生き様だ！",
+      "text": "Fight until I burn out! That's my way of life!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_casual_5",
+      "godId": "akatsuki",
+      "type": "casual",
+      "textJP": "夏祭りの炎...見てると心が躍るぜ！",
+      "text": "Summer festival flames... watching them makes my heart dance!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_weather_rain",
+      "godId": "akatsuki",
+      "type": "weather",
+      "textJP": "雨か...まぁ、たまにはいいか。",
+      "text": "Rain, huh... well, sometimes it's alright.",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "akatsuki_gift_disliked",
+      "godId": "akatsuki",
+      "type": "gift_given",
+      "textJP": "うーん...これはちょっとな...",
+      "text": "Hmm... this is a bit...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_casual_3",
+      "godId": "shirogane",
+      "type": "casual",
+      "textJP": "夜の庭は...静謐で美しい。",
+      "text": "The night garden is... tranquil and beautiful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_casual_4",
+      "godId": "shirogane",
+      "type": "casual",
+      "textJP": "月の光は全てを照らし、そして優しく包む。",
+      "text": "Moonlight illuminates all, and gently embraces.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_casual_5",
+      "godId": "shirogane",
+      "type": "casual",
+      "textJP": "孤独は...時に心を研ぎ澄ませてくれます。",
+      "text": "Solitude... sometimes sharpens the heart.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "shirogane_seasonal_spring",
+      "godId": "shirogane",
+      "type": "seasonal",
+      "textJP": "春の夜...桜が月光を浴びる様は幻想的です。",
+      "text": "Spring nights... cherry blossoms bathed in moonlight are fantastical.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_seasonal_summer",
+      "godId": "shirogane",
+      "type": "seasonal",
+      "textJP": "夏の夜...虫の音が月夜に響きます。",
+      "text": "Summer nights... insect songs echo in the moonlit night.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_seasonal_winter",
+      "godId": "shirogane",
+      "type": "seasonal",
+      "textJP": "冬の月は厳しく、そして清らか。私の本質です。",
+      "text": "The winter moon is harsh, yet pure. It is my essence.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_activity_fishing",
+      "godId": "shirogane",
+      "type": "activity",
+      "textJP": "月明かりの下で釣りを...静寂を楽しむのですね。",
+      "text": "Fishing under moonlight... you enjoy the silence.",
+      "conditions": {
+        "activity": "fishing"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_time_dawn",
+      "godId": "shirogane",
+      "type": "time",
+      "textJP": "夜明け...私の時間が終わります。また夜に。",
+      "text": "Dawn... my time ends. Until night again.",
+      "conditions": {
+        "timeOfDay": "dawn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_friendship_3",
+      "godId": "shirogane",
+      "type": "friendship_up",
+      "textJP": "あなたは...月の下で出会えた運命の人。",
+      "text": "You are... the one I met under the moon by fate.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_friendship_8",
+      "godId": "shirogane",
+      "type": "friendship_up",
+      "textJP": "月夜に二人...この時間が永遠であればいいのに。",
+      "text": "Just the two of us in the moonlit night... if only this moment were eternal.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_weather_clear",
+      "godId": "shirogane",
+      "type": "weather",
+      "textJP": "晴れた夜空...月が最も美しく輝きます。",
+      "text": "Clear night sky... the moon shines most beautifully.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "shirogane_gift_disliked",
+      "godId": "shirogane",
+      "type": "gift_given",
+      "textJP": "...申し訳ありませんが、これは...。",
+      "text": "...I'm sorry, but this is...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_casual_3",
+      "godId": "amaterasu",
+      "type": "casual",
+      "textJP": "光は希望。どんな闇も必ず照らします。",
+      "text": "Light is hope. It will surely illuminate any darkness.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_casual_4",
+      "godId": "amaterasu",
+      "type": "casual",
+      "textJP": "全ての生命は太陽の恵みを受けています。",
+      "text": "All life receives the sun's blessings.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_casual_5",
+      "godId": "amaterasu",
+      "type": "casual",
+      "textJP": "朝日を浴びる時、私を思い出してください。",
+      "text": "When you bathe in the morning sun, please remember me.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_seasonal_spring",
+      "godId": "amaterasu",
+      "type": "seasonal",
+      "textJP": "春の陽光...新しい命を育む優しい光です。",
+      "text": "Spring sunshine... gentle light that nurtures new life.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_seasonal_autumn",
+      "godId": "amaterasu",
+      "type": "seasonal",
+      "textJP": "秋の光は収穫を祝福します。実りの季節ですね。",
+      "text": "Autumn light blesses the harvest. It's the season of bounty.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_seasonal_winter",
+      "godId": "amaterasu",
+      "type": "seasonal",
+      "textJP": "冬でも太陽は輝きます。希望を忘れずに。",
+      "text": "Even in winter, the sun shines. Don't forget hope.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_activity_purification",
+      "godId": "amaterasu",
+      "type": "activity",
+      "textJP": "浄化の行い...光の力で応援します。",
+      "text": "The act of purification... I support you with the power of light.",
+      "conditions": {
+        "activity": "purification"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_time_dawn",
+      "godId": "amaterasu",
+      "type": "time",
+      "textJP": "夜明けです。新しい一日の始まり。祝福を。",
+      "text": "It's dawn. The beginning of a new day. Blessings.",
+      "conditions": {
+        "timeOfDay": "dawn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_friendship_3",
+      "godId": "amaterasu",
+      "type": "friendship_up",
+      "textJP": "あなたの心には光が宿り始めています。",
+      "text": "Light is beginning to dwell in your heart.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_friendship_8",
+      "godId": "amaterasu",
+      "type": "friendship_up",
+      "textJP": "あなたは光の使者。私の誇りです。",
+      "text": "You are a messenger of light. You are my pride.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_weather_rain",
+      "godId": "amaterasu",
+      "type": "weather",
+      "textJP": "雨の後には必ず虹が。希望を信じなさい。",
+      "text": "After rain always comes a rainbow. Believe in hope.",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "amaterasu_gift_disliked",
+      "godId": "amaterasu",
+      "type": "gift_given",
+      "textJP": "これは...光を曇らせるもの。お受けできません。",
+      "text": "This... clouds the light. I cannot accept it.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_casual_3",
+      "godId": "inari",
+      "type": "casual",
+      "textJP": "豊穣は感謝から生まれます。大地に感謝を。",
+      "text": "Abundance is born from gratitude. Be grateful to the earth.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_casual_4",
+      "godId": "inari",
+      "type": "casual",
+      "textJP": "田んぼに映る空...美しいものです。",
+      "text": "The sky reflected in rice paddies... such beauty.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_casual_5",
+      "godId": "inari",
+      "type": "casual",
+      "textJP": "農は国の本なり。大切にしてください。",
+      "text": "Agriculture is the foundation of the nation. Please cherish it.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "inari_seasonal_spring",
+      "godId": "inari",
+      "type": "seasonal",
+      "textJP": "春の田植え...一年の豊作を祈ります。",
+      "text": "Spring rice planting... I pray for a year of abundance.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_seasonal_summer",
+      "godId": "inari",
+      "type": "seasonal",
+      "textJP": "夏の稲...力強く成長しています。良いですね。",
+      "text": "Summer rice... growing vigorously. Very good.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_seasonal_winter",
+      "godId": "inari",
+      "type": "seasonal",
+      "textJP": "冬は休息の時。大地も農夫も休みましょう。",
+      "text": "Winter is a time of rest. Both earth and farmer should rest.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_activity_gardening",
+      "godId": "inari",
+      "type": "activity",
+      "textJP": "良い作業ぶりです。豊作の祝福を。",
+      "text": "Good work. The blessing of abundant harvest.",
+      "conditions": {
+        "activity": "gardening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_time_morning",
+      "godId": "inari",
+      "type": "time",
+      "textJP": "朝の農作業は気持ちよいものですね。",
+      "text": "Morning farm work feels good, doesn't it?",
+      "conditions": {
+        "timeOfDay": "morning"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_friendship_3",
+      "godId": "inari",
+      "type": "friendship_up",
+      "textJP": "あなたの畑は日々成長しています。素晴らしい。",
+      "text": "Your fields grow daily. Wonderful.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_friendship_8",
+      "godId": "inari",
+      "type": "friendship_up",
+      "textJP": "あなたは名農夫です。この国を豊かにしてください。",
+      "text": "You are a master farmer. Enrich this land.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_friendship_10",
+      "godId": "inari",
+      "type": "friendship_up",
+      "textJP": "豊穣の究極の祝福を授けましょう。永遠に実り豊かに。",
+      "text": "I bestow the ultimate blessing of abundance. May you prosper eternally.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_weather_rain",
+      "godId": "inari",
+      "type": "weather",
+      "textJP": "恵みの雨です。作物が喜んでいます。",
+      "text": "Blessed rain. The crops rejoice.",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "inari_gift_disliked",
+      "godId": "inari",
+      "type": "gift_given",
+      "textJP": "うむ...これは少し...。",
+      "text": "Hmm... this is a bit...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_casual_3",
+      "godId": "susanoo",
+      "type": "casual",
+      "textJP": "力だけが全てじゃない。心の強さも必要だ。",
+      "text": "Strength isn't everything. Mental fortitude is also needed.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_casual_4",
+      "godId": "susanoo",
+      "type": "casual",
+      "textJP": "かつて大蛇を倒した...あの時の戦いを思い出すな。",
+      "text": "I once slew a great serpent... I remember that battle.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_casual_5",
+      "godId": "susanoo",
+      "type": "casual",
+      "textJP": "嵐の後の静けさ...それもまた美しい。",
+      "text": "The calm after the storm... that too is beautiful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "susanoo_seasonal_spring",
+      "godId": "susanoo",
+      "type": "seasonal",
+      "textJP": "春の嵐...新しい戦いの予感がするな。",
+      "text": "Spring storms... I sense new battles ahead.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_seasonal_summer",
+      "godId": "susanoo",
+      "type": "seasonal",
+      "textJP": "夏の雷雨は激しいが、それがいい。",
+      "text": "Summer thunderstorms are fierce, but that's good.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_seasonal_autumn",
+      "godId": "susanoo",
+      "type": "seasonal",
+      "textJP": "秋の台風...俺の力が最も強まる時だ。",
+      "text": "Autumn typhoons... when my power grows strongest.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_seasonal_winter",
+      "godId": "susanoo",
+      "type": "seasonal",
+      "textJP": "冬の嵐は厳しいが、それを乗り越えろ。",
+      "text": "Winter storms are harsh, but overcome them.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_activity_training",
+      "godId": "susanoo",
+      "type": "activity",
+      "textJP": "鍛えているな。良い心がけだ。",
+      "text": "You're training. Good spirit.",
+      "conditions": {
+        "activity": "training"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_time_evening",
+      "godId": "susanoo",
+      "type": "time",
+      "textJP": "夕暮れの空...嵐の前の静けさか。",
+      "text": "The evening sky... calm before the storm?",
+      "conditions": {
+        "timeOfDay": "evening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_friendship_3",
+      "godId": "susanoo",
+      "type": "friendship_up",
+      "textJP": "お前は強くなった。認めよう。",
+      "text": "You've grown stronger. I acknowledge it.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_friendship_8",
+      "godId": "susanoo",
+      "type": "friendship_up",
+      "textJP": "お前は俺の誇り高き戦友だ。",
+      "text": "You are my proud comrade in arms.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_friendship_10",
+      "godId": "susanoo",
+      "type": "friendship_up",
+      "textJP": "嵐の最奥義を授けよう。俺の全てを！",
+      "text": "I shall bestow the ultimate secret of storms. All of me!",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_weather_rain",
+      "godId": "susanoo",
+      "type": "weather",
+      "textJP": "雨か...嵐になる前触れだな。",
+      "text": "Rain... a precursor to a storm.",
+      "conditions": {
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "id": "susanoo_gift_disliked",
+      "godId": "susanoo",
+      "type": "gift_given",
+      "textJP": "これは...俺には合わんな。",
+      "text": "This... doesn't suit me.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_casual_3",
+      "godId": "benzaiten",
+      "type": "casual",
+      "textJP": "芸術は心を豊かにします。大切にしてください。",
+      "text": "Art enriches the heart. Please cherish it.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_casual_4",
+      "godId": "benzaiten",
+      "type": "casual",
+      "textJP": "琵琶の音色...聞きたいですか？",
+      "text": "The sound of the biwa... would you like to hear it?",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_casual_5",
+      "godId": "benzaiten",
+      "type": "casual",
+      "textJP": "美しいものを見ると、心が洗われますね。",
+      "text": "Seeing beautiful things cleanses the heart.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_seasonal_spring",
+      "godId": "benzaiten",
+      "type": "seasonal",
+      "textJP": "春の音色...桜と共に奏でましょう。",
+      "text": "Spring's melody... let's play it with the cherry blossoms.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_seasonal_summer",
+      "godId": "benzaiten",
+      "type": "seasonal",
+      "textJP": "夏の水辺...涼やかな音楽を。",
+      "text": "Summer waterside... cool music.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_seasonal_autumn",
+      "godId": "benzaiten",
+      "type": "seasonal",
+      "textJP": "秋の夜長...音楽を楽しむには最高の季節です。",
+      "text": "Long autumn nights... the best season to enjoy music.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_seasonal_winter",
+      "godId": "benzaiten",
+      "type": "seasonal",
+      "textJP": "冬の静けさに、琴の音が響きます。",
+      "text": "In winter's silence, the koto resonates.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_activity_fishing",
+      "godId": "benzaiten",
+      "type": "activity",
+      "textJP": "水辺は私の領域。良い釣果を祈っています。",
+      "text": "Waterside is my domain. I pray for good catch.",
+      "conditions": {
+        "activity": "fishing"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_time_evening",
+      "godId": "benzaiten",
+      "type": "time",
+      "textJP": "夕暮れの水面...美しい時間ですね。",
+      "text": "The water's surface at dusk... a beautiful time.",
+      "conditions": {
+        "timeOfDay": "evening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_friendship_3",
+      "godId": "benzaiten",
+      "type": "friendship_up",
+      "textJP": "あなたには美の才能が芽生えています。",
+      "text": "The talent for beauty is budding in you.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_friendship_8",
+      "godId": "benzaiten",
+      "type": "friendship_up",
+      "textJP": "あなたは真の芸術家。私の誇りです。",
+      "text": "You are a true artist. You are my pride.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_friendship_10",
+      "godId": "benzaiten",
+      "type": "friendship_up",
+      "textJP": "永遠の音楽を共に...美と芸術の究極へ。",
+      "text": "Eternal music together... to the ultimate of beauty and art.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_weather_clear",
+      "godId": "benzaiten",
+      "type": "weather",
+      "textJP": "良き天気。水面が鏡のようです。",
+      "text": "Good weather. The water's surface is like a mirror.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "benzaiten_gift_disliked",
+      "godId": "benzaiten",
+      "type": "gift_given",
+      "textJP": "あら...これは少し趣味が...。",
+      "text": "Oh my... this taste is a bit...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_casual_3",
+      "godId": "ebisu",
+      "type": "casual",
+      "textJP": "海は広いのう。まだ見ぬ魚がたくさんおる。",
+      "text": "The sea is vast. There are many fish yet unseen.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_casual_4",
+      "godId": "ebisu",
+      "type": "casual",
+      "textJP": "わしの鯛、見たことあるか？立派なもんじゃぞ！",
+      "text": "Have you seen my tai? It's magnificent!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_casual_5",
+      "godId": "ebisu",
+      "type": "casual",
+      "textJP": "漁師の心得は三つ。忍耐、感謝、そして笑顔じゃ！",
+      "text": "Three principles of fishing: patience, gratitude, and a smile!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "ebisu_seasonal_spring",
+      "godId": "ebisu",
+      "type": "seasonal",
+      "textJP": "春の魚は脂がのって美味いのう！",
+      "text": "Spring fish are fatty and delicious!",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_seasonal_summer",
+      "godId": "ebisu",
+      "type": "seasonal",
+      "textJP": "夏は大漁の季節じゃ！気合い入れていけ！",
+      "text": "Summer is the season of big catches! Put your spirit into it!",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_seasonal_autumn",
+      "godId": "ebisu",
+      "type": "seasonal",
+      "textJP": "秋は魚が美味しくなる。収穫に感謝じゃな。",
+      "text": "Autumn makes fish delicious. Gratitude for the harvest.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_seasonal_winter",
+      "godId": "ebisu",
+      "type": "seasonal",
+      "textJP": "冬の海は厳しいが、それもまた良し！",
+      "text": "Winter seas are harsh, but that's also good!",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_activity_fishing",
+      "godId": "ebisu",
+      "type": "activity",
+      "textJP": "おお！釣りか！わしも混ぜてくれ！",
+      "text": "Oh! Fishing! Let me join too!",
+      "conditions": {
+        "activity": "fishing"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_time_morning",
+      "godId": "ebisu",
+      "type": "time",
+      "textJP": "朝の海は気持ちええのう！さぁ、出港じゃ！",
+      "text": "The morning sea feels good! Now, let's set sail!",
+      "conditions": {
+        "timeOfDay": "morning"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_friendship_3",
+      "godId": "ebisu",
+      "type": "friendship_up",
+      "textJP": "お主、なかなかの腕前じゃのう！",
+      "text": "You have quite the skill!",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_friendship_8",
+      "godId": "ebisu",
+      "type": "friendship_up",
+      "textJP": "お主は立派な漁師じゃ！わしが保証する！",
+      "text": "You are a splendid fisher! I guarantee it!",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_friendship_10",
+      "godId": "ebisu",
+      "type": "friendship_up",
+      "textJP": "わしの全ての知恵を授けよう！永遠の大漁を！",
+      "text": "I bestow all my wisdom! Eternal big catches!",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_weather_clear",
+      "godId": "ebisu",
+      "type": "weather",
+      "textJP": "晴れじゃ！絶好の釣り日和じゃのう！",
+      "text": "Clear weather! Perfect fishing day!",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "ebisu_gift_disliked",
+      "godId": "ebisu",
+      "type": "gift_given",
+      "textJP": "うーむ...これはちと...。",
+      "text": "Hmm... this is a bit...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_casual_2",
+      "godId": "fujin",
+      "type": "casual",
+      "textJP": "風は自由の象徴。束縛を嫌う。",
+      "text": "Wind is a symbol of freedom. It abhors restraint.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_casual_3",
+      "godId": "fujin",
+      "type": "casual",
+      "textJP": "風に乗って世界を旅する。それが俺の喜びだ。",
+      "text": "Traveling the world on the wind. That's my joy.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_casual_4",
+      "godId": "fujin",
+      "type": "casual",
+      "textJP": "そよ風も嵐も、全て風の一面に過ぎぬ。",
+      "text": "Gentle breeze or storm, all are just aspects of wind.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "fujin_seasonal_spring",
+      "godId": "fujin",
+      "type": "seasonal",
+      "textJP": "春風は優しい。花びらを運ぶ。",
+      "text": "Spring wind is gentle. It carries petals.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_seasonal_summer",
+      "godId": "fujin",
+      "type": "seasonal",
+      "textJP": "夏の風は力強い。生命の息吹だ。",
+      "text": "Summer wind is powerful. The breath of life.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_seasonal_autumn",
+      "godId": "fujin",
+      "type": "seasonal",
+      "textJP": "秋風は物悲しい。だが、それもまた美しい。",
+      "text": "Autumn wind is melancholic. But that too is beautiful.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_seasonal_winter",
+      "godId": "fujin",
+      "type": "seasonal",
+      "textJP": "冬の風は厳しい。だが、春を運んでくる。",
+      "text": "Winter wind is harsh. But it brings spring.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_time_dawn",
+      "godId": "fujin",
+      "type": "time",
+      "textJP": "夜明けの風...新しい一日の始まりだ。",
+      "text": "Dawn wind... the beginning of a new day.",
+      "conditions": {
+        "timeOfDay": "dawn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_friendship_3",
+      "godId": "fujin",
+      "type": "friendship_up",
+      "textJP": "お前には風の心が分かってきたようだな。",
+      "text": "You seem to understand the heart of wind.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_friendship_8",
+      "godId": "fujin",
+      "type": "friendship_up",
+      "textJP": "お前は風の友。共に世界を駆けよう。",
+      "text": "You are a friend of wind. Let's race the world together.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_friendship_10",
+      "godId": "fujin",
+      "type": "friendship_up",
+      "textJP": "風の奥義を授ける。自由に、どこまでも。",
+      "text": "I bestow the secret of wind. Freely, to anywhere.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_weather_windy",
+      "godId": "fujin",
+      "type": "weather",
+      "textJP": "強風だ！俺の力が満ちている！",
+      "text": "Strong wind! My power overflows!",
+      "conditions": {
+        "weather": "windy"
+      },
+      "weight": 1
+    },
+    {
+      "id": "fujin_gift_disliked",
+      "godId": "fujin",
+      "type": "gift_given",
+      "textJP": "これは...少し重すぎるな。",
+      "text": "This... is a bit too heavy.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_casual_2",
+      "godId": "raijin",
+      "type": "casual",
+      "textJP": "雷は天の怒り。だが、恵みでもあるんだ。",
+      "text": "Thunder is heaven's wrath. But it's also a blessing.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_casual_3",
+      "godId": "raijin",
+      "type": "casual",
+      "textJP": "俺の太鼓の音、聞こえるか？天を響かせるぜ！",
+      "text": "Can you hear my drums? They resound through heaven!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_casual_4",
+      "godId": "raijin",
+      "type": "casual",
+      "textJP": "雷に打たれても生きてる奴は、強運の持ち主だぜ！",
+      "text": "Anyone who survives being struck by lightning has great fortune!",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "raijin_seasonal_spring",
+      "godId": "raijin",
+      "type": "seasonal",
+      "textJP": "春雷！命を目覚めさせる音だ！",
+      "text": "Spring thunder! The sound that awakens life!",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_seasonal_summer",
+      "godId": "raijin",
+      "type": "seasonal",
+      "textJP": "夏の雷雨は最高だ！バリバリ鳴らすぜ！",
+      "text": "Summer thunderstorms are the best! I'll roar loud!",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_seasonal_autumn",
+      "godId": "raijin",
+      "type": "seasonal",
+      "textJP": "秋の雷...収穫を祝う音だ！",
+      "text": "Autumn thunder... the sound celebrating harvest!",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_seasonal_winter",
+      "godId": "raijin",
+      "type": "seasonal",
+      "textJP": "冬に雷は珍しい。だから特別なんだ！",
+      "text": "Thunder in winter is rare. That makes it special!",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_time_evening",
+      "godId": "raijin",
+      "type": "time",
+      "textJP": "夕立が来そうだな！太鼓の準備だ！",
+      "text": "Seems like an evening shower's coming! Time to prepare the drums!",
+      "conditions": {
+        "timeOfDay": "evening"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_friendship_3",
+      "godId": "raijin",
+      "type": "friendship_up",
+      "textJP": "お前、いい根性してるじゃねーか！",
+      "text": "You've got good guts!",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_friendship_8",
+      "godId": "raijin",
+      "type": "friendship_up",
+      "textJP": "お前は雷神の友だ！天を震わせろ！",
+      "text": "You are a friend of the thunder god! Shake the heavens!",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_friendship_10",
+      "godId": "raijin",
+      "type": "friendship_up",
+      "textJP": "雷の究極の力を授ける！轟け、永遠に！",
+      "text": "I bestow the ultimate power of thunder! Roar, eternally!",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_weather_clear",
+      "godId": "raijin",
+      "type": "weather",
+      "textJP": "晴れか...まぁ、たまには静かな日もいいか。",
+      "text": "Clear weather... well, quiet days are fine sometimes.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "raijin_gift_disliked",
+      "godId": "raijin",
+      "type": "gift_given",
+      "textJP": "えー、これかぁ...うーん...",
+      "text": "Eh, this one... hmm...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_casual_3",
+      "godId": "yuki_onna",
+      "type": "casual",
+      "textJP": "雪の結晶...一つ一つが違う。儚い美しさ。",
+      "text": "Snow crystals... each one different. Ephemeral beauty.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_casual_4",
+      "godId": "yuki_onna",
+      "type": "casual",
+      "textJP": "白い世界は...静かで、寂しくて、でも美しい。",
+      "text": "The white world is... quiet, lonely, yet beautiful.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_casual_5",
+      "godId": "yuki_onna",
+      "type": "casual",
+      "textJP": "あなたの温もり...凍えた心を溶かしてくれる。",
+      "text": "Your warmth... melts my frozen heart.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_seasonal_spring",
+      "godId": "yuki_onna",
+      "type": "seasonal",
+      "textJP": "春...私は消えてしまうけど、また冬に会えるから。",
+      "text": "Spring... I'll disappear, but we'll meet again in winter.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_seasonal_summer",
+      "godId": "yuki_onna",
+      "type": "seasonal",
+      "textJP": "夏は...苦手。暑すぎる...。",
+      "text": "Summer is... difficult for me. Too hot...",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_seasonal_autumn",
+      "godId": "yuki_onna",
+      "type": "seasonal",
+      "textJP": "秋...もうすぐ冬。私の季節が近づいてる。",
+      "text": "Autumn... winter is soon. My season approaches.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_time_night",
+      "godId": "yuki_onna",
+      "type": "time",
+      "textJP": "夜の雪...一番美しい時間。",
+      "text": "Night snow... the most beautiful time.",
+      "conditions": {
+        "timeOfDay": "night"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_friendship_3",
+      "godId": "yuki_onna",
+      "type": "friendship_up",
+      "textJP": "あなた...少しずつ、心を開いてくれてる？",
+      "text": "You... are you opening your heart to me, little by little?",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_friendship_8",
+      "godId": "yuki_onna",
+      "type": "friendship_up",
+      "textJP": "あなたといると...寒さを感じない。温かい。",
+      "text": "When I'm with you... I don't feel cold. It's warm.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_friendship_10",
+      "godId": "yuki_onna",
+      "type": "friendship_up",
+      "textJP": "永遠に...あなたのそばに。雪と共に、いつまでも。",
+      "text": "Forever... by your side. With snow, always.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_weather_clear",
+      "godId": "yuki_onna",
+      "type": "weather",
+      "textJP": "晴れ...眩しい。でも、あなたといるから大丈夫。",
+      "text": "Clear... it's bright. But I'm okay because you're here.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "yuki_onna_gift_disliked",
+      "godId": "yuki_onna",
+      "type": "gift_given",
+      "textJP": "...ごめんなさい。これは...。",
+      "text": "...I'm sorry. This is...",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_casual_3",
+      "godId": "tsukuyomi",
+      "type": "casual",
+      "textJP": "時の流れは止められぬ。だが、この瞬間は永遠に。",
+      "text": "The flow of time cannot be stopped. But this moment is eternal.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_casual_4",
+      "godId": "tsukuyomi",
+      "type": "casual",
+      "textJP": "過去と未来、全ては繋がっています。",
+      "text": "Past and future, all are connected.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_casual_5",
+      "godId": "tsukuyomi",
+      "type": "casual",
+      "textJP": "時を司る者として、全てを見守っています。",
+      "text": "As one who governs time, I watch over all.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_seasonal_spring",
+      "godId": "tsukuyomi",
+      "type": "seasonal",
+      "textJP": "春の時...新しい始まり。時間の輪が回ります。",
+      "text": "Spring time... new beginnings. The wheel of time turns.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_seasonal_summer",
+      "godId": "tsukuyomi",
+      "type": "seasonal",
+      "textJP": "夏の時...生命が最も輝く時期。",
+      "text": "Summer time... when life shines brightest.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_seasonal_autumn",
+      "godId": "tsukuyomi",
+      "type": "seasonal",
+      "textJP": "秋の時...収穫と成熟。時の実りです。",
+      "text": "Autumn time... harvest and maturity. The fruit of time.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_seasonal_winter",
+      "godId": "tsukuyomi",
+      "type": "seasonal",
+      "textJP": "冬の時...休息と再生。次なる春への準備。",
+      "text": "Winter time... rest and regeneration. Preparation for the next spring.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_time_midnight",
+      "godId": "tsukuyomi",
+      "type": "time",
+      "textJP": "真夜中...時の狭間。私の力が頂点に達します。",
+      "text": "Midnight... the space between time. My power reaches its peak.",
+      "conditions": {
+        "timeOfDay": "midnight"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_friendship_3",
+      "godId": "tsukuyomi",
+      "type": "friendship_up",
+      "textJP": "あなたは時を理解し始めています。",
+      "text": "You are beginning to understand time.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_friendship_8",
+      "godId": "tsukuyomi",
+      "type": "friendship_up",
+      "textJP": "時の秘密を共有できる者...それがあなたです。",
+      "text": "One who can share the secrets of time... that is you.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_weather_clear",
+      "godId": "tsukuyomi",
+      "type": "weather",
+      "textJP": "晴れた夜...星々が時を刻みます。",
+      "text": "Clear night... the stars mark time.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "tsukuyomi_gift_disliked",
+      "godId": "tsukuyomi",
+      "type": "gift_given",
+      "textJP": "これは...時の流れに合わぬもの。",
+      "text": "This... does not align with the flow of time.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_casual_3",
+      "godId": "kagutsuchi",
+      "type": "casual",
+      "textJP": "炎を恐れるな。だが、敬意を持て。",
+      "text": "Don't fear flame. But have respect.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_casual_4",
+      "godId": "kagutsuchi",
+      "type": "casual",
+      "textJP": "かまどの火も、炎の一つ。家を守る聖なる火だ。",
+      "text": "Even hearth fire is flame. Sacred fire that protects the home.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_casual_5",
+      "godId": "kagutsuchi",
+      "type": "casual",
+      "textJP": "炎は生命。光と熱を与える神聖なるもの。",
+      "text": "Flame is life. Sacred thing that gives light and heat.",
+      "conditions": {},
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_seasonal_spring",
+      "godId": "kagutsuchi",
+      "type": "seasonal",
+      "textJP": "春の陽炎...新しい炎の芽吹きだ。",
+      "text": "Spring heat haze... the budding of new flame.",
+      "conditions": {
+        "season": "spring"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_seasonal_summer",
+      "godId": "kagutsuchi",
+      "type": "seasonal",
+      "textJP": "夏の炎天...俺の力が満ちる季節だ。",
+      "text": "Summer's blazing sun... the season when my power fills.",
+      "conditions": {
+        "season": "summer"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_seasonal_autumn",
+      "godId": "kagutsuchi",
+      "type": "seasonal",
+      "textJP": "秋の炎...収穫を祝う篝火。",
+      "text": "Autumn flame... bonfire celebrating harvest.",
+      "conditions": {
+        "season": "autumn"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_seasonal_winter",
+      "godId": "kagutsuchi",
+      "type": "seasonal",
+      "textJP": "冬こそ炎が必要だ。温もりを求めよ。",
+      "text": "Winter is when flame is needed most. Seek warmth.",
+      "conditions": {
+        "season": "winter"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_activity_crafting",
+      "godId": "kagutsuchi",
+      "type": "activity",
+      "textJP": "鍛冶をするか。炎と共に、良きものを作れ。",
+      "text": "Smithing, is it? With flame, create good things.",
+      "conditions": {
+        "activity": "crafting"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_time_noon",
+      "godId": "kagutsuchi",
+      "type": "time",
+      "textJP": "真昼の炎天...太陽の力が最も強い時だ。",
+      "text": "Midday's blazing sun... when the sun's power is strongest.",
+      "conditions": {
+        "timeOfDay": "noon"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_friendship_3",
+      "godId": "kagutsuchi",
+      "type": "friendship_up",
+      "textJP": "お前の心に炎が宿り始めた。",
+      "text": "Flame begins to dwell in your heart.",
+      "conditions": {
+        "friendship": 3
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_friendship_8",
+      "godId": "kagutsuchi",
+      "type": "friendship_up",
+      "textJP": "お前は炎の使い手。我が誇りだ。",
+      "text": "You are a wielder of flame. My pride.",
+      "conditions": {
+        "friendship": 8
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_friendship_10",
+      "godId": "kagutsuchi",
+      "type": "friendship_up",
+      "textJP": "神火の全てを授ける。永遠に燃え続けよ。",
+      "text": "I bestow all of divine flame. Burn eternally.",
+      "conditions": {
+        "friendship": 10
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_weather_clear",
+      "godId": "kagutsuchi",
+      "type": "weather",
+      "textJP": "晴天。太陽の炎が地を照らす。",
+      "text": "Clear sky. The sun's flame illuminates the earth.",
+      "conditions": {
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "id": "kagutsuchi_gift_disliked",
+      "godId": "kagutsuchi",
+      "type": "gift_given",
+      "textJP": "これは...炎に相応しくないな。",
+      "text": "This... is not befitting of flame.",
+      "conditions": {
+        "giftLiked": false
+      },
+      "weight": 1
+    }
+  ]
+}

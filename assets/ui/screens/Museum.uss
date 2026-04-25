@@ -1,0 +1,226 @@
+/* Museum UI Specific Styles */
+
+.museum-window {
+    min-width: 1000px;
+    min-height: 700px;
+    max-width: 1200px;
+    max-height: 850px;
+}
+
+/* === Header === */
+.museum-header {
+    padding-bottom: 15px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}
+
+/* === Stats Bar === */
+.stats-bar {
+    background-color: rgba(70, 130, 180, 0.1);
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+/* === Filter Bar === */
+.filter-bar {
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.filter-button {
+    margin: 0 5px;
+}
+
+/* === Collection Grid === */
+.collection-grid-container {
+    flex-grow: 1;
+    margin-right: 15px;
+}
+
+.grid-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.collection-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.collection-item {
+    width: 100px;
+    height: 120px;
+    margin: 8px;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    border-radius: 8px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    position: relative;
+}
+
+.collection-item:hover {
+    border-color: rgba(70, 130, 180, 1);
+    background-color: rgba(240, 245, 255, 1);
+}
+
+.collection-item-selected {
+    border-color: rgba(70, 130, 180, 1);
+    border-width: 3px;
+    background-color: rgba(220, 230, 255, 1);
+}
+
+.collection-item-collected {
+    border-color: rgba(60, 179, 113, 1);
+}
+
+.collection-item-missing {
+    background-color: rgba(230, 230, 230, 1);
+    border-color: rgba(150, 150, 150, 1);
+}
+
+.collection-icon {
+    width: 64px;
+    height: 64px;
+    background-color: rgba(200, 200, 200, 0.3);
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.collection-icon-locked {
+    background-color: rgba(100, 100, 100, 0.5);
+    /* Add lock icon overlay via code */
+}
+
+.collection-item-name {
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    color: rgba(60, 60, 60, 1);
+}
+
+.collection-item-missing .collection-item-name {
+    color: rgba(150, 150, 150, 1);
+}
+
+/* === New Badge === */
+.new-badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: rgba(255, 100, 100, 1);
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.new-badge-text {
+    font-size: 10px;
+    -unity-font-style: bold;
+    color: white;
+}
+
+/* === Details Panel === */
+.details-panel {
+    min-width: 300px;
+    max-width: 350px;
+}
+
+.item-details-content {
+    flex-direction: column;
+    align-items: center;
+}
+
+.detail-icon-large {
+    width: 120px;
+    height: 120px;
+    background-color: rgba(200, 200, 200, 0.3);
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.detail-name {
+    -unity-text-align: middle-center;
+    margin: 10px 0 5px 0;
+}
+
+.detail-category {
+    -unity-text-align: middle-center;
+    color: rgba(120, 120, 120, 1);
+    margin-bottom: 10px;
+}
+
+/* === Rarity === */
+.rarity-container {
+    margin: 10px 0;
+}
+
+.rarity-stars {
+    font-size: 20px;
+    color: rgba(255, 215, 0, 1); /* Gold */
+    margin-right: 8px;
+}
+
+.rarity-label {
+    -unity-font-style: bold;
+    color: rgba(120, 120, 120, 1);
+}
+
+/* === Description === */
+.detail-description {
+    white-space: normal;
+    -unity-text-align: middle-left;
+    padding: 12px;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 6px;
+    margin: 15px 0;
+    width: 100%;
+}
+
+/* === Stats Container === */
+.stats-container {
+    width: 100%;
+    background-color: rgba(240, 240, 240, 1);
+    border-radius: 6px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.stats-header {
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+    border-bottom-width: 1px;
+    border-color: rgba(180, 180, 180, 1);
+    padding-bottom: 5px;
+}
+
+.stat-line {
+    margin: 5px 0;
+    color: rgba(80, 80, 80, 1);
+}
+
+/* === Donate Button === */
+.donate-button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* === Footer === */
+.museum-footer {
+    padding-top: 15px;
+    border-top-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    flex-direction: column;
+    align-items: center;
+}
+
+.museum-footer Label {
+    margin: 5px 0;
+}

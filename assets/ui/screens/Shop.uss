@@ -1,0 +1,177 @@
+/* Shop UI Specific Styles */
+
+.shop-window {
+    min-width: 900px;
+    min-height: 650px;
+    max-width: 1100px;
+    max-height: 750px;
+}
+
+/* === Header === */
+.shop-header {
+    padding-bottom: 15px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}
+
+.merchant-info {
+    align-items: center;
+}
+
+.merchant-icon {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(200, 200, 200, 0.5);
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.merchant-name {
+    margin-bottom: 5px;
+}
+
+/* === Content === */
+.shop-content {
+    flex-grow: 1;
+    margin: 15px 0;
+}
+
+/* === Item List === */
+.shop-item-list {
+    flex-grow: 1;
+    margin-right: 15px;
+}
+
+.shop-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.shop-items {
+    flex-direction: column;
+}
+
+.shop-item {
+    flex-direction: row;
+    align-items: center;
+    padding: 12px;
+    margin: 5px 0;
+}
+
+.shop-item:hover {
+    background-color: rgba(230, 240, 255, 1);
+}
+
+.shop-item-selected {
+    background-color: rgba(200, 220, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+    border-width: 2px;
+}
+
+.shop-item-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(200, 200, 200, 0.3);
+    border-radius: 6px;
+    margin-right: 15px;
+}
+
+.shop-item-info {
+    flex-direction: column;
+}
+
+.shop-item-name {
+    -unity-font-style: bold;
+    margin-bottom: 3px;
+}
+
+.shop-item-stock {
+    color: rgba(120, 120, 120, 1);
+}
+
+.shop-price-info {
+    align-items: flex-end;
+    min-width: 100px;
+}
+
+.shop-item-price {
+    -unity-font-style: bold;
+    color: rgba(70, 130, 180, 1);
+    margin-bottom: 5px;
+}
+
+.shop-buy-button {
+    min-width: 60px;
+}
+
+/* === Transaction Panel === */
+.transaction-panel {
+    min-width: 300px;
+    max-width: 350px;
+}
+
+.selected-item {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.detail-description {
+    white-space: normal;
+    -unity-text-align: middle-center;
+    margin: 15px 0;
+    padding: 10px;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 4px;
+}
+
+/* === Quantity Selector === */
+.quantity-selector {
+    margin: 20px 0;
+}
+
+.quantity-button {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    padding: 0;
+}
+
+.quantity-label {
+    min-width: 60px;
+    -unity-text-align: middle-center;
+    margin: 0 15px;
+}
+
+/* === Total Price === */
+.total-price {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(70, 130, 180, 0.1);
+    padding: 15px;
+    border-radius: 6px;
+    margin: 15px 0;
+    width: 100%;
+}
+
+.total-amount {
+    color: rgba(70, 130, 180, 1);
+    -unity-font-style: bold;
+}
+
+.confirm-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* === Footer === */
+.shop-footer {
+    padding-top: 15px;
+    border-top-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}

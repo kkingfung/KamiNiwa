@@ -1,0 +1,160 @@
+/* Quest Log UI Specific Styles */
+
+.quest-window {
+    min-width: 900px;
+    min-height: 600px;
+    max-width: 1000px;
+    max-height: 750px;
+}
+
+/* === Header === */
+.quest-header {
+    padding-bottom: 15px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}
+
+/* === Content === */
+.quest-content {
+    flex-grow: 1;
+    margin: 15px 0;
+}
+
+/* === Quest List === */
+.quest-list-container {
+    flex-grow: 1;
+    margin-right: 15px;
+}
+
+.quest-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.quest-items {
+    flex-direction: column;
+}
+
+.quest-item {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+    margin: 5px 0;
+}
+
+.quest-info {
+    flex-direction: column;
+}
+
+.quest-title {
+    -unity-font-style: bold;
+    margin-bottom: 5px;
+}
+
+.quest-progress {
+    color: rgba(120, 120, 120, 1);
+}
+
+.quest-reward {
+    background-color: rgba(255, 215, 0, 0.2);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.reward-text {
+    color: rgba(180, 120, 0, 1);
+    -unity-font-style: bold;
+}
+
+/* === Quest Details Panel === */
+.quest-details-panel {
+    min-width: 350px;
+    max-width: 400px;
+}
+
+.quest-details-content {
+    flex-direction: column;
+}
+
+.detail-title {
+    margin: 10px 0;
+}
+
+.quest-type {
+    color: rgba(120, 120, 120, 1);
+    margin-bottom: 15px;
+}
+
+.detail-description {
+    white-space: normal;
+    padding: 12px;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+/* === Objectives === */
+.objectives-container {
+    background-color: rgba(240, 245, 255, 1);
+    border-radius: 6px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.objectives-header {
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    border-bottom-width: 1px;
+    border-color: rgba(180, 180, 180, 1);
+    padding-bottom: 5px;
+}
+
+.objectives-list {
+    flex-direction: column;
+}
+
+.objective-item {
+    margin: 5px 0;
+    align-items: center;
+}
+
+.objective-checkbox {
+    font-size: 16px;
+    margin-right: 8px;
+    min-width: 20px;
+}
+
+.objective-text {
+    flex-grow: 1;
+}
+
+/* === Rewards === */
+.rewards-container {
+    background-color: rgba(255, 248, 220, 1);
+    border-radius: 6px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.rewards-header {
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+    border-bottom-width: 1px;
+    border-color: rgba(220, 200, 150, 1);
+    padding-bottom: 5px;
+}
+
+.reward-line {
+    margin: 3px 0;
+    color: rgba(80, 80, 80, 1);
+}
+
+/* === Buttons === */
+.claim-button,
+.abandon-button {
+    width: 100%;
+    margin: 5px 0;
+}

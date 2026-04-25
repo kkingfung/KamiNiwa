@@ -1,0 +1,296 @@
+/* Customization UI Specific Styles */
+
+.customization-window {
+    min-width: 1150px;
+    min-height: 800px;
+    max-width: 1350px;
+    max-height: 950px;
+}
+
+/* === Header === */
+.customization-header {
+    padding-bottom: 15px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}
+
+/* === Content === */
+.customization-content {
+    flex-grow: 1;
+    margin: 15px 0;
+}
+
+/* ========== CHARACTER PANEL ========== */
+.character-panel {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+/* === Character Preview === */
+.character-preview {
+    min-width: 400px;
+    max-width: 450px;
+    margin-right: 20px;
+    flex-direction: column;
+}
+
+.preview-title {
+    -unity-font-style: bold;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom-width: 1px;
+    border-color: rgba(200, 200, 200, 1);
+}
+
+.preview-viewport {
+    flex-grow: 1;
+    background-color: rgba(230, 230, 230, 1);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+.preview-placeholder {
+    color: rgba(150, 150, 150, 1);
+    font-size: 18px;
+}
+
+.camera-controls {
+    justify-content: center;
+    gap: 10px;
+}
+
+.camera-button {
+    min-width: 100px;
+}
+
+/* === Character Options === */
+.character-options {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.options-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.options-category {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgba(70, 130, 180, 1);
+    margin: 25px 0 15px 0;
+    padding-bottom: 8px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+}
+
+.options-category:first-child {
+    margin-top: 0;
+}
+
+/* === Option Rows === */
+.option-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    margin: 8px 0;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 6px;
+}
+
+.option-row:hover {
+    background-color: rgba(240, 245, 255, 1);
+}
+
+.option-label {
+    flex-grow: 1;
+    font-size: 16px;
+    color: rgba(60, 60, 60, 1);
+    margin-right: 20px;
+}
+
+.option-control {
+    min-width: 200px;
+    max-width: 250px;
+}
+
+/* === Color Selectors === */
+.color-selector {
+    gap: 8px;
+}
+
+.color-button {
+    width: 40px;
+    height: 40px;
+    border-width: 3px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 6px;
+    padding: 0;
+}
+
+.color-button:hover {
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.color-button-selected {
+    border-color: rgba(70, 130, 180, 1);
+    border-width: 4px;
+}
+
+/* === Customization Actions === */
+.customization-actions {
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.customization-actions > Button {
+    min-width: 120px;
+}
+
+/* ========== HOUSE PANEL ========== */
+.house-panel {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+/* === House Preview === */
+.house-preview {
+    min-width: 400px;
+    max-width: 450px;
+    margin-right: 20px;
+    flex-direction: column;
+}
+
+.room-selector {
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.room-button {
+    min-width: 90px;
+    background-color: rgba(220, 220, 220, 1);
+    border-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+}
+
+.room-button-active {
+    background-color: rgba(70, 130, 180, 1);
+    color: white;
+    border-color: rgba(70, 130, 180, 1);
+}
+
+/* === House Options === */
+.house-options {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+/* === Upgrade Info === */
+.upgrade-info {
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0 20px 0;
+}
+
+.upgrade-info Label {
+    margin: 3px 0;
+}
+
+.upgrade-cost {
+    flex-direction: column;
+    background-color: rgba(255, 248, 220, 1);
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.cost-label {
+    -unity-font-style: bold;
+    margin-bottom: 5px;
+}
+
+.cost-value {
+    color: rgba(180, 120, 0, 1);
+    margin: 2px 0;
+}
+
+.upgrade-info > Button {
+    margin-top: 10px;
+}
+
+/* === Furniture Grid === */
+.furniture-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0 20px 0;
+}
+
+.furniture-item {
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.furniture-item:hover {
+    background-color: rgba(240, 245, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.furniture-icon {
+    width: 64px;
+    height: 64px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.furniture-name {
+    -unity-text-align: middle-center;
+    margin-bottom: 5px;
+    color: rgba(60, 60, 60, 1);
+}
+
+.furniture-status {
+    -unity-text-align: middle-center;
+}
+
+.furniture-placed {
+    color: rgba(60, 179, 113, 1);
+}
+
+.furniture-not-placed {
+    color: rgba(150, 150, 150, 1);
+}
+
+/* === Footer === */
+.customization-footer {
+    padding-top: 15px;
+    border-top-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.customization-footer Label {
+    margin: 0 10px;
+}

@@ -1,0 +1,282 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Customization.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="CustomizationWindow" class="customization-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="customization-header row space-between">
+                <ui:Label text="Customization" name="Title" class="text-title" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Tabs -->
+            <ui:VisualElement name="Tabs" class="tab-container">
+                <ui:Button text="Character" name="CharacterTab" class="tab-button tab-button-active" />
+                <ui:Button text="House" name="HouseTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Content -->
+            <ui:VisualElement name="Content" class="customization-content row">
+                <!-- ===== CHARACTER PANEL ===== -->
+                <ui:VisualElement name="CharacterPanel" class="character-panel">
+                    <!-- Left: Character Preview -->
+                    <ui:VisualElement name="CharacterPreview" class="character-preview panel">
+                        <ui:Label text="Character Preview" class="preview-title text-body" />
+                        <ui:VisualElement name="PreviewViewport" class="preview-viewport">
+                            <!-- 3D character model rendered here -->
+                            <ui:Label text="[Character Preview]" class="preview-placeholder text-center" />
+                        </ui:VisualElement>
+
+                        <!-- Camera Controls -->
+                        <ui:VisualElement name="CameraControls" class="camera-controls row">
+                            <ui:Button text="Rotate Left" name="RotateLeftButton" class="camera-button button-small" />
+                            <ui:Button text="Reset View" name="ResetViewButton" class="camera-button button-small" />
+                            <ui:Button text="Rotate Right" name="RotateRightButton" class="camera-button button-small" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Right: Character Options -->
+                    <ui:VisualElement name="CharacterOptions" class="character-options">
+                        <ui:ScrollView name="CharacterScroll" class="options-scroll">
+                            <!-- Appearance Category -->
+                            <ui:Label text="Appearance" class="options-category" />
+
+                            <!-- Skin Tone -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Skin Tone" class="option-label" />
+                                <ui:VisualElement class="color-selector row">
+                                    <ui:Button name="SkinTone1" class="color-button color-button-selected" style="background-color: rgba(255, 220, 177, 1);" />
+                                    <ui:Button name="SkinTone2" class="color-button" style="background-color: rgba(241, 194, 125, 1);" />
+                                    <ui:Button name="SkinTone3" class="color-button" style="background-color: rgba(198, 134, 66, 1);" />
+                                    <ui:Button name="SkinTone4" class="color-button" style="background-color: rgba(141, 85, 36, 1);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Hair Style -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Hair Style" class="option-label" />
+                                <ui:DropdownField name="HairStyleDropdown" class="option-control">
+                                    <Choices>
+                                        <string>Short</string>
+                                        <string>Medium</string>
+                                        <string>Long</string>
+                                        <string>Ponytail</string>
+                                        <string>Bun</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Hair Color -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Hair Color" class="option-label" />
+                                <ui:VisualElement class="color-selector row">
+                                    <ui:Button name="HairColor1" class="color-button color-button-selected" style="background-color: rgba(0, 0, 0, 1);" />
+                                    <ui:Button name="HairColor2" class="color-button" style="background-color: rgba(90, 56, 38, 1);" />
+                                    <ui:Button name="HairColor3" class="color-button" style="background-color: rgba(165, 107, 70, 1);" />
+                                    <ui:Button name="HairColor4" class="color-button" style="background-color: rgba(220, 180, 130, 1);" />
+                                    <ui:Button name="HairColor5" class="color-button" style="background-color: rgba(230, 230, 230, 1);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Eye Color -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Eye Color" class="option-label" />
+                                <ui:VisualElement class="color-selector row">
+                                    <ui:Button name="EyeColor1" class="color-button color-button-selected" style="background-color: rgba(90, 60, 30, 1);" />
+                                    <ui:Button name="EyeColor2" class="color-button" style="background-color: rgba(70, 130, 180, 1);" />
+                                    <ui:Button name="EyeColor3" class="color-button" style="background-color: rgba(50, 150, 70, 1);" />
+                                    <ui:Button name="EyeColor4" class="color-button" style="background-color: rgba(128, 128, 128, 1);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Clothing Category -->
+                            <ui:Label text="Clothing" class="options-category" />
+
+                            <!-- Top -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Top" class="option-label" />
+                                <ui:DropdownField name="TopDropdown" class="option-control">
+                                    <Choices>
+                                        <string>Farmer Shirt</string>
+                                        <string>Casual Tee</string>
+                                        <string>Kimono Top</string>
+                                        <string>Work Vest</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Bottom -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Bottom" class="option-label" />
+                                <ui:DropdownField name="BottomDropdown" class="option-control">
+                                    <Choices>
+                                        <string>Farmer Pants</string>
+                                        <string>Jeans</string>
+                                        <string>Hakama</string>
+                                        <string>Shorts</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Accessories Category -->
+                            <ui:Label text="Accessories" class="options-category" />
+
+                            <!-- Hat -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Hat" class="option-label" />
+                                <ui:DropdownField name="HatDropdown" class="option-control">
+                                    <Choices>
+                                        <string>None</string>
+                                        <string>Straw Hat</string>
+                                        <string>Cap</string>
+                                        <string>Headband</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Glasses -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Glasses" class="option-label" />
+                                <ui:Toggle name="GlassesToggle" class="option-control" />
+                            </ui:VisualElement>
+
+                            <!-- Backpack -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Backpack" class="option-label" />
+                                <ui:Toggle name="BackpackToggle" class="option-control" />
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+
+                        <!-- Action Buttons -->
+                        <ui:VisualElement name="CharacterActions" class="customization-actions row">
+                            <ui:Button text="Reset" name="ResetCharacterButton" class="button-secondary" />
+                            <ui:Button text="Apply" name="ApplyCharacterButton" class="button-success" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- ===== HOUSE PANEL ===== -->
+                <ui:VisualElement name="HousePanel" class="house-panel hidden">
+                    <!-- Left: House Preview -->
+                    <ui:VisualElement name="HousePreview" class="house-preview panel">
+                        <ui:Label text="House Preview" class="preview-title text-body" />
+                        <ui:VisualElement name="HousePreviewViewport" class="preview-viewport">
+                            <!-- 3D house model rendered here -->
+                            <ui:Label text="[House Preview]" class="preview-placeholder text-center" />
+                        </ui:VisualElement>
+
+                        <!-- Room Selector -->
+                        <ui:VisualElement name="RoomSelector" class="room-selector row">
+                            <ui:Button text="Living Room" name="LivingRoomButton" class="room-button button-small room-button-active" />
+                            <ui:Button text="Bedroom" name="BedroomButton" class="room-button button-small" />
+                            <ui:Button text="Kitchen" name="KitchenButton" class="room-button button-small" />
+                            <ui:Button text="Exterior" name="ExteriorButton" class="room-button button-small" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Right: House Options -->
+                    <ui:VisualElement name="HouseOptions" class="house-options">
+                        <ui:ScrollView name="HouseScroll" class="options-scroll">
+                            <!-- Upgrades Category -->
+                            <ui:Label text="House Upgrades" class="options-category" />
+
+                            <!-- House Level -->
+                            <ui:VisualElement name="HouseUpgradeInfo" class="upgrade-info">
+                                <ui:Label text="Current Level: 1" name="HouseLevelText" class="text-body" />
+                                <ui:Label text="Next Upgrade: Larger Living Space" name="NextUpgradeText" class="text-small" style="color: rgba(120, 120, 120, 1);" />
+                                <ui:VisualElement name="UpgradeCost" class="upgrade-cost">
+                                    <ui:Label text="Cost:" class="cost-label text-small" />
+                                    <ui:Label text="50,000 PP" name="CostPP" class="cost-value text-small" />
+                                    <ui:Label text="Wood x100" name="CostWood" class="cost-value text-small" />
+                                </ui:VisualElement>
+                                <ui:Button text="Upgrade House" name="UpgradeHouseButton" class="button-success" />
+                            </ui:VisualElement>
+
+                            <!-- Furniture Category -->
+                            <ui:Label text="Furniture" class="options-category" />
+
+                            <!-- Furniture Grid -->
+                            <ui:VisualElement name="FurnitureGrid" class="furniture-grid">
+                                <!-- Furniture items added dynamically -->
+                                <ui:VisualElement name="Furniture1" class="furniture-item">
+                                    <ui:VisualElement name="FurnitureIcon1" class="furniture-icon" />
+                                    <ui:Label text="Wooden Table" name="FurnitureName1" class="furniture-name text-small" />
+                                    <ui:Label text="Placed" name="FurnitureStatus1" class="furniture-status text-small furniture-placed" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="Furniture2" class="furniture-item">
+                                    <ui:VisualElement name="FurnitureIcon2" class="furniture-icon" />
+                                    <ui:Label text="Comfy Chair" name="FurnitureName2" class="furniture-name text-small" />
+                                    <ui:Label text="Not Placed" name="FurnitureStatus2" class="furniture-status text-small furniture-not-placed" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Wallpaper & Flooring -->
+                            <ui:Label text="Wallpaper &amp; Flooring" class="options-category" />
+
+                            <!-- Wallpaper -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Wallpaper" class="option-label" />
+                                <ui:DropdownField name="WallpaperDropdown" class="option-control">
+                                    <Choices>
+                                        <string>Simple White</string>
+                                        <string>Wooden Panels</string>
+                                        <string>Floral Pattern</string>
+                                        <string>Traditional Paper</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Flooring -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Flooring" class="option-label" />
+                                <ui:DropdownField name="FlooringDropdown" class="option-control">
+                                    <Choices>
+                                        <string>Wooden Planks</string>
+                                        <string>Tatami Mats</string>
+                                        <string>Stone Tiles</string>
+                                        <string>Carpet</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Decorations -->
+                            <ui:Label text="Decorations" class="options-category" />
+
+                            <!-- Wall Decorations -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Wall Art" class="option-label" />
+                                <ui:DropdownField name="WallArtDropdown" class="option-control">
+                                    <Choices>
+                                        <string>None</string>
+                                        <string>Landscape Painting</string>
+                                        <string>Calligraphy Scroll</string>
+                                        <string>Family Photo</string>
+                                    </Choices>
+                                </ui:DropdownField>
+                            </ui:VisualElement>
+
+                            <!-- Plants -->
+                            <ui:VisualElement class="option-row">
+                                <ui:Label text="Indoor Plants" class="option-label" />
+                                <ui:Toggle name="PlantsToggle" class="option-control" value="true" />
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+
+                        <!-- Action Buttons -->
+                        <ui:VisualElement name="HouseActions" class="customization-actions row">
+                            <ui:Button text="Reset" name="ResetHouseButton" class="button-secondary" />
+                            <ui:Button text="Apply" name="ApplyHouseButton" class="button-success" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Footer Info -->
+            <ui:VisualElement name="Footer" class="customization-footer">
+                <ui:Label text="💰 Budget: 50,000 PP Available" name="BudgetInfo" class="text-small" />
+                <ui:Label text="Changes will be saved automatically" name="SaveInfo" class="text-small" style="color: rgba(120, 120, 120, 1);" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

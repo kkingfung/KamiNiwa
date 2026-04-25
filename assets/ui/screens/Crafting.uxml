@@ -1,0 +1,193 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Crafting.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="CraftingWindow" class="crafting-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="crafting-header row space-between">
+                <ui:Label text="Offerings &amp; Crafting" name="Title" class="text-title" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Tabs -->
+            <ui:VisualElement name="Tabs" class="tab-container">
+                <ui:Button text="Offerings" name="OfferingsTab" class="tab-button tab-button-active" />
+                <ui:Button text="Crafting" name="CraftingTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Content -->
+            <ui:VisualElement name="Content" class="crafting-content row">
+                <!-- ===== OFFERINGS PANEL ===== -->
+                <ui:VisualElement name="OfferingsPanel" class="offerings-panel">
+                    <!-- Left: God Selection -->
+                    <ui:VisualElement name="GodSelection" class="god-selection">
+                        <ui:Label text="Select God" class="section-header" />
+                        <ui:ScrollView name="GodListScroll" class="god-list-scroll">
+                            <ui:VisualElement name="GodList" class="god-list">
+                                <!-- God items added dynamically -->
+                                <ui:VisualElement name="God1" class="god-item god-item-selected">
+                                    <ui:VisualElement name="GodIcon1" class="god-icon" />
+                                    <ui:VisualElement class="god-info">
+                                        <ui:Label text="Inari" name="GodName1" class="god-name text-body" />
+                                        <ui:Label text="Harvest &amp; Prosperity" name="GodDomain1" class="god-domain text-small" />
+                                        <ui:VisualElement name="FavorBar1" class="favor-bar-container">
+                                            <ui:VisualElement name="FavorFill1" class="favor-bar-fill" style="width: 65%;" />
+                                        </ui:VisualElement>
+                                        <ui:Label text="Favor: 65%" name="FavorText1" class="favor-text text-small" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+
+                    <!-- Right: Offering Creation -->
+                    <ui:VisualElement name="OfferingCreation" class="offering-creation">
+                        <!-- God Details -->
+                        <ui:VisualElement name="GodDetails" class="god-details">
+                            <ui:VisualElement name="GodIconLarge" class="god-icon-large" />
+                            <ui:Label text="Inari" name="SelectedGodName" class="selected-god-name text-header" />
+                            <ui:Label text="God of Harvest &amp; Prosperity" name="SelectedGodDomain" class="selected-god-domain text-body" />
+
+                            <!-- Favor Status -->
+                            <ui:VisualElement name="FavorStatus" class="favor-status">
+                                <ui:Label text="Current Favor" class="favor-label text-small" />
+                                <ui:VisualElement name="FavorBarLarge" class="favor-bar-container favor-bar-large">
+                                    <ui:VisualElement name="FavorFillLarge" class="favor-bar-fill" style="width: 65%;" />
+                                </ui:VisualElement>
+                                <ui:Label text="65% - Pleased" name="FavorStatusText" class="favor-status-text text-body" />
+                            </ui:VisualElement>
+
+                            <!-- Preferences -->
+                            <ui:VisualElement name="Preferences" class="preferences-container">
+                                <ui:Label text="Preferred Offerings" class="preferences-header text-body" />
+                                <ui:Label text="• Rice" name="Preference1" class="preference-item text-small" />
+                                <ui:Label text="• Sake" name="Preference2" class="preference-item text-small" />
+                                <ui:Label text="• Vegetables" name="Preference3" class="preference-item text-small" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- Offering Recipe Selection -->
+                        <ui:VisualElement name="RecipeSelection" class="recipe-selection">
+                            <ui:Label text="Select Offering Recipe" class="section-header" />
+                            <ui:ScrollView name="RecipeScroll" class="recipe-scroll">
+                                <ui:VisualElement name="RecipeList" class="recipe-list">
+                                    <!-- Recipe added dynamically -->
+                                    <ui:VisualElement name="Recipe1" class="recipe-item recipe-item-selected">
+                                        <ui:Label text="Simple Rice Offering" name="RecipeName1" class="recipe-name text-body" />
+                                        <ui:VisualElement name="RecipeIngredients1" class="recipe-ingredients">
+                                            <ui:Label text="• Rice x3" class="ingredient-line text-small" />
+                                            <ui:Label text="• Water x1" class="ingredient-line text-small" />
+                                        </ui:VisualElement>
+                                        <ui:Label text="Favor Gain: +15" name="RecipeReward1" class="recipe-reward text-small" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:ScrollView>
+                        </ui:VisualElement>
+
+                        <!-- Craft Button -->
+                        <ui:Button text="Make Offering" name="MakeOfferingButton" class="make-offering-button button-success button-large" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- ===== CRAFTING PANEL ===== -->
+                <ui:VisualElement name="CraftingPanel" class="crafting-panel hidden">
+                    <!-- Left: Recipe List -->
+                    <ui:VisualElement name="RecipeBrowser" class="recipe-browser">
+                        <ui:Label text="Recipes" class="section-header" />
+
+                        <!-- Category Filter -->
+                        <ui:VisualElement name="CategoryFilter" class="category-filter row">
+                            <ui:Button text="All" name="CategoryAll" class="category-button category-button-active" />
+                            <ui:Button text="Tools" name="CategoryTools" class="category-button" />
+                            <ui:Button text="Items" name="CategoryItems" class="category-button" />
+                        </ui:VisualElement>
+
+                        <ui:ScrollView name="CraftRecipeScroll" class="craft-recipe-scroll">
+                            <ui:VisualElement name="CraftRecipeList" class="craft-recipe-list">
+                                <!-- Recipes added dynamically -->
+                                <ui:VisualElement name="CraftRecipe1" class="craft-recipe-item craft-recipe-item-selected">
+                                    <ui:VisualElement name="RecipeIcon1" class="recipe-icon" />
+                                    <ui:VisualElement class="recipe-details">
+                                        <ui:Label text="Wooden Hoe" name="CraftRecipeName1" class="craft-recipe-name text-body" />
+                                        <ui:Label text="Tool" name="CraftRecipeCategory1" class="craft-recipe-category text-small" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+
+                    <!-- Right: Crafting Details -->
+                    <ui:VisualElement name="CraftingDetails" class="crafting-details">
+                        <ui:Label text="Select a recipe" name="NoRecipeSelected" class="text-body text-center" />
+
+                        <!-- Recipe Details (hidden until selection) -->
+                        <ui:VisualElement name="RecipeDetailsContent" class="recipe-details-content hidden">
+                            <ui:VisualElement name="RecipeIconLarge" class="recipe-icon-large" />
+                            <ui:Label text="Wooden Hoe" name="CraftItemName" class="craft-item-name text-header" />
+                            <ui:Label text="A basic farming tool" name="CraftItemDescription" class="craft-item-description text-body" />
+
+                            <!-- Required Materials -->
+                            <ui:VisualElement name="RequiredMaterials" class="required-materials">
+                                <ui:Label text="Required Materials" class="materials-header text-body" />
+                                <ui:VisualElement name="MaterialsList" class="materials-list">
+                                    <ui:VisualElement name="Material1" class="material-item">
+                                        <ui:VisualElement name="MaterialIcon1" class="material-icon" />
+                                        <ui:Label text="Wood" name="MaterialName1" class="material-name text-small" />
+                                        <ui:Label text="5/5" name="MaterialCount1" class="material-count text-small material-count-sufficient" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement name="Material2" class="material-item">
+                                        <ui:VisualElement name="MaterialIcon2" class="material-icon" />
+                                        <ui:Label text="Iron" name="MaterialName2" class="material-name text-small" />
+                                        <ui:Label text="1/2" name="MaterialCount2" class="material-count text-small material-count-insufficient" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Quantity Selector -->
+                            <ui:VisualElement name="QuantitySelector" class="quantity-selector row">
+                                <ui:Label text="Quantity:" class="quantity-label text-body" />
+                                <ui:Button text="-" name="DecreaseQuantity" class="quantity-button" />
+                                <ui:Label text="1" name="QuantityValue" class="quantity-value text-body" />
+                                <ui:Button text="+" name="IncreaseQuantity" class="quantity-button" />
+                            </ui:VisualElement>
+
+                            <!-- Craft Button -->
+                            <ui:Button text="Craft Item" name="CraftButton" class="craft-button button-success button-large" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Result Modal -->
+        <ui:VisualElement name="ResultModal" class="overlay hidden">
+            <ui:VisualElement name="ResultPanel" class="result-modal modal">
+                <!-- Offering Result -->
+                <ui:VisualElement name="OfferingResult" class="offering-result">
+                    <ui:Label text="Offering Accepted!" class="result-title text-title text-center" />
+                    <ui:VisualElement name="ResultGodIcon" class="result-god-icon" />
+                    <ui:Label text="Inari is pleased!" name="ResultMessage" class="result-message text-header text-center" />
+                    <ui:Label text="+15 Favor" name="FavorGained" class="favor-gained text-body" />
+
+                    <!-- Blessing Received -->
+                    <ui:VisualElement name="BlessingReceived" class="blessing-received hidden">
+                        <ui:Label text="✨ Blessing Received! ✨" class="blessing-title text-body" />
+                        <ui:Label text="Harvest Boost (3 days)" name="BlessingName" class="blessing-name text-body" />
+                        <ui:Label text="Crops grow 20% faster" name="BlessingEffect" class="blessing-effect text-small" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Crafting Result (hidden by default, shown for crafting) -->
+                <ui:VisualElement name="CraftingResult" class="crafting-result hidden">
+                    <ui:Label text="Crafted!" class="result-title text-title text-center" />
+                    <ui:VisualElement name="ResultItemIcon" class="result-item-icon" />
+                    <ui:Label text="Wooden Hoe x1" name="CraftedItemName" class="crafted-item-name text-header text-center" />
+                    <ui:Label text="Added to inventory" class="crafted-message text-body text-center" />
+                </ui:VisualElement>
+
+                <ui:Button text="Continue" name="CloseResultButton" class="button-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

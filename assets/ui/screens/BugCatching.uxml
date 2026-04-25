@@ -1,0 +1,101 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/BugCatching.uss" />
+
+    <ui:VisualElement name="Root" class="bugcatching-root">
+        <!-- Top Status Bar -->
+        <ui:VisualElement name="StatusBar" class="bugcatching-status-bar panel-transparent">
+            <ui:Label text="Bugs Caught Today: 3" name="BugCount" class="text-body text-light" />
+            <ui:Label text="Net Durability: 85%" name="NetDurability" class="text-small text-light" />
+        </ui:VisualElement>
+
+        <!-- Center: Bug Catching Controls -->
+        <ui:VisualElement name="CatchingControls" class="catching-controls center">
+            <!-- Ready State (visible when not catching) -->
+            <ui:VisualElement name="ReadyState" class="ready-state">
+                <ui:Label text="Look for bugs nearby..." class="text-body text-light text-center ready-hint" />
+                <ui:Button text="Equip Net" name="EquipNetButton" class="equip-net-button button-primary button-large" />
+            </ui:VisualElement>
+
+            <!-- Active Catching UI (hidden by default) -->
+            <ui:VisualElement name="ActiveCatching" class="active-catching hidden">
+                <!-- Target Bug Info -->
+                <ui:VisualElement name="TargetBugInfo" class="target-bug-info">
+                    <ui:Label text="?" name="BugSilhouette" class="bug-silhouette" />
+                    <ui:Label text="???" name="TargetBugName" class="target-bug-name text-body text-light" />
+                    <ui:Label text="Rarity: ???" name="TargetBugRarity" class="target-bug-rarity text-small text-light" />
+                </ui:VisualElement>
+
+                <!-- Timing Meter -->
+                <ui:Label text="Swing Timing" class="text-header text-light text-center" style="margin-top: 30px;" />
+                <ui:VisualElement name="TimingMeterContainer" class="timing-meter-container">
+                    <ui:VisualElement name="TimingIndicator" class="timing-indicator" />
+                    <ui:VisualElement name="PerfectZone" class="perfect-zone" />
+                    <ui:VisualElement name="GoodZone" class="good-zone" />
+                </ui:VisualElement>
+
+                <!-- Action Buttons -->
+                <ui:VisualElement name="CatchingActions" class="catching-actions row">
+                    <ui:Button text="Swing Net!" name="SwingButton" class="swing-button button-success button-large" />
+                    <ui:Button text="Wait" name="WaitButton" class="wait-button button-secondary" />
+                    <ui:Button text="Cancel" name="CancelButton" class="button-danger" />
+                </ui:VisualElement>
+
+                <!-- Instructions -->
+                <ui:Label text="Time your swing when the indicator is in the zone!" name="CatchingHint" class="text-small text-light text-center" style="margin-top: 15px;" />
+                <ui:Label text="Better timing = higher catch chance!" name="CatchingTip" class="text-small text-light text-center" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Catch Result (hidden by default) -->
+        <ui:VisualElement name="CatchResult" class="catch-result overlay hidden">
+            <ui:VisualElement name="ResultPanel" class="result-panel modal">
+                <!-- Success Result -->
+                <ui:VisualElement name="SuccessResult" class="success-result">
+                    <ui:Label text="Caught!" class="text-title text-center result-title" />
+                    <ui:VisualElement name="BugIcon" class="bug-icon-large" />
+                    <ui:Label text="Butterfly" name="BugName" class="bug-name text-header" />
+                    <ui:Label text="Rarity: Common" name="BugRarity" class="bug-rarity text-body" />
+                    <ui:Label text="Size: 5cm" name="BugSize" class="bug-size text-body" />
+
+                    <!-- Catch Rating -->
+                    <ui:VisualElement name="CatchRating" class="catch-rating">
+                        <ui:Label text="Perfect Catch!" name="RatingText" class="rating-text text-header" />
+                        <ui:Label text="★★★" name="RatingStars" class="rating-stars" />
+                    </ui:VisualElement>
+
+                    <ui:Label text="+15 XP" name="XPGained" class="xp-gained text-body" />
+
+                    <!-- New Collection Entry -->
+                    <ui:VisualElement name="NewEntryBadge" class="new-entry-badge hidden">
+                        <ui:Label text="✨ New Collection Entry! ✨" class="new-entry-text text-body" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Failure Result (hidden initially, shown if catch fails) -->
+                <ui:VisualElement name="FailureResult" class="failure-result hidden">
+                    <ui:Label text="Got Away..." class="text-title text-center result-title failure-title" />
+                    <ui:Label text="The bug escaped!" name="FailureMessage" class="failure-message text-body text-center" />
+                    <ui:Label text="Try again with better timing!" name="FailureTip" class="failure-tip text-small text-center" />
+                </ui:VisualElement>
+
+                <ui:Button text="Continue" name="ContinueButton" class="button-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Bottom: Collection Progress -->
+        <ui:VisualElement name="CollectionBar" class="collection-bar panel-transparent">
+            <ui:Label text="Bug Collection: 25/80 Discovered" name="CollectionProgress" class="text-small text-light" />
+            <ui:Button text="Open Collection" name="OpenCollectionButton" class="button-small button-secondary" />
+        </ui:VisualElement>
+
+        <!-- Bug Spawn Indicator (shows nearby bugs) -->
+        <ui:VisualElement name="BugIndicators" class="bug-indicators">
+            <!-- Indicators added dynamically based on nearby bugs -->
+            <ui:VisualElement name="BugIndicator1" class="bug-indicator hidden">
+                <ui:Label text="🦋" name="IndicatorIcon1" class="indicator-icon" />
+                <ui:Label text="Nearby" name="IndicatorDistance1" class="indicator-distance text-small" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

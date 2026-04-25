@@ -1,0 +1,107 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Museum.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="MuseumWindow" class="museum-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="museum-header row space-between">
+                <ui:Label text="Collection Museum" name="Title" class="text-title" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Category Tabs -->
+            <ui:VisualElement name="CategoryTabs" class="tab-container">
+                <ui:Button text="Fish" name="FishTab" class="tab-button tab-button-active" />
+                <ui:Button text="Bugs" name="BugsTab" class="tab-button" />
+                <ui:Button text="Gods" name="GodsTab" class="tab-button" />
+                <ui:Button text="Plants" name="PlantsTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Main Content -->
+            <ui:VisualElement name="Content" class="museum-content row">
+                <!-- Left: Collection Grid -->
+                <ui:VisualElement name="CollectionGrid" class="collection-grid-container">
+                    <!-- Statistics Bar -->
+                    <ui:VisualElement name="StatsBar" class="stats-bar row space-between">
+                        <ui:Label text="Collected: 15/50" name="CollectedCount" class="text-body" />
+                        <ui:Label text="Completion: 30%" name="CompletionPercent" class="text-body" />
+                    </ui:VisualElement>
+
+                    <!-- Filter/Sort -->
+                    <ui:VisualElement name="FilterBar" class="filter-bar row">
+                        <ui:Label text="Filter:" class="text-small" />
+                        <ui:Button text="All" name="FilterAll" class="filter-button button-secondary button-small" />
+                        <ui:Button text="Collected" name="FilterCollected" class="filter-button button-secondary button-small" />
+                        <ui:Button text="Missing" name="FilterMissing" class="filter-button button-secondary button-small" />
+                    </ui:VisualElement>
+
+                    <!-- Grid Scroll View -->
+                    <ui:ScrollView name="GridScrollView" class="grid-scroll">
+                        <ui:VisualElement name="CollectionGridContent" class="collection-grid">
+                            <!-- Sample collection item -->
+                            <ui:VisualElement name="Item1" class="collection-item collection-item-collected">
+                                <ui:VisualElement name="ItemIcon1" class="collection-icon" />
+                                <ui:Label text="Bass" name="ItemName1" class="collection-item-name text-small" />
+                                <ui:VisualElement name="NewBadge1" class="new-badge hidden">
+                                    <ui:Label text="NEW" class="new-badge-text" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <!-- Sample uncollected item -->
+                            <ui:VisualElement name="Item2" class="collection-item collection-item-missing">
+                                <ui:VisualElement name="ItemIcon2" class="collection-icon collection-icon-locked" />
+                                <ui:Label text="???" name="ItemName2" class="collection-item-name text-small" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+
+                <!-- Right: Item Details -->
+                <ui:VisualElement name="DetailsPanel" class="details-panel panel">
+                    <ui:Label text="Select an item" name="NoSelection" class="text-body text-center" />
+
+                    <!-- Item Details (hidden until selection) -->
+                    <ui:VisualElement name="ItemDetails" class="item-details-content hidden">
+                        <ui:VisualElement name="DetailIcon" class="detail-icon-large" />
+
+                        <ui:Label text="Item Name" name="DetailName" class="detail-name text-header" />
+                        <ui:Label text="Category" name="DetailCategory" class="detail-category text-small" />
+
+                        <!-- Rarity -->
+                        <ui:VisualElement name="RarityContainer" class="rarity-container row center">
+                            <ui:Label text="★★★☆☆" name="RarityStars" class="rarity-stars" />
+                            <ui:Label text="Rare" name="RarityLabel" class="rarity-label text-small" />
+                        </ui:VisualElement>
+
+                        <!-- Description -->
+                        <ui:Label text="Description of the collectible item" name="DetailDescription" class="detail-description text-body" />
+
+                        <!-- Stats -->
+                        <ui:VisualElement name="StatsContainer" class="stats-container">
+                            <ui:Label text="Statistics" class="stats-header text-body" />
+                            <ui:Label text="Times Caught: 5" name="TimesCaught" class="stat-line text-small" />
+                            <ui:Label text="First Caught: Day 3, Spring" name="FirstCaught" class="stat-line text-small" />
+                            <ui:Label text="Largest: 45cm" name="Largest" class="stat-line text-small" />
+                            <ui:Label text="Location: River" name="Location" class="stat-line text-small" />
+                            <ui:Label text="Season: All" name="Season" class="stat-line text-small" />
+                            <ui:Label text="Time: Morning" name="Time" class="stat-line text-small" />
+                        </ui:VisualElement>
+
+                        <!-- Donate Button (if applicable) -->
+                        <ui:Button text="Donate to Museum" name="DonateButton" class="button-success donate-button hidden" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Footer: Overall Progress -->
+            <ui:VisualElement name="Footer" class="museum-footer">
+                <ui:Label text="Total Collection Progress" class="text-body" />
+                <ui:VisualElement name="OverallProgressBar" class="progress-bar-container">
+                    <ui:VisualElement name="OverallProgress" class="progress-bar-fill" />
+                </ui:VisualElement>
+                <ui:Label text="45 / 150 Total (30%)" name="OverallStats" class="text-small" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,1286 @@
+{
+  "toolRecipes": [
+    {
+      "id": "fishing_rod_tier1",
+      "resultItemId": "fishing_rod_basic",
+      "name": "基本的な釣り竿",
+      "nameEn": "Basic Fishing Rod",
+      "category": "tool",
+      "description": "シンプルな木の釣り竿。魚釣りを始めるのに十分。",
+      "craftTime": 120,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "wood", "amount": 5 },
+        { "resourceId": "vine", "amount": 3 },
+        { "resourceId": "string", "amount": 2 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "fishing_rod_tier2",
+      "resultItemId": "fishing_rod_improved",
+      "name": "改良された釣り竿",
+      "nameEn": "Improved Fishing Rod",
+      "category": "tool",
+      "description": "強化された釣り竿。レアな魚を釣る確率が上昇。",
+      "craftTime": 300,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "hardwood", "amount": 5 },
+        { "resourceId": "iron_ingot", "amount": 2 },
+        { "resourceId": "silk_thread", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "fisher_apprentice"
+    },
+    {
+      "id": "fishing_rod_tier3",
+      "resultItemId": "fishing_rod_master",
+      "name": "名人の釣り竿",
+      "nameEn": "Master's Fishing Rod",
+      "category": "tool",
+      "description": "熟練の技で作られた高級釣り竿。大物も釣り上げられる。",
+      "craftTime": 600,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "bamboo", "amount": 8 },
+        { "resourceId": "silver_ingot", "amount": 3 },
+        { "resourceId": "rare_fiber", "amount": 5 },
+        { "resourceId": "crystal_bead", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "master_fisher"
+    },
+    {
+      "id": "fishing_rod_tier4",
+      "resultItemId": "fishing_rod_divine",
+      "name": "神聖なる釣り竿",
+      "nameEn": "Divine Fishing Rod",
+      "category": "tool",
+      "description": "神々の力が宿る伝説の釣り竿。神話級の魚も釣れる。",
+      "craftTime": 1200,
+      "requiredLevel": 18,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 10 },
+        { "resourceId": "gold_ingot", "amount": 5 },
+        { "resourceId": "moonstone", "amount": 2 },
+        { "resourceId": "divine_essence", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "legendary_fisher"
+    },
+    {
+      "id": "bug_net_tier1",
+      "resultItemId": "bug_net_basic",
+      "name": "基本的な虫取り網",
+      "nameEn": "Basic Bug Net",
+      "category": "tool",
+      "description": "シンプルな虫取り網。小さな虫を捕まえられる。",
+      "craftTime": 100,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "wood", "amount": 4 },
+        { "resourceId": "cloth", "amount": 3 },
+        { "resourceId": "string", "amount": 2 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "bug_net_tier2",
+      "resultItemId": "bug_net_improved",
+      "name": "改良された虫取り網",
+      "nameEn": "Improved Bug Net",
+      "category": "tool",
+      "description": "より丈夫で広い虫取り網。素早い虫も捕まえられる。",
+      "craftTime": 250,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "hardwood", "amount": 4 },
+        { "resourceId": "fine_mesh", "amount": 5 },
+        { "resourceId": "iron_wire", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "bug_hunter_apprentice"
+    },
+    {
+      "id": "bug_net_tier3",
+      "resultItemId": "bug_net_master",
+      "name": "名人の虫取り網",
+      "nameEn": "Master's Bug Net",
+      "category": "tool",
+      "description": "軽量で耐久性に優れた高級虫取り網。レア種の捕獲率UP。",
+      "craftTime": 550,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "bamboo", "amount": 6 },
+        { "resourceId": "silk_cloth", "amount": 8 },
+        { "resourceId": "silver_wire", "amount": 4 },
+        { "resourceId": "amber", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "master_bug_hunter"
+    },
+    {
+      "id": "bug_net_tier4",
+      "resultItemId": "bug_net_divine",
+      "name": "神聖なる虫取り網",
+      "nameEn": "Divine Bug Net",
+      "category": "tool",
+      "description": "神秘の力が宿る伝説の虫取り網。神話級の虫も捕獲可能。",
+      "craftTime": 1100,
+      "requiredLevel": 18,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 8 },
+        { "resourceId": "rainbow_silk", "amount": 10 },
+        { "resourceId": "gold_wire", "amount": 5 },
+        { "resourceId": "divine_essence", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "legendary_bug_hunter"
+    },
+    {
+      "id": "shovel_tier1",
+      "resultItemId": "shovel_basic",
+      "name": "基本的なシャベル",
+      "nameEn": "Basic Shovel",
+      "category": "tool",
+      "description": "土を掘るための基本的なシャベル。",
+      "craftTime": 90,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "wood", "amount": 3 },
+        { "resourceId": "stone", "amount": 5 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "shovel_tier2",
+      "resultItemId": "shovel_improved",
+      "name": "改良されたシャベル",
+      "nameEn": "Improved Shovel",
+      "category": "tool",
+      "description": "鉄製の刃を持つシャベル。掘る速度が速い。",
+      "craftTime": 280,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "hardwood", "amount": 4 },
+        { "resourceId": "iron_ingot", "amount": 5 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "shovel_tier3",
+      "resultItemId": "shovel_master",
+      "name": "名人のシャベル",
+      "nameEn": "Master's Shovel",
+      "category": "tool",
+      "description": "耐久性に優れた高級シャベル。レアアイテムを見つけやすい。",
+      "craftTime": 500,
+      "requiredLevel": 9,
+      "resources": [
+        { "resourceId": "oak_wood", "amount": 6 },
+        { "resourceId": "steel_ingot", "amount": 6 },
+        { "resourceId": "gemstone", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "master_digger"
+    },
+    {
+      "id": "shovel_tier4",
+      "resultItemId": "shovel_divine",
+      "name": "神聖なるシャベル",
+      "nameEn": "Divine Shovel",
+      "category": "tool",
+      "description": "伝説のシャベル。隠された宝を見つける確率が大幅UP。",
+      "craftTime": 1000,
+      "requiredLevel": 17,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 8 },
+        { "resourceId": "mythril_ingot", "amount": 6 },
+        { "resourceId": "moonstone", "amount": 2 },
+        { "resourceId": "divine_essence", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "legendary_digger"
+    },
+    {
+      "id": "watering_can_tier1",
+      "resultItemId": "watering_can_basic",
+      "name": "基本的なじょうろ",
+      "nameEn": "Basic Watering Can",
+      "category": "tool",
+      "description": "作物に水をやるための基本的なじょうろ。",
+      "craftTime": 80,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "iron_ingot", "amount": 3 },
+        { "resourceId": "wood", "amount": 2 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "watering_can_tier2",
+      "resultItemId": "watering_can_improved",
+      "name": "改良されたじょうろ",
+      "nameEn": "Improved Watering Can",
+      "category": "tool",
+      "description": "容量が大きいじょうろ。一度に複数のタイルに水やり可能。",
+      "craftTime": 260,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "copper_ingot", "amount": 6 },
+        { "resourceId": "hardwood", "amount": 3 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "watering_can_tier3",
+      "resultItemId": "watering_can_master",
+      "name": "名人のじょうろ",
+      "nameEn": "Master's Watering Can",
+      "category": "tool",
+      "description": "高級じょうろ。作物の成長速度を少し早める。",
+      "craftTime": 480,
+      "requiredLevel": 9,
+      "resources": [
+        { "resourceId": "silver_ingot", "amount": 5 },
+        { "resourceId": "oak_wood", "amount": 5 },
+        { "resourceId": "crystal", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "master_gardener"
+    },
+    {
+      "id": "watering_can_tier4",
+      "resultItemId": "watering_can_divine",
+      "name": "神聖なるじょうろ",
+      "nameEn": "Divine Watering Can",
+      "category": "tool",
+      "description": "伝説のじょうろ。神聖な水で作物を育て、品質を向上させる。",
+      "craftTime": 950,
+      "requiredLevel": 17,
+      "resources": [
+        { "resourceId": "gold_ingot", "amount": 6 },
+        { "resourceId": "sacred_wood", "amount": 6 },
+        { "resourceId": "sapphire", "amount": 3 },
+        { "resourceId": "divine_essence", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "legendary_gardener"
+    },
+    {
+      "id": "axe_tier1",
+      "resultItemId": "axe_basic",
+      "name": "基本的な斧",
+      "nameEn": "Basic Axe",
+      "category": "tool",
+      "description": "木を切るための基本的な斧。",
+      "craftTime": 110,
+      "requiredLevel": 2,
+      "resources": [
+        { "resourceId": "wood", "amount": 4 },
+        { "resourceId": "stone", "amount": 6 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "axe_tier2",
+      "resultItemId": "axe_improved",
+      "name": "改良された斧",
+      "nameEn": "Improved Axe",
+      "category": "tool",
+      "description": "鉄製の斧。伐採速度が速く、木材の収量が増える。",
+      "craftTime": 290,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "hardwood", "amount": 5 },
+        { "resourceId": "iron_ingot", "amount": 6 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "axe_tier3",
+      "resultItemId": "axe_master",
+      "name": "名人の斧",
+      "nameEn": "Master's Axe",
+      "category": "tool",
+      "description": "高級な斧。レアな木材を入手しやすい。",
+      "craftTime": 520,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "oak_wood", "amount": 7 },
+        { "resourceId": "steel_ingot", "amount": 7 },
+        { "resourceId": "ruby", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "master_lumberjack"
+    },
+    {
+      "id": "axe_tier4",
+      "resultItemId": "axe_divine",
+      "name": "神聖なる斧",
+      "nameEn": "Divine Axe",
+      "category": "tool",
+      "description": "伝説の斧。神秘の森の古木も切れる。",
+      "craftTime": 1050,
+      "requiredLevel": 18,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 10 },
+        { "resourceId": "mythril_ingot", "amount": 8 },
+        { "resourceId": "emerald", "amount": 2 },
+        { "resourceId": "divine_essence", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "legendary_lumberjack"
+    }
+  ],
+  "furnitureRecipes": [
+    {
+      "id": "wooden_table",
+      "resultItemId": "furniture_wooden_table",
+      "name": "木のテーブル",
+      "nameEn": "Wooden Table",
+      "category": "furniture",
+      "description": "シンプルな木製テーブル。家の中に配置できる。",
+      "craftTime": 180,
+      "requiredLevel": 3,
+      "resources": [
+        { "resourceId": "wood", "amount": 10 },
+        { "resourceId": "iron_nail", "amount": 5 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "wooden_chair",
+      "resultItemId": "furniture_wooden_chair",
+      "name": "木の椅子",
+      "nameEn": "Wooden Chair",
+      "category": "furniture",
+      "description": "快適な木製の椅子。",
+      "craftTime": 120,
+      "requiredLevel": 2,
+      "resources": [
+        { "resourceId": "wood", "amount": 6 },
+        { "resourceId": "cloth", "amount": 2 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "stone_bench",
+      "resultItemId": "furniture_stone_bench",
+      "name": "石のベンチ",
+      "nameEn": "Stone Bench",
+      "category": "furniture",
+      "description": "庭園に置ける石のベンチ。美しさ+5。",
+      "craftTime": 240,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "stone", "amount": 15 },
+        { "resourceId": "mortar", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 5
+      }
+    },
+    {
+      "id": "lantern",
+      "resultItemId": "furniture_lantern",
+      "name": "提灯",
+      "nameEn": "Lantern",
+      "category": "furniture",
+      "description": "温かな光を放つ提灯。夜の庭を照らす。",
+      "craftTime": 150,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "paper", "amount": 5 },
+        { "resourceId": "bamboo", "amount": 3 },
+        { "resourceId": "candle", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 3,
+        "lightLevel": 2
+      }
+    },
+    {
+      "id": "stone_lantern",
+      "resultItemId": "furniture_stone_lantern",
+      "name": "石灯籠",
+      "nameEn": "Stone Lantern",
+      "category": "furniture",
+      "description": "伝統的な日本庭園の石灯籠。美しさ+10。",
+      "craftTime": 400,
+      "requiredLevel": 8,
+      "resources": [
+        { "resourceId": "stone", "amount": 20 },
+        { "resourceId": "mortar", "amount": 5 },
+        { "resourceId": "candle", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 10,
+        "lightLevel": 3
+      }
+    },
+    {
+      "id": "bamboo_fence",
+      "resultItemId": "furniture_bamboo_fence",
+      "name": "竹垣",
+      "nameEn": "Bamboo Fence",
+      "category": "furniture",
+      "description": "美しい竹の垣根。庭のエリアを区切る。",
+      "craftTime": 200,
+      "requiredLevel": 6,
+      "resources": [
+        { "resourceId": "bamboo", "amount": 12 },
+        { "resourceId": "rope", "amount": 6 }
+      ],
+      "outputAmount": 3,
+      "effects": {
+        "gardenBeauty": 4
+      }
+    },
+    {
+      "id": "flower_pot",
+      "resultItemId": "furniture_flower_pot",
+      "name": "植木鉢",
+      "nameEn": "Flower Pot",
+      "category": "furniture",
+      "description": "花を植えられる陶器の鉢。",
+      "craftTime": 100,
+      "requiredLevel": 3,
+      "resources": [
+        { "resourceId": "clay", "amount": 5 },
+        { "resourceId": "soil", "amount": 3 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "water_fountain",
+      "resultItemId": "furniture_water_fountain",
+      "name": "噴水",
+      "nameEn": "Water Fountain",
+      "category": "furniture",
+      "description": "優雅な噴水。庭の美しさを大幅に向上。",
+      "craftTime": 600,
+      "requiredLevel": 12,
+      "resources": [
+        { "resourceId": "stone", "amount": 30 },
+        { "resourceId": "crystal", "amount": 5 },
+        { "resourceId": "water_pump", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 20,
+        "waterSource": true
+      }
+    },
+    {
+      "id": "torii_gate",
+      "resultItemId": "furniture_torii_gate",
+      "name": "鳥居",
+      "nameEn": "Torii Gate",
+      "category": "furniture",
+      "description": "神聖な鳥居。神々の訪問確率+5%。",
+      "craftTime": 800,
+      "requiredLevel": 15,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 15 },
+        { "resourceId": "vermillion_paint", "amount": 8 },
+        { "resourceId": "divine_essence", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 25,
+        "godVisitChance": 0.05
+      }
+    },
+    {
+      "id": "koi_pond",
+      "resultItemId": "furniture_koi_pond",
+      "name": "鯉の池",
+      "nameEn": "Koi Pond",
+      "category": "furniture",
+      "description": "美しい鯉が泳ぐ池。浄化効果+10。",
+      "craftTime": 900,
+      "requiredLevel": 14,
+      "resources": [
+        { "resourceId": "stone", "amount": 40 },
+        { "resourceId": "water_lily", "amount": 10 },
+        { "resourceId": "koi_fish", "amount": 5 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 30,
+        "purificationRate": 10
+      }
+    },
+    {
+      "id": "sakura_tree",
+      "resultItemId": "furniture_sakura_tree",
+      "name": "桜の木",
+      "nameEn": "Sakura Tree",
+      "category": "furniture",
+      "description": "春に美しい花を咲かせる桜の木。",
+      "craftTime": 1200,
+      "requiredLevel": 16,
+      "resources": [
+        { "resourceId": "sakura_sapling", "amount": 1 },
+        { "resourceId": "fertilizer", "amount": 10 },
+        { "resourceId": "divine_essence", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 35,
+        "springBonus": 15
+      }
+    },
+    {
+      "id": "tatami_mat",
+      "resultItemId": "furniture_tatami_mat",
+      "name": "畳",
+      "nameEn": "Tatami Mat",
+      "category": "furniture",
+      "description": "伝統的な日本の床材。家の中に敷ける。",
+      "craftTime": 140,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "rice_straw", "amount": 15 },
+        { "resourceId": "rush", "amount": 20 }
+      ],
+      "outputAmount": 2
+    },
+    {
+      "id": "shoji_screen",
+      "resultItemId": "furniture_shoji_screen",
+      "name": "障子",
+      "nameEn": "Shoji Screen",
+      "category": "furniture",
+      "description": "伝統的な障子。部屋を仕切る。",
+      "craftTime": 220,
+      "requiredLevel": 7,
+      "resources": [
+        { "resourceId": "wood", "amount": 8 },
+        { "resourceId": "paper", "amount": 12 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "bonsai_tree",
+      "resultItemId": "furniture_bonsai_tree",
+      "name": "盆栽",
+      "nameEn": "Bonsai Tree",
+      "category": "furniture",
+      "description": "手入れされた美しい盆栽。美しさ+8。",
+      "craftTime": 500,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "tree_sapling", "amount": 1 },
+        { "resourceId": "bonsai_pot", "amount": 1 },
+        { "resourceId": "wire", "amount": 5 },
+        { "resourceId": "soil", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 8
+      }
+    },
+    {
+      "id": "zen_garden",
+      "resultItemId": "furniture_zen_garden",
+      "name": "枯山水",
+      "nameEn": "Zen Garden",
+      "category": "furniture",
+      "description": "砂と石で作る禅の庭。瞑想効果+20。",
+      "craftTime": 1000,
+      "requiredLevel": 18,
+      "resources": [
+        { "resourceId": "white_sand", "amount": 50 },
+        { "resourceId": "stone", "amount": 25 },
+        { "resourceId": "rake", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 40,
+        "meditationBonus": 20
+      }
+    },
+    {
+      "id": "tea_set",
+      "resultItemId": "furniture_tea_set",
+      "name": "茶器セット",
+      "nameEn": "Tea Set",
+      "category": "furniture",
+      "description": "美しい茶道具一式。神々の訪問時に使える。",
+      "craftTime": 350,
+      "requiredLevel": 9,
+      "resources": [
+        { "resourceId": "clay", "amount": 10 },
+        { "resourceId": "glaze", "amount": 5 },
+        { "resourceId": "bamboo_scoop", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "friendshipBonus": 5
+      }
+    },
+    {
+      "id": "wind_chime",
+      "resultItemId": "furniture_wind_chime",
+      "name": "風鈴",
+      "nameEn": "Wind Chime",
+      "category": "furniture",
+      "description": "涼しげな音色の風鈴。夏の美しさ+5。",
+      "craftTime": 120,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "glass", "amount": 3 },
+        { "resourceId": "metal_rod", "amount": 2 },
+        { "resourceId": "string", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 5,
+        "summerBonus": 5
+      }
+    },
+    {
+      "id": "kotatsu",
+      "resultItemId": "furniture_kotatsu",
+      "name": "こたつ",
+      "nameEn": "Kotatsu",
+      "category": "furniture",
+      "description": "冬に暖かいこたつ。冬の快適度+15。",
+      "craftTime": 300,
+      "requiredLevel": 8,
+      "resources": [
+        { "resourceId": "hardwood", "amount": 12 },
+        { "resourceId": "cloth", "amount": 8 },
+        { "resourceId": "heating_element", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "winterBonus": 15,
+        "comfort": 10
+      }
+    },
+    {
+      "id": "shrine_altar",
+      "resultItemId": "furniture_shrine_altar",
+      "name": "神棚",
+      "nameEn": "Shrine Altar",
+      "category": "furniture",
+      "description": "神々に供物を捧げる祭壇。供物の効果+20%。",
+      "craftTime": 700,
+      "requiredLevel": 13,
+      "resources": [
+        { "resourceId": "sacred_wood", "amount": 10 },
+        { "resourceId": "gold_leaf", "amount": 5 },
+        { "resourceId": "sacred_rope", "amount": 3 },
+        { "resourceId": "divine_essence", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "offeringBonus": 0.2,
+        "gardenBeauty": 15
+      }
+    },
+    {
+      "id": "bamboo_water_feature",
+      "resultItemId": "furniture_bamboo_water_feature",
+      "name": "鹿威し",
+      "nameEn": "Bamboo Water Feature",
+      "category": "furniture",
+      "description": "カコンと鳴る竹の装置。庭園の美しさ+12。",
+      "craftTime": 280,
+      "requiredLevel": 11,
+      "resources": [
+        { "resourceId": "bamboo", "amount": 8 },
+        { "resourceId": "stone", "amount": 5 },
+        { "resourceId": "rope", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "gardenBeauty": 12,
+        "soundEffect": true
+      }
+    }
+  ],
+  "offeringRecipes": [
+    {
+      "id": "moon_dango",
+      "resultItemId": "offering_moon_dango",
+      "name": "月見団子",
+      "nameEn": "Moon Dango",
+      "category": "offering",
+      "description": "月を見ながら食べる伝統的な団子。白銀の好物。",
+      "craftTime": 300,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "rice", "amount": 5 },
+        { "resourceId": "sugar", "amount": 3 },
+        { "resourceId": "moonstone_powder", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["shirogane", "tsukuyomi"],
+      "friendshipBonus": 15,
+      "unlockQuest": "moon_festival"
+    },
+    {
+      "id": "flower_crown",
+      "resultItemId": "offering_flower_crown",
+      "name": "花冠",
+      "nameEn": "Flower Crown",
+      "category": "offering",
+      "description": "季節の花で編んだ美しい冠。瑞樹が喜ぶ。",
+      "craftTime": 120,
+      "requiredLevel": 2,
+      "resources": [
+        { "resourceId": "wildflower", "amount": 10 },
+        { "resourceId": "vine", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["mizuki"],
+      "friendshipBonus": 10
+    },
+    {
+      "id": "fire_crystal",
+      "resultItemId": "offering_fire_crystal",
+      "name": "炎の結晶",
+      "nameEn": "Fire Crystal",
+      "category": "offering",
+      "description": "純粋な炎のエネルギーを閉じ込めた結晶。暁の力の源。",
+      "craftTime": 600,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "ruby", "amount": 1 },
+        { "resourceId": "flame_essence", "amount": 5 },
+        { "resourceId": "coal", "amount": 10 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["akatsuki", "kagutsuchi"],
+      "friendshipBonus": 20,
+      "unlockQuest": "forge_master"
+    },
+    {
+      "id": "silver_sake",
+      "resultItemId": "offering_silver_sake",
+      "name": "銀の酒",
+      "nameEn": "Silver Sake",
+      "category": "offering",
+      "description": "月光で醸造された特別な日本酒。神々の好む味。",
+      "craftTime": 1800,
+      "requiredLevel": 8,
+      "resources": [
+        { "resourceId": "rice", "amount": 10 },
+        { "resourceId": "pure_water", "amount": 5 },
+        { "resourceId": "moonstone_powder", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["shirogane", "tsukuyomi"],
+      "friendshipBonus": 18,
+      "requiresNight": true
+    },
+    {
+      "id": "candy_assortment",
+      "resultItemId": "offering_candy_assortment",
+      "name": "飴の詰め合わせ",
+      "nameEn": "Candy Assortment",
+      "category": "offering",
+      "description": "カラフルで甘い飴のセット。ちびっこ精霊の大好物。",
+      "craftTime": 90,
+      "requiredLevel": 3,
+      "resources": [
+        { "resourceId": "sugar", "amount": 5 },
+        { "resourceId": "fruit_juice", "amount": 3 },
+        { "resourceId": "colorful_petals", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["chibi_spirit"],
+      "friendshipBonus": 12
+    },
+    {
+      "id": "spicy_ramen",
+      "resultItemId": "offering_spicy_ramen",
+      "name": "激辛ラーメン",
+      "nameEn": "Spicy Ramen",
+      "category": "offering",
+      "description": "唐辛子たっぷりの超激辛ラーメン。暁が愛する味。",
+      "craftTime": 180,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "noodles", "amount": 1 },
+        { "resourceId": "spicy_pepper", "amount": 10 },
+        { "resourceId": "bone_broth", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["akatsuki"],
+      "friendshipBonus": 15
+    },
+    {
+      "id": "crystal_flower",
+      "resultItemId": "offering_crystal_flower",
+      "name": "水晶の花",
+      "nameEn": "Crystal Flower",
+      "category": "offering",
+      "description": "永遠に枯れない美しい水晶の花。高位の神々への供物。",
+      "craftTime": 1200,
+      "requiredLevel": 15,
+      "resources": [
+        { "resourceId": "crystal", "amount": 5 },
+        { "resourceId": "rare_flower", "amount": 1 },
+        { "resourceId": "divine_essence", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["shirogane", "tsukuyomi", "amaterasu"],
+      "friendshipBonus": 30,
+      "unlockQuest": "master_craftsman"
+    },
+    {
+      "id": "fresh_fruit_basket",
+      "resultItemId": "offering_fresh_fruit_basket",
+      "name": "新鮮なフルーツバスケット",
+      "nameEn": "Fresh Fruit Basket",
+      "category": "offering",
+      "description": "庭で採れたばかりの新鮮なフルーツの盛り合わせ。",
+      "craftTime": 30,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "apple", "amount": 3 },
+        { "resourceId": "peach", "amount": 2 },
+        { "resourceId": "berries", "amount": 5 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["mizuki", "inari"],
+      "friendshipBonus": 8
+    },
+    {
+      "id": "ancient_scroll",
+      "resultItemId": "offering_ancient_scroll",
+      "name": "古代の巻物",
+      "nameEn": "Ancient Scroll",
+      "category": "offering",
+      "description": "失われた知識が記された貴重な巻物。月読への最高の供物。",
+      "craftTime": 3600,
+      "requiredLevel": 20,
+      "resources": [
+        { "resourceId": "ancient_paper", "amount": 1 },
+        { "resourceId": "sacred_ink", "amount": 1 },
+        { "resourceId": "divine_essence", "amount": 10 },
+        { "resourceId": "moonstone", "amount": 3 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["tsukuyomi"],
+      "friendshipBonus": 50,
+      "unlockQuest": "secrets_of_ancients",
+      "requiresNight": true
+    },
+    {
+      "id": "rainbow_toy",
+      "resultItemId": "offering_rainbow_toy",
+      "name": "虹色のおもちゃ",
+      "nameEn": "Rainbow Toy",
+      "category": "offering",
+      "description": "キラキラ光る楽しいおもちゃ。子供の精霊が大喜び。",
+      "craftTime": 150,
+      "requiredLevel": 3,
+      "resources": [
+        { "resourceId": "wood", "amount": 3 },
+        { "resourceId": "colorful_paint", "amount": 5 },
+        { "resourceId": "bells", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["chibi_spirit"],
+      "friendshipBonus": 10
+    },
+    {
+      "id": "divine_sake",
+      "resultItemId": "offering_divine_sake",
+      "name": "神酒",
+      "nameEn": "Divine Sake",
+      "category": "offering",
+      "description": "最高級の神聖な日本酒。最高位の神々のみが飲む。",
+      "craftTime": 7200,
+      "requiredLevel": 18,
+      "resources": [
+        { "resourceId": "sacred_rice", "amount": 20 },
+        { "resourceId": "spring_water", "amount": 10 },
+        { "resourceId": "divine_essence", "amount": 5 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["tsukuyomi", "amaterasu"],
+      "friendshipBonus": 40,
+      "requiresSpecialEvent": "harvest_festival"
+    },
+    {
+      "id": "ocean_blessing",
+      "resultItemId": "offering_ocean_blessing",
+      "name": "海の祝福",
+      "nameEn": "Ocean Blessing",
+      "category": "offering",
+      "description": "海の幸を集めた供物。恵比寿と弁財天が好む。",
+      "craftTime": 400,
+      "requiredLevel": 9,
+      "resources": [
+        { "resourceId": "seaweed", "amount": 10 },
+        { "resourceId": "sea_salt", "amount": 5 },
+        { "resourceId": "rare_shell", "amount": 3 },
+        { "resourceId": "pearl", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["ebisu", "benzaiten"],
+      "friendshipBonus": 22
+    },
+    {
+      "id": "storm_offering",
+      "resultItemId": "offering_storm_offering",
+      "name": "嵐の供物",
+      "nameEn": "Storm Offering",
+      "category": "offering",
+      "description": "嵐の力を封じた供物。須佐之男、風神、雷神が好む。",
+      "craftTime": 550,
+      "requiredLevel": 11,
+      "resources": [
+        { "resourceId": "storm_crystal", "amount": 3 },
+        { "resourceId": "lightning_essence", "amount": 5 },
+        { "resourceId": "wind_stone", "amount": 4 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["susanoo", "fujin", "raijin"],
+      "friendshipBonus": 25,
+      "requiresWeather": "storm"
+    },
+    {
+      "id": "rice_harvest_offering",
+      "resultItemId": "offering_rice_harvest",
+      "name": "豊穣の供物",
+      "nameEn": "Rice Harvest Offering",
+      "category": "offering",
+      "description": "豊作を祝う供物。稲荷神が特に好む。",
+      "craftTime": 320,
+      "requiredLevel": 7,
+      "resources": [
+        { "resourceId": "sacred_rice", "amount": 15 },
+        { "resourceId": "sake", "amount": 3 },
+        { "resourceId": "fried_tofu", "amount": 5 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["inari"],
+      "friendshipBonus": 18
+    },
+    {
+      "id": "ice_crystal",
+      "resultItemId": "offering_ice_crystal",
+      "name": "氷の結晶",
+      "nameEn": "Ice Crystal",
+      "category": "offering",
+      "description": "永遠に溶けない氷の結晶。雪女が好む。",
+      "craftTime": 450,
+      "requiredLevel": 10,
+      "resources": [
+        { "resourceId": "pure_ice", "amount": 8 },
+        { "resourceId": "snow_essence", "amount": 5 },
+        { "resourceId": "diamond", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "preferredGods": ["yuki_onna"],
+      "friendshipBonus": 20,
+      "requiresSeason": "winter"
+    }
+  ],
+  "consumableRecipes": [
+    {
+      "id": "herbal_tea",
+      "resultItemId": "consumable_herbal_tea",
+      "name": "薬草茶",
+      "nameEn": "Herbal Tea",
+      "category": "consumable",
+      "description": "庭で採れた薬草で淹れた健康的なお茶。体力回復+20。",
+      "craftTime": 60,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "medicinal_herb", "amount": 3 },
+        { "resourceId": "water", "amount": 1 }
+      ],
+      "outputAmount": 2,
+      "effects": {
+        "healing": 20,
+        "duration": 0
+      }
+    },
+    {
+      "id": "energy_potion",
+      "resultItemId": "consumable_energy_potion",
+      "name": "活力の薬",
+      "nameEn": "Energy Potion",
+      "category": "consumable",
+      "description": "活力が湧き出る薬。スタミナ回復+50。",
+      "craftTime": 180,
+      "requiredLevel": 4,
+      "resources": [
+        { "resourceId": "ginseng", "amount": 2 },
+        { "resourceId": "honey", "amount": 3 },
+        { "resourceId": "spring_water", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "staminaRestore": 50,
+        "duration": 0
+      }
+    },
+    {
+      "id": "fertilizer_basic",
+      "resultItemId": "consumable_fertilizer_basic",
+      "name": "基本的な肥料",
+      "nameEn": "Basic Fertilizer",
+      "category": "consumable",
+      "description": "作物の成長を少し早める肥料。成長速度+25%。",
+      "craftTime": 120,
+      "requiredLevel": 2,
+      "resources": [
+        { "resourceId": "compost", "amount": 5 },
+        { "resourceId": "bone_meal", "amount": 3 }
+      ],
+      "outputAmount": 3,
+      "effects": {
+        "growthSpeedBonus": 0.25,
+        "duration": 3600
+      }
+    },
+    {
+      "id": "fertilizer_advanced",
+      "resultItemId": "consumable_fertilizer_advanced",
+      "name": "高級肥料",
+      "nameEn": "Advanced Fertilizer",
+      "category": "consumable",
+      "description": "作物の成長を大幅に早める肥料。成長速度+50%、品質向上。",
+      "craftTime": 300,
+      "requiredLevel": 8,
+      "resources": [
+        { "resourceId": "compost", "amount": 10 },
+        { "resourceId": "bone_meal", "amount": 5 },
+        { "resourceId": "fish_bone", "amount": 5 },
+        { "resourceId": "divine_essence", "amount": 1 }
+      ],
+      "outputAmount": 2,
+      "effects": {
+        "growthSpeedBonus": 0.5,
+        "qualityBonus": 1,
+        "duration": 7200
+      }
+    },
+    {
+      "id": "purification_incense",
+      "resultItemId": "consumable_purification_incense",
+      "name": "浄化の香",
+      "nameEn": "Purification Incense",
+      "category": "consumable",
+      "description": "汚染を浄化する香。浄化速度+30%（30分間）。",
+      "craftTime": 200,
+      "requiredLevel": 6,
+      "resources": [
+        { "resourceId": "sandalwood", "amount": 5 },
+        { "resourceId": "sage", "amount": 3 },
+        { "resourceId": "crystal_powder", "amount": 2 }
+      ],
+      "outputAmount": 2,
+      "effects": {
+        "purificationRate": 0.3,
+        "duration": 1800
+      }
+    },
+    {
+      "id": "divine_blessing_pill",
+      "resultItemId": "consumable_divine_blessing_pill",
+      "name": "神恵丸",
+      "nameEn": "Divine Blessing Pill",
+      "category": "consumable",
+      "description": "神の恵みが詰まった丸薬。全ステータス+10%（1時間）。",
+      "craftTime": 600,
+      "requiredLevel": 12,
+      "resources": [
+        { "resourceId": "sacred_herb", "amount": 5 },
+        { "resourceId": "moonstone_powder", "amount": 2 },
+        { "resourceId": "honey", "amount": 3 },
+        { "resourceId": "divine_essence", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "effects": {
+        "allStats": 0.1,
+        "duration": 3600
+      }
+    },
+    {
+      "id": "fishing_bait_basic",
+      "resultItemId": "consumable_fishing_bait_basic",
+      "name": "基本的な釣り餌",
+      "nameEn": "Basic Fishing Bait",
+      "category": "consumable",
+      "description": "魚が好む基本的な餌。釣れる確率+10%。",
+      "craftTime": 30,
+      "requiredLevel": 1,
+      "resources": [
+        { "resourceId": "worm", "amount": 5 },
+        { "resourceId": "bread_crumb", "amount": 3 }
+      ],
+      "outputAmount": 5,
+      "effects": {
+        "catchRateBonus": 0.1,
+        "duration": 1800
+      }
+    },
+    {
+      "id": "fishing_bait_premium",
+      "resultItemId": "consumable_fishing_bait_premium",
+      "name": "高級釣り餌",
+      "nameEn": "Premium Fishing Bait",
+      "category": "consumable",
+      "description": "レアな魚を引き寄せる高級餌。レア確率+20%。",
+      "craftTime": 150,
+      "requiredLevel": 7,
+      "resources": [
+        { "resourceId": "shrimp", "amount": 5 },
+        { "resourceId": "corn", "amount": 3 },
+        { "resourceId": "special_seasoning", "amount": 2 }
+      ],
+      "outputAmount": 3,
+      "effects": {
+        "catchRateBonus": 0.15,
+        "rareFishChance": 0.2,
+        "duration": 3600
+      }
+    },
+    {
+      "id": "bug_lure",
+      "resultItemId": "consumable_bug_lure",
+      "name": "虫寄せの香",
+      "nameEn": "Bug Lure",
+      "category": "consumable",
+      "description": "虫を引き寄せる香り。虫の出現率+30%（20分間）。",
+      "craftTime": 100,
+      "requiredLevel": 5,
+      "resources": [
+        { "resourceId": "flower_nectar", "amount": 5 },
+        { "resourceId": "fruit_juice", "amount": 3 },
+        { "resourceId": "pheromone", "amount": 1 }
+      ],
+      "outputAmount": 2,
+      "effects": {
+        "bugSpawnRate": 0.3,
+        "duration": 1200
+      }
+    },
+    {
+      "id": "stamina_drink",
+      "resultItemId": "consumable_stamina_drink",
+      "name": "活力ドリンク",
+      "nameEn": "Stamina Drink",
+      "category": "consumable",
+      "description": "即座にスタミナを全回復する飲み物。",
+      "craftTime": 90,
+      "requiredLevel": 3,
+      "resources": [
+        { "resourceId": "fruit_juice", "amount": 3 },
+        { "resourceId": "sugar", "amount": 2 },
+        { "resourceId": "mint", "amount": 2 }
+      ],
+      "outputAmount": 2,
+      "effects": {
+        "staminaRestore": 100,
+        "duration": 0
+      }
+    }
+  ],
+  "specialItemRecipes": [
+    {
+      "id": "divine_seed_pouch",
+      "resultItemId": "special_divine_seed_pouch",
+      "name": "神聖な種袋",
+      "nameEn": "Divine Seed Pouch",
+      "category": "special",
+      "description": "レアな種が入っている可能性がある神秘的な袋。",
+      "craftTime": 900,
+      "requiredLevel": 14,
+      "resources": [
+        { "resourceId": "sacred_cloth", "amount": 3 },
+        { "resourceId": "random_seed", "amount": 20 },
+        { "resourceId": "divine_essence", "amount": 3 },
+        { "resourceId": "moonstone_powder", "amount": 2 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "seed_master"
+    },
+    {
+      "id": "mystery_box",
+      "resultItemId": "special_mystery_box",
+      "name": "謎の宝箱",
+      "nameEn": "Mystery Box",
+      "category": "special",
+      "description": "何が入っているかわからない宝箱。開けてのお楽しみ。",
+      "craftTime": 1200,
+      "requiredLevel": 16,
+      "resources": [
+        { "resourceId": "wood", "amount": 15 },
+        { "resourceId": "iron_ingot", "amount": 5 },
+        { "resourceId": "lock", "amount": 1 },
+        { "resourceId": "divine_essence", "amount": 5 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "treasure_hunter"
+    },
+    {
+      "id": "time_crystal",
+      "resultItemId": "special_time_crystal",
+      "name": "時間の結晶",
+      "nameEn": "Time Crystal",
+      "category": "special",
+      "description": "時間を1時間進める魔法の結晶。月読の力が宿る。",
+      "craftTime": 1800,
+      "requiredLevel": 20,
+      "resources": [
+        { "resourceId": "moonstone", "amount": 5 },
+        { "resourceId": "star_fragment", "amount": 3 },
+        { "resourceId": "divine_essence", "amount": 10 },
+        { "resourceId": "time_sand", "amount": 1 }
+      ],
+      "outputAmount": 1,
+      "unlockQuest": "moon_pilgrimage",
+      "requiresNight": true
+    },
+    {
+      "id": "garden_expansion_permit",
+      "resultItemId": "special_garden_expansion",
+      "name": "庭園拡張許可証",
+      "nameEn": "Garden Expansion Permit",
+      "category": "special",
+      "description": "庭園のサイズを拡張できる許可証。",
+      "craftTime": 3600,
+      "requiredLevel": 15,
+      "resources": [
+        { "resourceId": "coins", "amount": 10000 },
+        { "resourceId": "sacred_wood", "amount": 20 },
+        { "resourceId": "stone", "amount": 50 },
+        { "resourceId": "divine_essence", "amount": 5 }
+      ],
+      "outputAmount": 1
+    },
+    {
+      "id": "teleport_stone",
+      "resultItemId": "special_teleport_stone",
+      "name": "瞬間移動の石",
+      "nameEn": "Teleport Stone",
+      "category": "special",
+      "description": "庭園内の任意の場所に瞬間移動できる石。消耗品。",
+      "craftTime": 600,
+      "requiredLevel": 13,
+      "resources": [
+        { "resourceId": "warp_crystal", "amount": 3 },
+        { "resourceId": "moonstone", "amount": 2 },
+        { "resourceId": "divine_essence", "amount": 2 }
+      ],
+      "outputAmount": 3,
+      "unlockQuest": "spatial_mastery"
+    }
+  ]
+}

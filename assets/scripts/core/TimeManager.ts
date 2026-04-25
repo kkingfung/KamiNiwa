@@ -65,14 +65,38 @@ export class TimeManager {
      * 初期化
      */
     public initialize(savedTime?: any): void {
-        if (savedTime) {
-            this._currentTime = savedTime.time || this._currentTime;
-            this._day = savedTime.day || this._day;
-            this._season = savedTime.season || this._season;
-            this._weather = savedTime.weather || this._weather;
-        }
+        try {
+            if (savedTime) {
+                // 保存データから復元（検証付き）
+                if (typeof savedTime.time === 'number' && savedTime.time >= 0 && savedTime.time < 24 * 60) {
+                    this._currentTime = savedTime.time;
+                }
 
-        console.log(`[TimeManager] Initialized: Day ${this._day}, ${this._season}, ${this.getTimeString()}`);
+                if (typeof savedTime.day === 'number' && savedTime.day >= 1) {
+                    this._day = savedTime.day;
+                }
+
+                if (savedTime.season && Object.values(Season).includes(savedTime.season)) {
+                    this._season = savedTime.season;
+                }
+
+                if (savedTime.weather && Object.values(Weather).includes(savedTime.weather)) {
+                    this._weather = savedTime.weather;
+                }
+            }
+
+            // 最終的な検証
+            this._lastHour = this.getHour();
+
+            console.log(`[TimeManager] Initialized: Day ${this._day}, ${this._season}, ${this.getTimeString()}`);
+        } catch (error) {
+            console.error('[TimeManager] Error during initialization:', error);
+            // デフォルト値にフォールバック
+            this._currentTime = 6 * 60;
+            this._day = 1;
+            this._season = Season.SPRING;
+            this._weather = Weather.SUNNY;
+        }
     }
 
     /**
@@ -262,6 +286,14 @@ export class TimeManager {
         return ((this._day - 1) % this._daysPerSeason) + 1;
     }
 
+    public getMonth(): number {
+        // Calculate month (1-12) based on day
+        // Each season has 28 days and maps to 3 months
+        // Days 1-112 = Spring (months 1-3), 113-224 = Summer (months 4-6), etc.
+        const yearDay = ((this._day - 1) % (this._daysPerSeason * 4));
+        return Math.floor(yearDay / (this._daysPerSeason / 3)) + 1;
+    }
+
     /**
      * 時間帯判定
      */
@@ -301,7 +333,21 @@ export class TimeManager {
     }
 
     public setTimeScale(scale: number): void {
+        if (typeof scale !== 'number' || isNaN(scale)) {
+            console.error('[TimeManager] Invalid time scale provided');
+            return;
+        }
         this._timeScale = Math.max(1, Math.min(120, scale));
+        console.log(`[TimeManager] Time scale set to ${this._timeScale}x`);
+    }
+
+    public addTime(minutes: number): void {
+        if (typeof minutes !== 'number' || isNaN(minutes)) {
+            console.error('[TimeManager] Invalid minutes provided to addTime');
+            return;
+        }
+        this._currentTime += minutes;
+        console.log(`[TimeManager] Added ${minutes} minutes. Current time: ${this.getTimeString()}`);
     }
 
     /**

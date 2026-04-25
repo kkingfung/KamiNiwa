@@ -2,7 +2,9 @@ import { _decorator, Vec3 } from 'cc';
 import { DataManager } from '../core/DataManager';
 import { TimeManager } from '../core/TimeManager';
 import { EventManager } from '../core/EventManager';
+import { GameManager } from '../core/GameManager';
 import { CollectibleData, CollectibleCategory } from '../models/CollectibleData';
+import { ToolType } from '../models/ToolData';
 const { ccclass } = _decorator;
 
 /**
@@ -256,9 +258,14 @@ export class BugCatchingSystem {
             return false;
         }
 
+        // 装備中の虫取り網を取得
+        const equippedNet = GameManager.instance?.toolUpgradeSystem?.getEquippedTool(ToolType.BUG_NET);
+        const catchRangeBonus = equippedNet?.stats.catchRangeBonus || 0;
+        const catchSpeedBonus = equippedNet?.stats.catchSpeedBonus || 1.0;
+
         // プレイヤーとの距離をチェック
         const distance = Vec3.distance(bug.position, this._playerPosition);
-        const captureRange = 2;  // 捕獲可能範囲
+        const captureRange = 2 + (catchRangeBonus / 10);  // 捕獲可能範囲（ボーナスを適用）
 
         if (distance > captureRange) {
             console.log('[BugCatchingSystem] 遠すぎます');
@@ -266,7 +273,12 @@ export class BugCatchingSystem {
         }
 
         // 警戒中の虫は捕まえにくい
-        const catchChance = bug.isAlarmed ? 0.3 : 0.8;
+        let catchChance = bug.isAlarmed ? 0.3 : 0.8;
+
+        // 虫取り網の速度ボーナスを適用（速度が速いほど捕まえやすい）
+        catchChance = Math.min(0.95, catchChance * catchSpeedBonus);
+
+        console.log(`[BugCatchingSystem] 捕獲確率: ${(catchChance * 100).toFixed(1)}% (範囲: ${captureRange.toFixed(1)}m, 速度ボーナス: x${catchSpeedBonus.toFixed(1)})`);
 
         if (Math.random() < catchChance) {
             this.captureBug(bug, collectible);

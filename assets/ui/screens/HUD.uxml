@@ -1,0 +1,83 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/HUD.uss" />
+
+    <ui:VisualElement name="Root" class="hud-root">
+        <!-- Top Bar -->
+        <ui:VisualElement name="TopBar" class="hud-top-bar">
+            <!-- Left Side: Resources -->
+            <ui:VisualElement name="ResourcesLeft" class="hud-section row">
+                <!-- Purification Points -->
+                <ui:VisualElement name="PPCounter" class="resource-counter">
+                    <ui:VisualElement name="PPIcon" class="resource-icon" />
+                    <ui:Label text="0" name="PPValue" class="resource-value" />
+                </ui:VisualElement>
+
+                <!-- Divine Essence -->
+                <ui:VisualElement name="DECounter" class="resource-counter">
+                    <ui:VisualElement name="DEIcon" class="resource-icon" />
+                    <ui:Label text="0" name="DEValue" class="resource-value" />
+                </ui:VisualElement>
+
+                <!-- Money -->
+                <ui:VisualElement name="MoneyCounter" class="resource-counter">
+                    <ui:VisualElement name="MoneyIcon" class="resource-icon" />
+                    <ui:Label text="0" name="MoneyValue" class="resource-value" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Center: Time/Date/Weather -->
+            <ui:VisualElement name="TimeInfo" class="hud-section column center">
+                <ui:Label text="Day 1 - 08:00" name="TimeLabel" class="time-label" />
+                <ui:VisualElement name="WeatherRow" class="row center">
+                    <ui:Label text="Spring" name="SeasonLabel" class="season-label" />
+                    <ui:Label text=" | " class="text-light text-small" />
+                    <ui:Label text="Clear" name="WeatherLabel" class="weather-label" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Right Side: Player Info -->
+            <ui:VisualElement name="PlayerInfo" class="hud-section row">
+                <!-- Level -->
+                <ui:VisualElement name="LevelInfo" class="player-level-container">
+                    <ui:Label text="Lv. 1" name="LevelLabel" class="level-label" />
+                    <!-- Experience Bar -->
+                    <ui:VisualElement name="ExpBarContainer" class="exp-bar-container">
+                        <ui:VisualElement name="ExpBar" class="exp-bar" />
+                    </ui:VisualElement>
+                    <ui:Label text="0/100 XP" name="ExpLabel" class="exp-label text-small" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Quick Access Buttons (Top Right Corner) -->
+        <ui:VisualElement name="QuickButtons" class="quick-buttons">
+            <ui:Button name="InventoryButton" class="quick-button" tooltip="Inventory (I)" />
+            <ui:Button name="QuestButton" class="quick-button" tooltip="Quests (Q)" />
+            <ui:Button name="MuseumButton" class="quick-button" tooltip="Museum (M)" />
+            <ui:Button name="SettingsButton" class="quick-button" tooltip="Settings (ESC)" />
+        </ui:VisualElement>
+
+        <!-- Bottom Bar -->
+        <ui:VisualElement name="BottomBar" class="hud-bottom-bar">
+            <!-- Active Quest Tracker -->
+            <ui:VisualElement name="QuestTracker" class="quest-tracker panel-transparent">
+                <ui:Label text="Active Quest" name="QuestTitle" class="quest-title text-small text-light" />
+                <ui:Label text="No active quest" name="QuestDescription" class="quest-description text-small text-light" />
+                <ui:VisualElement name="QuestProgressBar" class="progress-bar-container">
+                    <ui:VisualElement name="QuestProgress" class="progress-bar-fill" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Current Activity -->
+            <ui:VisualElement name="ActivityIndicator" class="activity-indicator panel-transparent">
+                <ui:Label text="Exploring Garden" name="ActivityLabel" class="text-body text-light" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Notification Area (Top Center, slides down) -->
+        <ui:VisualElement name="NotificationArea" class="notification-area">
+            <!-- Notifications added dynamically -->
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

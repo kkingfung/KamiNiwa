@@ -1,0 +1,66 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Inventory.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="InventoryWindow" class="inventory-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="inventory-header row space-between">
+                <ui:Label text="Inventory" name="Title" class="text-header" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Main Content -->
+            <ui:VisualElement name="Content" class="inventory-content row">
+                <!-- Left Side: Categories -->
+                <ui:VisualElement name="Categories" class="category-panel">
+                    <ui:Button text="All" name="CategoryAll" class="category-button button-primary" />
+                    <ui:Button text="Resources" name="CategoryResources" class="category-button button-secondary" />
+                    <ui:Button text="Seeds" name="CategorySeeds" class="category-button button-secondary" />
+                    <ui:Button text="Fish" name="CategoryFish" class="category-button button-secondary" />
+                    <ui:Button text="Bugs" name="CategoryBugs" class="category-button button-secondary" />
+                    <ui:Button text="Crafted" name="CategoryCrafted" class="category-button button-secondary" />
+                    <ui:Button text="Tools" name="CategoryTools" class="category-button button-secondary" />
+                    <ui:Button text="Decorations" name="CategoryDecorations" class="category-button button-secondary" />
+                </ui:VisualElement>
+
+                <!-- Center: Item Grid -->
+                <ui:VisualElement name="ItemGrid" class="item-grid-container">
+                    <ui:ScrollView name="ItemScrollView" class="item-scroll">
+                        <!-- Items added dynamically in grid layout -->
+                        <ui:VisualElement name="ItemGridContent" class="item-grid">
+                            <!-- Sample items for layout -->
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+
+                <!-- Right Side: Item Details -->
+                <ui:VisualElement name="ItemDetails" class="item-details-panel panel">
+                    <ui:Label text="Select an item" name="NoSelectionMessage" class="text-body text-center" />
+
+                    <!-- Item Details (hidden until item selected) -->
+                    <ui:VisualElement name="DetailsContent" class="details-content hidden">
+                        <ui:VisualElement name="ItemIconLarge" class="item-icon-large" />
+                        <ui:Label text="Item Name" name="ItemName" class="item-name text-header" />
+                        <ui:Label text="Category" name="ItemCategory" class="item-category text-small" />
+                        <ui:Label text="Quantity: 10" name="ItemQuantity" class="item-quantity text-body" />
+                        <ui:Label text="Item description goes here" name="ItemDescription" class="item-description text-body" />
+
+                        <!-- Actions -->
+                        <ui:VisualElement name="Actions" class="item-actions column">
+                            <ui:Button text="Use" name="UseButton" class="button-primary" />
+                            <ui:Button text="Drop" name="DropButton" class="button-danger" />
+                            <ui:Button text="Favorite" name="FavoriteButton" class="button-secondary" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Footer: Stats -->
+            <ui:VisualElement name="Footer" class="inventory-footer row space-between">
+                <ui:Label text="Total Items: 0/100" name="TotalItems" class="text-small" />
+                <ui:Label text="Weight: 0/100" name="Weight" class="text-small" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

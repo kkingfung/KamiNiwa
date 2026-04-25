@@ -1,0 +1,84 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Dialogue.uss" />
+
+    <ui:VisualElement name="Root" class="dialogue-root">
+        <!-- Dialogue Box Container -->
+        <ui:VisualElement name="DialogueContainer" class="dialogue-container">
+            <!-- Character Portrait (Left Side) -->
+            <ui:VisualElement name="PortraitSection" class="portrait-section">
+                <ui:VisualElement name="CharacterPortrait" class="character-portrait" />
+                <ui:Label text="Character Name" name="CharacterName" class="character-name text-body text-light" />
+            </ui:VisualElement>
+
+            <!-- Dialogue Content (Right Side) -->
+            <ui:VisualElement name="DialogueContent" class="dialogue-content">
+                <!-- Speaker Name -->
+                <ui:VisualElement name="SpeakerBar" class="speaker-bar">
+                    <ui:Label text="白銀" name="SpeakerName" class="speaker-name" />
+                </ui:VisualElement>
+
+                <!-- Dialogue Text -->
+                <ui:VisualElement name="TextContainer" class="text-container">
+                    <ui:ScrollView name="DialogueScrollView" class="dialogue-scroll">
+                        <ui:Label text="Welcome to my garden, traveler. The moon is beautiful tonight, isn't it?"
+                                  name="DialogueText" class="dialogue-text" />
+                    </ui:ScrollView>
+                </ui:VisualElement>
+
+                <!-- Choices (visible when choice is available) -->
+                <ui:VisualElement name="ChoicesContainer" class="choices-container hidden">
+                    <!-- Choices added dynamically -->
+                    <ui:Button text="Yes, it's beautiful" name="Choice1" class="choice-button" />
+                    <ui:Button text="Tell me about yourself" name="Choice2" class="choice-button" />
+                    <ui:Button text="I have a gift for you" name="Choice3" class="choice-button" />
+                </ui:VisualElement>
+
+                <!-- Controls -->
+                <ui:VisualElement name="Controls" class="dialogue-controls row space-between">
+                    <!-- Left: Auto/Skip -->
+                    <ui:VisualElement name="LeftControls" class="row">
+                        <ui:Button text="Auto" name="AutoButton" class="control-button button-secondary button-small" />
+                        <ui:Button text="Skip" name="SkipButton" class="control-button button-secondary button-small" />
+                    </ui:VisualElement>
+
+                    <!-- Right: Continue/History -->
+                    <ui:VisualElement name="RightControls" class="row">
+                        <ui:Button text="History" name="HistoryButton" class="control-button button-secondary button-small" />
+                        <ui:Button text="Continue ▶" name="ContinueButton" class="control-button button-primary" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Friendship Level Indicator (Top Right) -->
+        <ui:VisualElement name="FriendshipIndicator" class="friendship-indicator panel-transparent">
+            <ui:Label text="❤ Friendship" name="FriendshipLabel" class="friendship-label text-small text-light" />
+            <ui:VisualElement name="FriendshipBarContainer" class="progress-bar-container">
+                <ui:VisualElement name="FriendshipBar" class="progress-bar-fill friendship-bar" />
+            </ui:VisualElement>
+            <ui:Label text="Level 3 (75%)" name="FriendshipLevel" class="text-small text-light" />
+        </ui:VisualElement>
+
+        <!-- Dialogue History Modal (hidden by default) -->
+        <ui:VisualElement name="HistoryModal" class="overlay hidden">
+            <ui:VisualElement name="HistoryContent" class="modal">
+                <ui:VisualElement name="HistoryHeader" class="row space-between">
+                    <ui:Label text="Dialogue History" name="HistoryTitle" class="text-header" />
+                    <ui:Button text="✕" name="CloseHistoryButton" class="close-button" />
+                </ui:VisualElement>
+
+                <ui:ScrollView name="HistoryScrollView" class="history-scroll">
+                    <!-- History entries added dynamically -->
+                    <ui:VisualElement name="HistoryList" class="history-list">
+                        <!-- Sample history entry -->
+                        <ui:VisualElement name="HistoryEntry1" class="history-entry">
+                            <ui:Label text="白銀:" name="HistorySpeaker1" class="history-speaker" />
+                            <ui:Label text="Welcome to my garden, traveler." name="HistoryText1" class="history-text" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

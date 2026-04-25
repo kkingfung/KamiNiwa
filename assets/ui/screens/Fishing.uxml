@@ -1,0 +1,51 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Fishing.uss" />
+
+    <ui:VisualElement name="Root" class="fishing-root">
+        <!-- Top Status Bar -->
+        <ui:VisualElement name="StatusBar" class="fishing-status-bar panel-transparent">
+            <ui:Label text="Fish Caught Today: 5" name="FishCount" class="text-body text-light" />
+        </ui:VisualElement>
+
+        <!-- Center: Fishing Controls -->
+        <ui:VisualElement name="FishingControls" class="fishing-controls center">
+            <!-- Cast Button (visible when not fishing) -->
+            <ui:Button text="Cast Line" name="CastButton" class="cast-button button-primary button-large" />
+
+            <!-- Fishing Active UI (hidden by default) -->
+            <ui:VisualElement name="ActiveFishing" class="active-fishing hidden">
+                <!-- Tension Meter -->
+                <ui:Label text="Tension" class="text-header text-light text-center" />
+                <ui:VisualElement name="TensionMeterContainer" class="tension-meter-container">
+                    <ui:VisualElement name="TensionMeter" class="tension-meter" />
+                    <ui:VisualElement name="SafeZone" class="safe-zone" />
+                </ui:VisualElement>
+
+                <!-- Reel Button -->
+                <ui:Button text="Reel In!" name="ReelButton" class="reel-button button-success button-large" />
+
+                <!-- Instructions -->
+                <ui:Label text="Keep tension in the safe zone!" name="FishingHint" class="text-small text-light text-center" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Catch Result (hidden by default) -->
+        <ui:VisualElement name="CatchResult" class="catch-result overlay hidden">
+            <ui:VisualElement name="ResultPanel" class="result-panel modal">
+                <ui:Label text="You Caught!" class="text-title text-center" />
+                <ui:VisualElement name="FishIcon" class="fish-icon-large" />
+                <ui:Label text="Bass" name="FishName" class="fish-name text-header" />
+                <ui:Label text="Size: 35cm" name="FishSize" class="fish-size text-body" />
+                <ui:Label text="Weight: 1.2kg" name="FishWeight" class="fish-weight text-body" />
+                <ui:Label text="+10 XP" name="XPGained" class="xp-gained text-body" />
+                <ui:Button text="Continue Fishing" name="ContinueButton" class="button-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Bottom: Collection Progress -->
+        <ui:VisualElement name="CollectionBar" class="collection-bar panel-transparent">
+            <ui:Label text="Collection: 12/50 Fish Discovered" name="CollectionProgress" class="text-small text-light" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

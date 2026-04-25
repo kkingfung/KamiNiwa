@@ -1,0 +1,1185 @@
+{
+  "achievements": [
+    {
+      "id": "first_day",
+      "category": "special",
+      "title": "最初の一日",
+      "titleEn": "First Day",
+      "description": "ゲームを初めて起動する",
+      "icon": "achievement_first_day",
+      "rarity": "common",
+      "requirement": {
+        "type": "game_started",
+        "count": 1
+      },
+      "reward": {
+        "coins": 1000
+      },
+      "hidden": false
+    },
+    {
+      "id": "fisher_novice",
+      "category": "fishing",
+      "title": "釣り初心者",
+      "titleEn": "Fisher Novice",
+      "description": "魚を10匹釣る",
+      "icon": "achievement_fisher_novice",
+      "rarity": "common",
+      "requirement": {
+        "type": "fish_caught",
+        "count": 10
+      },
+      "reward": {
+        "coins": 300
+      },
+      "hidden": false
+    },
+    {
+      "id": "fisher_apprentice",
+      "category": "fishing",
+      "title": "釣り見習い",
+      "titleEn": "Fisher Apprentice",
+      "description": "魚を50匹釣る",
+      "icon": "achievement_fisher_apprentice",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "fish_caught",
+        "count": 50
+      },
+      "reward": {
+        "coins": 1500,
+        "item": "fishing_bait_premium"
+      },
+      "hidden": false
+    },
+    {
+      "id": "fisher_master",
+      "category": "fishing",
+      "title": "釣りマスター",
+      "titleEn": "Fisher Master",
+      "description": "魚を100匹釣る",
+      "icon": "achievement_fisher_master",
+      "rarity": "rare",
+      "requirement": {
+        "type": "fish_caught",
+        "count": 100
+      },
+      "reward": {
+        "coins": 3000,
+        "item": "fishing_rod_improved"
+      },
+      "hidden": false
+    },
+    {
+      "id": "fisher_legend",
+      "category": "fishing",
+      "title": "伝説の釣り師",
+      "titleEn": "Legendary Fisher",
+      "description": "魚を500匹釣る",
+      "icon": "achievement_fisher_legend",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "fish_caught",
+        "count": 500
+      },
+      "reward": {
+        "coins": 10000,
+        "divineEssence": 20,
+        "title": "海の支配者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "rare_fish_hunter",
+      "category": "fishing",
+      "title": "レア魚ハンター",
+      "titleEn": "Rare Fish Hunter",
+      "description": "レア魚を5種類釣る",
+      "icon": "achievement_rare_fish",
+      "rarity": "rare",
+      "requirement": {
+        "type": "rare_fish_caught",
+        "count": 5
+      },
+      "reward": {
+        "divineEssence": 20,
+        "title": "幻の釣り師"
+      },
+      "hidden": false
+    },
+    {
+      "id": "legendary_fish_hunter",
+      "category": "fishing",
+      "title": "伝説魚ハンター",
+      "titleEn": "Legendary Fish Hunter",
+      "description": "伝説の魚を3種類釣る",
+      "icon": "achievement_legendary_fish",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "legendary_fish_caught",
+        "count": 3
+      },
+      "reward": {
+        "divineEssence": 50,
+        "item": "fishing_rod_master"
+      },
+      "hidden": false
+    },
+    {
+      "id": "mythical_fisher",
+      "category": "fishing",
+      "title": "神話の釣り師",
+      "titleEn": "Mythical Fisher",
+      "description": "神話級の魚を全て釣る（ドラゴンフィッシュ、フェニックスフィッシュ）",
+      "icon": "achievement_mythical_fisher",
+      "rarity": "mythical",
+      "requirement": {
+        "type": "mythical_fish_caught",
+        "count": 2
+      },
+      "reward": {
+        "divineEssence": 100,
+        "title": "龍宮の使者",
+        "item": "fishing_rod_divine"
+      },
+      "hidden": false
+    },
+    {
+      "id": "all_fish_collector",
+      "category": "fishing",
+      "title": "魚類図鑑完成",
+      "titleEn": "Complete Fish Collection",
+      "description": "全ての魚を釣る（52種類）",
+      "icon": "achievement_all_fish",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "fish_species_discovered",
+        "count": 52
+      },
+      "reward": {
+        "coins": 20000,
+        "divineEssence": 100,
+        "title": "魚類博士"
+      },
+      "hidden": false
+    },
+    {
+      "id": "perfect_catch",
+      "category": "fishing",
+      "title": "パーフェクトキャッチ",
+      "titleEn": "Perfect Catch",
+      "description": "一度も失敗せずに10匹連続で釣る",
+      "icon": "achievement_perfect_catch",
+      "rarity": "rare",
+      "requirement": {
+        "type": "consecutive_fish_caught",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 30
+      },
+      "hidden": false
+    },
+    {
+      "id": "bug_catcher_novice",
+      "category": "bugs",
+      "title": "虫捕り初心者",
+      "titleEn": "Bug Catcher Novice",
+      "description": "虫を10匹捕まえる",
+      "icon": "achievement_bug_novice",
+      "rarity": "common",
+      "requirement": {
+        "type": "bugs_caught",
+        "count": 10
+      },
+      "reward": {
+        "coins": 300
+      },
+      "hidden": false
+    },
+    {
+      "id": "bug_catcher_apprentice",
+      "category": "bugs",
+      "title": "虫捕り見習い",
+      "titleEn": "Bug Catcher Apprentice",
+      "description": "虫を50匹捕まえる",
+      "icon": "achievement_bug_apprentice",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "bugs_caught",
+        "count": 50
+      },
+      "reward": {
+        "coins": 1500,
+        "item": "bug_lure"
+      },
+      "hidden": false
+    },
+    {
+      "id": "bug_catcher_master",
+      "category": "bugs",
+      "title": "虫捕りマスター",
+      "titleEn": "Bug Catcher Master",
+      "description": "虫を100匹捕まえる",
+      "icon": "achievement_bug_master",
+      "rarity": "rare",
+      "requirement": {
+        "type": "bugs_caught",
+        "count": 100
+      },
+      "reward": {
+        "coins": 3000,
+        "item": "bug_net_improved"
+      },
+      "hidden": false
+    },
+    {
+      "id": "bug_catcher_legend",
+      "category": "bugs",
+      "title": "伝説の虫捕り師",
+      "titleEn": "Legendary Bug Catcher",
+      "description": "虫を500匹捕まえる",
+      "icon": "achievement_bug_legend",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "bugs_caught",
+        "count": 500
+      },
+      "reward": {
+        "coins": 10000,
+        "divineEssence": 20,
+        "title": "昆虫の王"
+      },
+      "hidden": false
+    },
+    {
+      "id": "rare_bug_hunter",
+      "category": "bugs",
+      "title": "レア虫ハンター",
+      "titleEn": "Rare Bug Hunter",
+      "description": "レアな虫を10種類捕まえる",
+      "icon": "achievement_rare_bug",
+      "rarity": "rare",
+      "requirement": {
+        "type": "rare_bugs_caught",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 25
+      },
+      "hidden": false
+    },
+    {
+      "id": "legendary_bug_hunter",
+      "category": "bugs",
+      "title": "伝説虫ハンター",
+      "titleEn": "Legendary Bug Hunter",
+      "description": "伝説の虫を5種類捕まえる",
+      "icon": "achievement_legendary_bug",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "legendary_bugs_caught",
+        "count": 5
+      },
+      "reward": {
+        "divineEssence": 60,
+        "item": "bug_net_master"
+      },
+      "hidden": false
+    },
+    {
+      "id": "mythical_bug_hunter",
+      "category": "bugs",
+      "title": "神話の虫捕り師",
+      "titleEn": "Mythical Bug Hunter",
+      "description": "神話級の虫を全て捕まえる（3種類）",
+      "icon": "achievement_mythical_bug",
+      "rarity": "mythical",
+      "requirement": {
+        "type": "mythical_bugs_caught",
+        "count": 3
+      },
+      "reward": {
+        "divineEssence": 120,
+        "title": "蟲神の寵児",
+        "item": "bug_net_divine"
+      },
+      "hidden": false
+    },
+    {
+      "id": "all_bugs_collector",
+      "category": "bugs",
+      "title": "昆虫図鑑完成",
+      "titleEn": "Complete Bug Collection",
+      "description": "全ての虫を捕まえる（82種類）",
+      "icon": "achievement_all_bugs",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "bug_species_discovered",
+        "count": 82
+      },
+      "reward": {
+        "coins": 25000,
+        "divineEssence": 150,
+        "title": "昆虫博士"
+      },
+      "hidden": false
+    },
+    {
+      "id": "butterfly_collector",
+      "category": "bugs",
+      "title": "蝶々コレクター",
+      "titleEn": "Butterfly Collector",
+      "description": "全ての蝶を捕まえる（12種類）",
+      "icon": "achievement_butterfly",
+      "rarity": "rare",
+      "requirement": {
+        "type": "butterfly_species_discovered",
+        "count": 12
+      },
+      "reward": {
+        "divineEssence": 30
+      },
+      "hidden": false
+    },
+    {
+      "id": "beetle_collector",
+      "category": "bugs",
+      "title": "甲虫コレクター",
+      "titleEn": "Beetle Collector",
+      "description": "全ての甲虫を捕まえる（9種類）",
+      "icon": "achievement_beetle",
+      "rarity": "rare",
+      "requirement": {
+        "type": "beetle_species_discovered",
+        "count": 9
+      },
+      "reward": {
+        "divineEssence": 25
+      },
+      "hidden": false
+    },
+    {
+      "id": "gardener_novice",
+      "category": "garden",
+      "title": "庭師初心者",
+      "titleEn": "Gardener Novice",
+      "description": "植物を10個育てる",
+      "icon": "achievement_gardener_novice",
+      "rarity": "common",
+      "requirement": {
+        "type": "plants_grown",
+        "count": 10
+      },
+      "reward": {
+        "coins": 500
+      },
+      "hidden": false
+    },
+    {
+      "id": "gardener_apprentice",
+      "category": "garden",
+      "title": "庭師見習い",
+      "titleEn": "Gardener Apprentice",
+      "description": "植物を50個育てる",
+      "icon": "achievement_gardener_apprentice",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "plants_grown",
+        "count": 50
+      },
+      "reward": {
+        "coins": 2000,
+        "item": "fertilizer_basic"
+      },
+      "hidden": false
+    },
+    {
+      "id": "master_gardener",
+      "category": "garden",
+      "title": "マスターガーデナー",
+      "titleEn": "Master Gardener",
+      "description": "植物を200個育てる",
+      "icon": "achievement_master_gardener",
+      "rarity": "rare",
+      "requirement": {
+        "type": "plants_grown",
+        "count": 200
+      },
+      "reward": {
+        "coins": 8000,
+        "divineEssence": 30,
+        "title": "庭園の達人"
+      },
+      "hidden": false
+    },
+    {
+      "id": "all_crops_grown",
+      "category": "garden",
+      "title": "作物図鑑完成",
+      "titleEn": "Complete Crop Collection",
+      "description": "全ての作物を育てる（36種類）",
+      "icon": "achievement_all_crops",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "crop_species_discovered",
+        "count": 36
+      },
+      "reward": {
+        "coins": 15000,
+        "divineEssence": 80,
+        "title": "農業の神"
+      },
+      "hidden": false
+    },
+    {
+      "id": "sacred_crops_master",
+      "category": "garden",
+      "title": "神聖作物の達人",
+      "titleEn": "Sacred Crops Master",
+      "description": "全ての神聖/神話級作物を育てる（5種類）",
+      "icon": "achievement_sacred_crops",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "sacred_crops_grown",
+        "count": 5
+      },
+      "reward": {
+        "divineEssence": 100,
+        "item": "watering_can_divine"
+      },
+      "hidden": false
+    },
+    {
+      "id": "garden_expansion_1",
+      "category": "garden",
+      "title": "庭園拡張：第一段階",
+      "titleEn": "Garden Expansion I",
+      "description": "庭園を1回拡張する",
+      "icon": "achievement_expansion_1",
+      "rarity": "common",
+      "requirement": {
+        "type": "garden_expansions",
+        "count": 1
+      },
+      "reward": {
+        "coins": 1000
+      },
+      "hidden": false
+    },
+    {
+      "id": "garden_expansion_5",
+      "category": "garden",
+      "title": "庭園拡張：第五段階",
+      "titleEn": "Garden Expansion V",
+      "description": "庭園を5回拡張する",
+      "icon": "achievement_expansion_5",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "garden_expansions",
+        "count": 5
+      },
+      "reward": {
+        "coins": 5000,
+        "divineEssence": 20
+      },
+      "hidden": false
+    },
+    {
+      "id": "garden_max_size",
+      "category": "garden",
+      "title": "庭園の完全体",
+      "titleEn": "Maximum Garden",
+      "description": "庭園を最大サイズに拡張する",
+      "icon": "achievement_max_garden",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "garden_max_size",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 50,
+        "title": "庭園の王"
+      },
+      "hidden": false
+    },
+    {
+      "id": "purification_hero",
+      "category": "garden",
+      "title": "浄化の英雄",
+      "titleEn": "Purification Hero",
+      "description": "浄化レベルを100にする",
+      "icon": "achievement_purification",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "purification_level",
+        "count": 100
+      },
+      "reward": {
+        "divineEssence": 100,
+        "title": "浄化の化身"
+      },
+      "hidden": false
+    },
+    {
+      "id": "beautiful_garden",
+      "category": "garden",
+      "title": "美しき庭園",
+      "titleEn": "Beautiful Garden",
+      "description": "庭園の美しさを100にする",
+      "icon": "achievement_beautiful_garden",
+      "rarity": "rare",
+      "requirement": {
+        "type": "garden_beauty",
+        "count": 100
+      },
+      "reward": {
+        "divineEssence": 40
+      },
+      "hidden": false
+    },
+    {
+      "id": "crafter_beginner",
+      "category": "crafting",
+      "title": "クラフト初心者",
+      "titleEn": "Crafter Beginner",
+      "description": "アイテムを10個クラフトする",
+      "icon": "achievement_craft_beginner",
+      "rarity": "common",
+      "requirement": {
+        "type": "items_crafted",
+        "count": 10
+      },
+      "reward": {
+        "coins": 500
+      },
+      "hidden": false
+    },
+    {
+      "id": "crafter_apprentice",
+      "category": "crafting",
+      "title": "クラフト見習い",
+      "titleEn": "Crafter Apprentice",
+      "description": "アイテムを50個クラフトする",
+      "icon": "achievement_craft_apprentice",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "items_crafted",
+        "count": 50
+      },
+      "reward": {
+        "coins": 2500
+      },
+      "hidden": false
+    },
+    {
+      "id": "master_crafter",
+      "category": "crafting",
+      "title": "マスタークラフター",
+      "titleEn": "Master Crafter",
+      "description": "アイテムを100個クラフトする",
+      "icon": "achievement_master_crafter",
+      "rarity": "rare",
+      "requirement": {
+        "type": "items_crafted",
+        "count": 100
+      },
+      "reward": {
+        "coins": 5000,
+        "divineEssence": 15
+      },
+      "hidden": false
+    },
+    {
+      "id": "legendary_crafter",
+      "category": "crafting",
+      "title": "伝説の職人",
+      "titleEn": "Legendary Crafter",
+      "description": "アイテムを500個クラフトする",
+      "icon": "achievement_legendary_crafter",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "items_crafted",
+        "count": 500
+      },
+      "reward": {
+        "coins": 20000,
+        "divineEssence": 100,
+        "title": "神の手を持つ者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "all_tools_divine",
+      "category": "crafting",
+      "title": "神器コレクター",
+      "titleEn": "Divine Tool Collector",
+      "description": "全ての神聖な道具を作成する（5種類）",
+      "icon": "achievement_divine_tools",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "divine_tools_crafted",
+        "count": 5
+      },
+      "reward": {
+        "divineEssence": 80,
+        "title": "神器職人"
+      },
+      "hidden": false
+    },
+    {
+      "id": "friend_of_gods",
+      "category": "offering",
+      "title": "神々の友",
+      "titleEn": "Friend of Gods",
+      "description": "神々に10回供物を捧げる",
+      "icon": "achievement_friend_gods",
+      "rarity": "common",
+      "requirement": {
+        "type": "offerings_made",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 10
+      },
+      "hidden": false
+    },
+    {
+      "id": "devoted_worshipper",
+      "category": "offering",
+      "title": "敬虔な崇拝者",
+      "titleEn": "Devoted Worshipper",
+      "description": "神々に50回供物を捧げる",
+      "icon": "achievement_devoted",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "offerings_made",
+        "count": 50
+      },
+      "reward": {
+        "divineEssence": 30
+      },
+      "hidden": false
+    },
+    {
+      "id": "beloved_by_gods",
+      "category": "offering",
+      "title": "神々に愛される者",
+      "titleEn": "Beloved by Gods",
+      "description": "神の友好度を最大にする（友好度10）",
+      "icon": "achievement_beloved",
+      "rarity": "rare",
+      "requirement": {
+        "type": "god_max_friendship",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 50,
+        "title": "神々の寵愛"
+      },
+      "hidden": false
+    },
+    {
+      "id": "pantheon_master",
+      "category": "offering",
+      "title": "万神殿の主",
+      "titleEn": "Pantheon Master",
+      "description": "全ての神々の友好度を最大にする（13柱）",
+      "icon": "achievement_pantheon",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "all_gods_max_friendship",
+        "count": 13
+      },
+      "reward": {
+        "divineEssence": 300,
+        "title": "万神の友",
+        "item": "shrine_altar"
+      },
+      "hidden": false
+    },
+    {
+      "id": "host_of_many",
+      "category": "offering",
+      "title": "多くの神の主",
+      "titleEn": "Host of Many",
+      "description": "50回神を招待する",
+      "icon": "achievement_host",
+      "rarity": "rare",
+      "requirement": {
+        "type": "god_visits",
+        "count": 50
+      },
+      "reward": {
+        "divineEssence": 40,
+        "item": "torii_gate"
+      },
+      "hidden": false
+    },
+    {
+      "id": "collector_beginner",
+      "category": "collection",
+      "title": "コレクター初心者",
+      "titleEn": "Collector Beginner",
+      "description": "採集物を10種類発見する",
+      "icon": "achievement_collector_beginner",
+      "rarity": "common",
+      "requirement": {
+        "type": "collectibles_discovered",
+        "count": 10
+      },
+      "reward": {
+        "coins": 500,
+        "title": "コレクター見習い"
+      },
+      "hidden": false
+    },
+    {
+      "id": "collector_expert",
+      "category": "collection",
+      "title": "コレクターエキスパート",
+      "titleEn": "Collector Expert",
+      "description": "採集物を50種類発見する",
+      "icon": "achievement_collector_expert",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "collectibles_discovered",
+        "count": 50
+      },
+      "reward": {
+        "coins": 5000,
+        "divineEssence": 20,
+        "title": "コレクター達人"
+      },
+      "hidden": false
+    },
+    {
+      "id": "collector_master",
+      "category": "collection",
+      "title": "マスターコレクター",
+      "titleEn": "Master Collector",
+      "description": "採集物を100種類発見する",
+      "icon": "achievement_collector_master",
+      "rarity": "rare",
+      "requirement": {
+        "type": "collectibles_discovered",
+        "count": 100
+      },
+      "reward": {
+        "coins": 15000,
+        "divineEssence": 60,
+        "title": "マスターコレクター"
+      },
+      "hidden": false
+    },
+    {
+      "id": "complete_museum",
+      "category": "collection",
+      "title": "博物館完成",
+      "titleEn": "Complete Museum",
+      "description": "全ての採集物を発見する（170種類：魚52+虫82+作物36）",
+      "icon": "achievement_complete_museum",
+      "rarity": "mythical",
+      "requirement": {
+        "type": "collectibles_discovered",
+        "count": 170
+      },
+      "reward": {
+        "coins": 50000,
+        "divineEssence": 500,
+        "title": "至高の博物学者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "museum_donor_bronze",
+      "category": "collection",
+      "title": "博物館支援者：銅",
+      "titleEn": "Museum Donor: Bronze",
+      "description": "博物館に10種類寄贈する",
+      "icon": "achievement_donor_bronze",
+      "rarity": "common",
+      "requirement": {
+        "type": "museum_donations",
+        "count": 10
+      },
+      "reward": {
+        "coins": 800
+      },
+      "hidden": false
+    },
+    {
+      "id": "museum_donor_silver",
+      "category": "collection",
+      "title": "博物館支援者：銀",
+      "titleEn": "Museum Donor: Silver",
+      "description": "博物館に50種類寄贈する",
+      "icon": "achievement_donor_silver",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "museum_donations",
+        "count": 50
+      },
+      "reward": {
+        "coins": 3000,
+        "divineEssence": 15
+      },
+      "hidden": false
+    },
+    {
+      "id": "museum_donor_gold",
+      "category": "collection",
+      "title": "博物館支援者：金",
+      "titleEn": "Museum Donor: Gold",
+      "description": "博物館に100種類寄贈する",
+      "icon": "achievement_donor_gold",
+      "rarity": "rare",
+      "requirement": {
+        "type": "museum_donations",
+        "count": 100
+      },
+      "reward": {
+        "coins": 10000,
+        "divineEssence": 50
+      },
+      "hidden": false
+    },
+    {
+      "id": "rare_collection",
+      "category": "collection",
+      "title": "レアコレクション",
+      "titleEn": "Rare Collection",
+      "description": "レア以上の採集物を20種類発見する",
+      "icon": "achievement_rare_collection",
+      "rarity": "rare",
+      "requirement": {
+        "type": "rare_collectibles_discovered",
+        "count": 20
+      },
+      "reward": {
+        "divineEssence": 40
+      },
+      "hidden": false
+    },
+    {
+      "id": "legendary_collection",
+      "category": "collection",
+      "title": "伝説コレクション",
+      "titleEn": "Legendary Collection",
+      "description": "伝説級の採集物を10種類発見する",
+      "icon": "achievement_legendary_collection",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "legendary_collectibles_discovered",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 100,
+        "title": "伝説の収集家"
+      },
+      "hidden": false
+    },
+    {
+      "id": "mythical_seeker",
+      "category": "collection",
+      "title": "神話の探求者",
+      "titleEn": "Mythical Seeker",
+      "description": "全ての神話級採集物を発見する（魚2+虫3+作物5=10種類）",
+      "icon": "achievement_mythical_seeker",
+      "rarity": "mythical",
+      "requirement": {
+        "type": "mythical_collectibles_discovered",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 250,
+        "title": "神話の化身"
+      },
+      "hidden": false
+    },
+    {
+      "id": "story_beginner",
+      "category": "story",
+      "title": "ストーリー初級",
+      "titleEn": "Story Beginner",
+      "description": "メインクエストを3つクリア",
+      "icon": "achievement_story_beginner",
+      "rarity": "common",
+      "requirement": {
+        "type": "main_quests_completed",
+        "count": 3
+      },
+      "reward": {
+        "divineEssence": 10
+      },
+      "hidden": false
+    },
+    {
+      "id": "story_advanced",
+      "category": "story",
+      "title": "ストーリー上級",
+      "titleEn": "Story Advanced",
+      "description": "メインクエストを10個クリア",
+      "icon": "achievement_story_advanced",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "main_quests_completed",
+        "count": 10
+      },
+      "reward": {
+        "divineEssence": 30
+      },
+      "hidden": false
+    },
+    {
+      "id": "lorekeeper",
+      "category": "story",
+      "title": "伝承の守護者",
+      "titleEn": "Lorekeeper",
+      "description": "全てのメインクエストをクリア",
+      "icon": "achievement_lorekeeper",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "all_main_quests_completed",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 150,
+        "title": "物語の完遂者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "daily_warrior",
+      "category": "story",
+      "title": "日々の戦士",
+      "titleEn": "Daily Warrior",
+      "description": "デイリークエストを50回クリア",
+      "icon": "achievement_daily_warrior",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "daily_quests_completed",
+        "count": 50
+      },
+      "reward": {
+        "coins": 5000,
+        "divineEssence": 20
+      },
+      "hidden": false
+    },
+    {
+      "id": "seasonal_celebrator",
+      "category": "story",
+      "title": "季節の祝祭者",
+      "titleEn": "Seasonal Celebrator",
+      "description": "全ての季節イベントに参加する（8イベント）",
+      "icon": "achievement_seasonal",
+      "rarity": "rare",
+      "requirement": {
+        "type": "seasonal_events_completed",
+        "count": 8
+      },
+      "reward": {
+        "divineEssence": 50,
+        "title": "四季の友"
+      },
+      "hidden": false
+    },
+    {
+      "id": "dedicated_player",
+      "category": "special",
+      "title": "熱心なプレイヤー",
+      "titleEn": "Dedicated Player",
+      "description": "7日間連続でプレイ",
+      "icon": "achievement_dedicated",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "consecutive_days",
+        "count": 7
+      },
+      "reward": {
+        "divineEssence": 50,
+        "title": "毎日の訪問者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "veteran_player",
+      "category": "special",
+      "title": "ベテランプレイヤー",
+      "titleEn": "Veteran Player",
+      "description": "30日間連続でプレイ",
+      "icon": "achievement_veteran",
+      "rarity": "rare",
+      "requirement": {
+        "type": "consecutive_days",
+        "count": 30
+      },
+      "reward": {
+        "divineEssence": 100,
+        "title": "不動の献身者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "millionaire",
+      "category": "special",
+      "title": "百万長者",
+      "titleEn": "Millionaire",
+      "description": "100万コインを所持する",
+      "icon": "achievement_millionaire",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "total_coins",
+        "count": 1000000
+      },
+      "reward": {
+        "divineEssence": 100,
+        "title": "財産の王"
+      },
+      "hidden": false
+    },
+    {
+      "id": "divine_essence_hoarder",
+      "category": "special",
+      "title": "神聖エッセンス蓄積者",
+      "titleEn": "Divine Essence Hoarder",
+      "description": "1000神聖エッセンスを所持する",
+      "icon": "achievement_essence_hoarder",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "total_divine_essence",
+        "count": 1000
+      },
+      "reward": {
+        "title": "エッセンスの管理者"
+      },
+      "hidden": false
+    },
+    {
+      "id": "night_owl",
+      "category": "special",
+      "title": "夜更かし",
+      "titleEn": "Night Owl",
+      "description": "深夜（0時～3時）に50回プレイする",
+      "icon": "achievement_night_owl",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "midnight_plays",
+        "count": 50
+      },
+      "reward": {
+        "divineEssence": 30,
+        "item": "lantern"
+      },
+      "hidden": false
+    },
+    {
+      "id": "early_bird",
+      "category": "special",
+      "title": "早起き",
+      "titleEn": "Early Bird",
+      "description": "早朝（4時～6時）に50回プレイする",
+      "icon": "achievement_early_bird",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "dawn_plays",
+        "count": 50
+      },
+      "reward": {
+        "divineEssence": 30,
+        "title": "朝日の子"
+      },
+      "hidden": false
+    },
+    {
+      "id": "weather_watcher",
+      "category": "special",
+      "title": "天候観測者",
+      "titleEn": "Weather Watcher",
+      "description": "全ての天候でプレイする（晴れ、雨、雪、嵐）",
+      "icon": "achievement_weather",
+      "rarity": "rare",
+      "requirement": {
+        "type": "all_weather_experienced",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 40
+      },
+      "hidden": false
+    },
+    {
+      "id": "full_moon_mystic",
+      "category": "special",
+      "title": "満月の神秘家",
+      "titleEn": "Full Moon Mystic",
+      "description": "満月の夜に月読を招待する",
+      "icon": "achievement_full_moon",
+      "rarity": "legendary",
+      "requirement": {
+        "type": "tsukuyomi_full_moon_visit",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 100,
+        "item": "time_crystal"
+      },
+      "hidden": true
+    },
+    {
+      "id": "speed_demon",
+      "category": "special",
+      "title": "スピードデーモン",
+      "titleEn": "Speed Demon",
+      "description": "1日で100個のタスクを完了する",
+      "icon": "achievement_speed_demon",
+      "rarity": "rare",
+      "requirement": {
+        "type": "tasks_completed_one_day",
+        "count": 100
+      },
+      "reward": {
+        "divineEssence": 60
+      },
+      "hidden": false
+    },
+    {
+      "id": "hoarder",
+      "category": "special",
+      "title": "蓄財家",
+      "titleEn": "Hoarder",
+      "description": "インベントリを満杯にする",
+      "icon": "achievement_hoarder",
+      "rarity": "uncommon",
+      "requirement": {
+        "type": "inventory_full",
+        "count": 1
+      },
+      "reward": {
+        "coins": 5000,
+        "item": "storage_chest"
+      },
+      "hidden": false
+    },
+    {
+      "id": "completionist",
+      "category": "special",
+      "title": "コンプリート主義者",
+      "titleEn": "Completionist",
+      "description": "他の全ての実績を達成する",
+      "icon": "achievement_completionist",
+      "rarity": "mythical",
+      "requirement": {
+        "type": "all_achievements",
+        "count": 1
+      },
+      "reward": {
+        "divineEssence": 1000,
+        "title": "究極の達成者",
+        "item": "mystery_box"
+      },
+      "hidden": false
+    }
+  ]
+}

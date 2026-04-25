@@ -1,0 +1,545 @@
+/* Crafting & Offerings UI Specific Styles */
+
+.crafting-window {
+    min-width: 1100px;
+    min-height: 750px;
+    max-width: 1300px;
+    max-height: 900px;
+}
+
+/* === Header === */
+.crafting-header {
+    padding-bottom: 15px;
+    border-bottom-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    align-items: center;
+}
+
+/* === Content === */
+.crafting-content {
+    flex-grow: 1;
+    margin: 15px 0;
+}
+
+.section-header {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgba(70, 130, 180, 1);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom-width: 1px;
+    border-color: rgba(180, 180, 180, 1);
+}
+
+/* ========== OFFERINGS PANEL ========== */
+.offerings-panel {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+/* === God Selection === */
+.god-selection {
+    min-width: 280px;
+    max-width: 320px;
+    margin-right: 20px;
+    flex-direction: column;
+}
+
+.god-list-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.god-list {
+    flex-direction: column;
+}
+
+.god-item {
+    flex-direction: row;
+    padding: 12px;
+    margin: 5px 0;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 6px;
+    align-items: center;
+}
+
+.god-item:hover {
+    background-color: rgba(240, 245, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.god-item-selected {
+    background-color: rgba(220, 230, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+    border-width: 3px;
+}
+
+.god-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 6px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.god-info {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.god-name {
+    -unity-font-style: bold;
+    margin-bottom: 3px;
+}
+
+.god-domain {
+    color: rgba(120, 120, 120, 1);
+    margin-bottom: 8px;
+}
+
+.favor-bar-container {
+    width: 100%;
+    height: 8px;
+    background-color: rgba(200, 200, 200, 1);
+    border-radius: 4px;
+    margin-bottom: 3px;
+    overflow: hidden;
+}
+
+.favor-bar-fill {
+    height: 100%;
+    background-color: rgba(255, 215, 0, 1); /* Gold */
+}
+
+.favor-text {
+    color: rgba(100, 100, 100, 1);
+}
+
+/* === Offering Creation === */
+.offering-creation {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.god-details {
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(240, 245, 255, 1);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.god-icon-large {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.selected-god-name {
+    margin-bottom: 5px;
+}
+
+.selected-god-domain {
+    color: rgba(120, 120, 120, 1);
+    margin-bottom: 15px;
+}
+
+.favor-status {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.favor-label {
+    color: rgba(100, 100, 100, 1);
+    margin-bottom: 5px;
+}
+
+.favor-bar-large {
+    height: 20px;
+    margin-bottom: 8px;
+}
+
+.favor-status-text {
+    -unity-font-style: bold;
+    color: rgba(255, 180, 0, 1);
+}
+
+/* === Preferences === */
+.preferences-container {
+    width: 100%;
+    background-color: rgba(255, 248, 220, 1);
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+.preferences-header {
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.preference-item {
+    color: rgba(80, 80, 80, 1);
+    margin: 3px 0;
+}
+
+/* === Recipe Selection === */
+.recipe-selection {
+    flex-direction: column;
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+.recipe-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.recipe-list {
+    flex-direction: column;
+}
+
+.recipe-item {
+    flex-direction: column;
+    padding: 12px;
+    margin: 5px 0;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 6px;
+}
+
+.recipe-item:hover {
+    background-color: rgba(240, 250, 240, 1);
+    border-color: rgba(60, 179, 113, 1);
+}
+
+.recipe-item-selected {
+    background-color: rgba(230, 250, 230, 1);
+    border-color: rgba(60, 179, 113, 1);
+    border-width: 3px;
+}
+
+.recipe-name {
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.recipe-ingredients {
+    flex-direction: column;
+    margin-bottom: 8px;
+}
+
+.ingredient-line {
+    color: rgba(80, 80, 80, 1);
+    margin: 2px 0;
+}
+
+.recipe-reward {
+    color: rgba(255, 180, 0, 1);
+    -unity-font-style: bold;
+}
+
+/* === Make Offering Button === */
+.make-offering-button {
+    width: 100%;
+}
+
+/* ========== CRAFTING PANEL ========== */
+.crafting-panel {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+/* === Recipe Browser === */
+.recipe-browser {
+    min-width: 280px;
+    max-width: 320px;
+    margin-right: 20px;
+    flex-direction: column;
+}
+
+.category-filter {
+    margin-bottom: 10px;
+    gap: 5px;
+}
+
+.category-button {
+    flex-grow: 1;
+    padding: 8px;
+    background-color: rgba(220, 220, 220, 1);
+    border-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+}
+
+.category-button-active {
+    background-color: rgba(70, 130, 180, 1);
+    color: white;
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.craft-recipe-scroll {
+    flex-grow: 1;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.craft-recipe-list {
+    flex-direction: column;
+}
+
+.craft-recipe-item {
+    flex-direction: row;
+    padding: 12px;
+    margin: 5px 0;
+    background-color: rgba(255, 255, 255, 1);
+    border-width: 2px;
+    border-color: rgba(200, 200, 200, 1);
+    border-radius: 6px;
+    align-items: center;
+}
+
+.craft-recipe-item:hover {
+    background-color: rgba(240, 245, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.craft-recipe-item-selected {
+    background-color: rgba(220, 230, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+    border-width: 3px;
+}
+
+.recipe-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 6px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.recipe-details {
+    flex-direction: column;
+}
+
+.craft-recipe-name {
+    -unity-font-style: bold;
+    margin-bottom: 3px;
+}
+
+.craft-recipe-category {
+    color: rgba(120, 120, 120, 1);
+}
+
+/* === Crafting Details === */
+.crafting-details {
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+}
+
+.recipe-details-content {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.recipe-icon-large {
+    width: 120px;
+    height: 120px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.craft-item-name {
+    margin-bottom: 10px;
+}
+
+.craft-item-description {
+    color: rgba(120, 120, 120, 1);
+    -unity-text-align: middle-center;
+    margin-bottom: 25px;
+}
+
+/* === Required Materials === */
+.required-materials {
+    width: 100%;
+    background-color: rgba(245, 245, 245, 1);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.materials-header {
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+}
+
+.materials-list {
+    flex-direction: column;
+}
+
+.material-item {
+    flex-direction: row;
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 4px;
+}
+
+.material-icon {
+    width: 32px;
+    height: 32px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 4px;
+    margin-right: 12px;
+}
+
+.material-name {
+    flex-grow: 1;
+    color: rgba(60, 60, 60, 1);
+}
+
+.material-count {
+    -unity-font-style: bold;
+}
+
+.material-count-sufficient {
+    color: rgba(60, 179, 113, 1);
+}
+
+.material-count-insufficient {
+    color: rgba(220, 53, 69, 1);
+}
+
+/* === Quantity Selector === */
+.quantity-selector {
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.quantity-label {
+    -unity-font-style: bold;
+}
+
+.quantity-button {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(70, 130, 180, 1);
+    color: white;
+    border-radius: 6px;
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+.quantity-value {
+    min-width: 50px;
+    -unity-text-align: middle-center;
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+/* === Craft Button === */
+.craft-button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ========== RESULT MODAL ========== */
+.result-modal {
+    min-width: 450px;
+    padding: 40px;
+    align-items: center;
+}
+
+.result-title {
+    margin-bottom: 20px;
+}
+
+.result-god-icon {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.result-message {
+    color: rgba(70, 130, 180, 1);
+    margin-bottom: 15px;
+}
+
+.favor-gained {
+    color: rgba(255, 180, 0, 1);
+    -unity-font-style: bold;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* === Blessing === */
+.blessing-received {
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 248, 220, 1);
+    border-width: 2px;
+    border-color: rgba(255, 215, 0, 1);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.blessing-title {
+    color: rgba(255, 180, 0, 1);
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+}
+
+.blessing-name {
+    -unity-font-style: bold;
+    margin-bottom: 5px;
+}
+
+.blessing-effect {
+    color: rgba(120, 120, 120, 1);
+}
+
+/* === Crafting Result === */
+.crafting-result {
+    flex-direction: column;
+    align-items: center;
+}
+
+.result-item-icon {
+    width: 120px;
+    height: 120px;
+    background-color: rgba(200, 200, 200, 0.4);
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.crafted-item-name {
+    color: rgba(60, 179, 113, 1);
+    margin-bottom: 10px;
+}
+
+.crafted-message {
+    color: rgba(120, 120, 120, 1);
+    margin-bottom: 25px;
+}

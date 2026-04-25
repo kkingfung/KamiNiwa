@@ -1,0 +1,375 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Settings.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="SettingsWindow" class="settings-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="settings-header row space-between">
+                <ui:Label text="Settings" name="Title" class="text-title" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Category Tabs -->
+            <ui:VisualElement name="CategoryTabs" class="tab-container">
+                <ui:Button text="Graphics" name="GraphicsTab" class="tab-button tab-button-active" />
+                <ui:Button text="Audio" name="AudioTab" class="tab-button" />
+                <ui:Button text="Controls" name="ControlsTab" class="tab-button" />
+                <ui:Button text="Gameplay" name="GameplayTab" class="tab-button" />
+                <ui:Button text="Save Data" name="SaveDataTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Content Container -->
+            <ui:VisualElement name="ContentContainer" class="settings-content">
+                <!-- Graphics Panel -->
+                <ui:VisualElement name="GraphicsPanel" class="settings-panel">
+                    <ui:Label text="Graphics Settings" class="panel-title" />
+
+                    <!-- Resolution -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Resolution" class="setting-label" />
+                        <ui:DropdownField name="ResolutionDropdown" class="setting-control">
+                            <Choices>
+                                <string>1920x1080</string>
+                                <string>1600x900</string>
+                                <string>1280x720</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- Fullscreen Mode -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Display Mode" class="setting-label" />
+                        <ui:DropdownField name="DisplayModeDropdown" class="setting-control">
+                            <Choices>
+                                <string>Fullscreen</string>
+                                <string>Windowed</string>
+                                <string>Borderless</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- Graphics Quality -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Graphics Quality" class="setting-label" />
+                        <ui:DropdownField name="QualityDropdown" class="setting-control">
+                            <Choices>
+                                <string>Ultra</string>
+                                <string>High</string>
+                                <string>Medium</string>
+                                <string>Low</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- VSync -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="VSync" class="setting-label" />
+                        <ui:Toggle name="VSyncToggle" class="setting-control" />
+                    </ui:VisualElement>
+
+                    <!-- Frame Rate Limit -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Frame Rate Limit" class="setting-label" />
+                        <ui:DropdownField name="FrameRateDropdown" class="setting-control">
+                            <Choices>
+                                <string>Unlimited</string>
+                                <string>144 FPS</string>
+                                <string>60 FPS</string>
+                                <string>30 FPS</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- Anti-Aliasing -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Anti-Aliasing" class="setting-label" />
+                        <ui:Toggle name="AntiAliasingToggle" class="setting-control" />
+                    </ui:VisualElement>
+
+                    <!-- Shadows -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Shadow Quality" class="setting-label" />
+                        <ui:DropdownField name="ShadowQualityDropdown" class="setting-control">
+                            <Choices>
+                                <string>High</string>
+                                <string>Medium</string>
+                                <string>Low</string>
+                                <string>Off</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Audio Panel -->
+                <ui:VisualElement name="AudioPanel" class="settings-panel hidden">
+                    <ui:Label text="Audio Settings" class="panel-title" />
+
+                    <!-- Master Volume -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Master Volume" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="MasterVolumeSlider" low-value="0" high-value="100" value="80" class="volume-slider" />
+                            <ui:Label text="80%" name="MasterVolumeLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Music Volume -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Music Volume" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="MusicVolumeSlider" low-value="0" high-value="100" value="70" class="volume-slider" />
+                            <ui:Label text="70%" name="MusicVolumeLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- SFX Volume -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Sound Effects Volume" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="SFXVolumeSlider" low-value="0" high-value="100" value="75" class="volume-slider" />
+                            <ui:Label text="75%" name="SFXVolumeLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Ambient Volume -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Ambient Volume" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="AmbientVolumeSlider" low-value="0" high-value="100" value="60" class="volume-slider" />
+                            <ui:Label text="60%" name="AmbientVolumeLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Voice Volume -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Voice Volume" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="VoiceVolumeSlider" low-value="0" high-value="100" value="85" class="volume-slider" />
+                            <ui:Label text="85%" name="VoiceVolumeLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Mute All -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Mute All" class="setting-label" />
+                        <ui:Toggle name="MuteAllToggle" class="setting-control" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Controls Panel -->
+                <ui:VisualElement name="ControlsPanel" class="settings-panel hidden">
+                    <ui:Label text="Controls" class="panel-title" />
+
+                    <ui:Label text="Click on a key binding to change it" class="controls-hint text-small" />
+
+                    <ui:ScrollView name="ControlsScrollView" class="controls-scroll">
+                        <!-- Movement -->
+                        <ui:Label text="Movement" class="controls-section-title" />
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Move Up" class="keybind-label" />
+                            <ui:Button text="W" name="MoveUpKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Move Down" class="keybind-label" />
+                            <ui:Button text="S" name="MoveDownKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Move Left" class="keybind-label" />
+                            <ui:Button text="A" name="MoveLeftKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Move Right" class="keybind-label" />
+                            <ui:Button text="D" name="MoveRightKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Sprint" class="keybind-label" />
+                            <ui:Button text="Shift" name="SprintKey" class="keybind-button" />
+                        </ui:VisualElement>
+
+                        <!-- Actions -->
+                        <ui:Label text="Actions" class="controls-section-title" />
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Interact" class="keybind-label" />
+                            <ui:Button text="E" name="InteractKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Use Tool" class="keybind-label" />
+                            <ui:Button text="Mouse Left" name="UseToolKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Cancel" class="keybind-label" />
+                            <ui:Button text="Esc" name="CancelKey" class="keybind-button" />
+                        </ui:VisualElement>
+
+                        <!-- UI -->
+                        <ui:Label text="User Interface" class="controls-section-title" />
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Open Inventory" class="keybind-label" />
+                            <ui:Button text="I" name="InventoryKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Open Map" class="keybind-label" />
+                            <ui:Button text="M" name="MapKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Open Quest Log" class="keybind-label" />
+                            <ui:Button text="Q" name="QuestLogKey" class="keybind-button" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keybind-row">
+                            <ui:Label text="Open Settings" class="keybind-label" />
+                            <ui:Button text="Esc" name="SettingsKey" class="keybind-button" />
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+
+                    <ui:Button text="Reset to Defaults" name="ResetKeybindsButton" class="button-secondary reset-controls-button" />
+                </ui:VisualElement>
+
+                <!-- Gameplay Panel -->
+                <ui:VisualElement name="GameplayPanel" class="settings-panel hidden">
+                    <ui:Label text="Gameplay Settings" class="panel-title" />
+
+                    <!-- Text Speed -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Dialogue Text Speed" class="setting-label" />
+                        <ui:DropdownField name="TextSpeedDropdown" class="setting-control">
+                            <Choices>
+                                <string>Instant</string>
+                                <string>Fast</string>
+                                <string>Normal</string>
+                                <string>Slow</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- Auto-Save -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Auto-Save" class="setting-label" />
+                        <ui:Toggle name="AutoSaveToggle" class="setting-control" value="true" />
+                    </ui:VisualElement>
+
+                    <!-- Auto-Save Frequency -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Auto-Save Frequency" class="setting-label" />
+                        <ui:DropdownField name="AutoSaveFrequencyDropdown" class="setting-control">
+                            <Choices>
+                                <string>Every 5 minutes</string>
+                                <string>Every 10 minutes</string>
+                                <string>Every 15 minutes</string>
+                                <string>Every day (in-game)</string>
+                            </Choices>
+                        </ui:DropdownField>
+                    </ui:VisualElement>
+
+                    <!-- Tutorials -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Show Tutorials" class="setting-label" />
+                        <ui:Toggle name="TutorialsToggle" class="setting-control" value="true" />
+                    </ui:VisualElement>
+
+                    <!-- Confirm Actions -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Confirm Important Actions" class="setting-label" />
+                        <ui:Toggle name="ConfirmActionsToggle" class="setting-control" value="true" />
+                    </ui:VisualElement>
+
+                    <!-- Camera Sensitivity -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Camera Sensitivity" class="setting-label" />
+                        <ui:VisualElement class="volume-control">
+                            <ui:Slider name="CameraSensitivitySlider" low-value="1" high-value="10" value="5" class="volume-slider" />
+                            <ui:Label text="5" name="CameraSensitivityLabel" class="volume-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Notifications -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Show Notifications" class="setting-label" />
+                        <ui:Toggle name="NotificationsToggle" class="setting-control" value="true" />
+                    </ui:VisualElement>
+
+                    <!-- Screen Shake -->
+                    <ui:VisualElement class="setting-row">
+                        <ui:Label text="Screen Shake" class="setting-label" />
+                        <ui:Toggle name="ScreenShakeToggle" class="setting-control" value="true" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Save Data Panel -->
+                <ui:VisualElement name="SaveDataPanel" class="settings-panel hidden">
+                    <ui:Label text="Save Data Management" class="panel-title" />
+
+                    <ui:Label text="Manage your save files and game data" class="save-hint text-small" />
+
+                    <!-- Save Slots Info -->
+                    <ui:VisualElement name="SaveSlotsContainer" class="save-slots-container">
+                        <!-- Slot 1 -->
+                        <ui:VisualElement name="SaveSlot1" class="save-slot-item">
+                            <ui:VisualElement class="save-slot-info">
+                                <ui:Label text="Save Slot 1" class="save-slot-title" />
+                                <ui:Label text="Day 15 - Spring" name="Slot1Info" class="save-slot-details" />
+                                <ui:Label text="Last saved: 2 hours ago" name="Slot1Time" class="save-slot-time text-small" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="save-slot-actions row">
+                                <ui:Button text="Backup" name="BackupSlot1Button" class="button-secondary button-small" />
+                                <ui:Button text="Delete" name="DeleteSlot1Button" class="button-danger button-small" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- Slot 2 -->
+                        <ui:VisualElement name="SaveSlot2" class="save-slot-item">
+                            <ui:VisualElement class="save-slot-info">
+                                <ui:Label text="Save Slot 2" class="save-slot-title" />
+                                <ui:Label text="Empty" name="Slot2Info" class="save-slot-details save-slot-empty" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="save-slot-actions row">
+                                <ui:Button text="Backup" name="BackupSlot2Button" class="button-secondary button-small" />
+                                <ui:Button text="Delete" name="DeleteSlot2Button" class="button-danger button-small" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- Slot 3 -->
+                        <ui:VisualElement name="SaveSlot3" class="save-slot-item">
+                            <ui:VisualElement class="save-slot-info">
+                                <ui:Label text="Save Slot 3" class="save-slot-title" />
+                                <ui:Label text="Empty" name="Slot3Info" class="save-slot-details save-slot-empty" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="save-slot-actions row">
+                                <ui:Button text="Backup" name="BackupSlot3Button" class="button-secondary button-small" />
+                                <ui:Button text="Delete" name="DeleteSlot3Button" class="button-danger button-small" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Data Actions -->
+                    <ui:VisualElement name="DataActions" class="data-actions">
+                        <ui:Button text="Export All Saves" name="ExportSavesButton" class="button-secondary" />
+                        <ui:Button text="Import Saves" name="ImportSavesButton" class="button-secondary" />
+                        <ui:Button text="Clear All Data" name="ClearAllDataButton" class="button-danger" />
+                    </ui:VisualElement>
+
+                    <!-- Warning -->
+                    <ui:Label text="⚠ Warning: Clearing all data is permanent and cannot be undone!" class="warning-text text-small" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Footer Buttons -->
+            <ui:VisualElement name="Footer" class="settings-footer row space-between">
+                <ui:Button text="Reset to Defaults" name="ResetAllButton" class="button-secondary" />
+                <ui:VisualElement class="row">
+                    <ui:Button text="Apply" name="ApplyButton" class="button-success" />
+                    <ui:Button text="Back" name="BackButton" class="button-primary" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Key Rebind Prompt (shown when rebinding) -->
+        <ui:VisualElement name="KeyRebindPrompt" class="overlay hidden">
+            <ui:VisualElement name="RebindPanel" class="rebind-panel modal">
+                <ui:Label text="Press any key..." class="text-header text-center" />
+                <ui:Label text="Rebinding: Move Up" name="RebindActionName" class="text-body text-center" />
+                <ui:Label text="Press ESC to cancel" class="text-small text-center" style="margin-top: 20px; color: rgba(150, 150, 150, 1);" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

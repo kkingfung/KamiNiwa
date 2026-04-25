@@ -1,0 +1,69 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/MainMenu.uss" />
+
+    <ui:VisualElement name="Root" class="screen-root">
+        <!-- Background (will be set via code or image) -->
+        <ui:VisualElement name="Background" class="main-menu-background" />
+
+        <!-- Main Container -->
+        <ui:VisualElement name="MainContainer" class="main-menu-container">
+            <!-- Title Section -->
+            <ui:VisualElement name="TitleSection" class="title-section">
+                <ui:Label text="神庭" name="TitleMain" class="title-main" />
+                <ui:Label text="Kami Niwa" name="TitleSub" class="title-sub" />
+                <ui:Label text="The Garden of Gods" name="TitleEn" class="title-english" />
+            </ui:VisualElement>
+
+            <!-- Menu Buttons -->
+            <ui:VisualElement name="MenuButtons" class="menu-buttons">
+                <ui:Button text="New Game" name="NewGameButton" class="button-primary button-large menu-button" />
+                <ui:Button text="Continue" name="ContinueButton" class="button-primary button-large menu-button" />
+                <ui:Button text="Load Game" name="LoadGameButton" class="button-secondary button-large menu-button" />
+                <ui:Button text="Settings" name="SettingsButton" class="button-secondary button-large menu-button" />
+                <ui:Button text="Credits" name="CreditsButton" class="button-secondary button-large menu-button" />
+                <ui:Button text="Quit" name="QuitButton" class="button-danger button-large menu-button" />
+            </ui:VisualElement>
+
+            <!-- Version Info -->
+            <ui:VisualElement name="VersionInfo" class="version-info">
+                <ui:Label text="v1.0.0" name="VersionLabel" class="text-small text-light" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Save Slot Selection Modal (hidden by default) -->
+        <ui:VisualElement name="SaveSlotModal" class="overlay hidden">
+            <ui:VisualElement name="ModalContent" class="modal">
+                <ui:Label text="Select Save Slot" name="ModalTitle" class="text-header text-center" />
+
+                <ui:VisualElement name="SlotList" class="slot-list">
+                    <!-- Slot 1 -->
+                    <ui:VisualElement name="Slot1" class="save-slot">
+                        <ui:Label text="Slot 1" name="Slot1Title" class="slot-title" />
+                        <ui:Label text="Empty" name="Slot1Info" class="slot-info" />
+                        <ui:Label text="---" name="Slot1Time" class="slot-time text-small" />
+                        <ui:Button text="Select" name="Slot1Button" class="button-primary button-small" />
+                    </ui:VisualElement>
+
+                    <!-- Slot 2 -->
+                    <ui:VisualElement name="Slot2" class="save-slot">
+                        <ui:Label text="Slot 2" name="Slot2Title" class="slot-title" />
+                        <ui:Label text="Empty" name="Slot2Info" class="slot-info" />
+                        <ui:Label text="---" name="Slot2Time" class="slot-time text-small" />
+                        <ui:Button text="Select" name="Slot2Button" class="button-primary button-small" />
+                    </ui:VisualElement>
+
+                    <!-- Slot 3 -->
+                    <ui:VisualElement name="Slot3" class="save-slot">
+                        <ui:Label text="Slot 3" name="Slot3Title" class="slot-title" />
+                        <ui:Label text="Empty" name="Slot3Info" class="slot-info" />
+                        <ui:Label text="---" name="Slot3Time" class="slot-time text-small" />
+                        <ui:Button text="Select" name="Slot3Button" class="button-primary button-small" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:Button text="Cancel" name="CancelSlotButton" class="button-secondary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

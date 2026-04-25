@@ -1,0 +1,965 @@
+{
+  "crops": [
+    {
+      "id": "rice_common",
+      "name": "米",
+      "nameEn": "Rice",
+      "description": "日本の主食。水田で育つ基本的な作物。",
+      "category": "grain",
+      "rarity": "common",
+      "sellPrice": 40,
+      "seedCost": 15,
+      "growthStages": 4,
+      "growthTime": 172800,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["spring", "summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 3,
+        "average": 2
+      },
+      "requiresTile": "rice_paddy",
+      "experienceGain": 10,
+      "purificationValue": 5,
+      "uses": ["cooking", "offerings", "crafting"]
+    },
+    {
+      "id": "rice_premium",
+      "name": "高級米",
+      "nameEn": "Premium Rice",
+      "description": "香り高い高級品種の米。神への供物に最適。",
+      "category": "grain",
+      "rarity": "uncommon",
+      "sellPrice": 120,
+      "seedCost": 50,
+      "growthStages": 4,
+      "growthTime": 259200,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "requiresTile": "rice_paddy",
+      "experienceGain": 25,
+      "purificationValue": 15,
+      "uses": ["offerings", "cooking"],
+      "godPreference": ["inari"]
+    },
+    {
+      "id": "radish",
+      "name": "大根",
+      "nameEn": "Radish",
+      "description": "白くて大きな根菜。冬の定番野菜。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 25,
+      "seedCost": 10,
+      "growthStages": 3,
+      "growthTime": 86400,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["autumn", "winter"],
+        "canGrowIn": ["spring", "autumn", "winter"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 8,
+      "purificationValue": 3,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "carrot",
+      "name": "人参",
+      "nameEn": "Carrot",
+      "description": "オレンジ色の甘い根菜。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 30,
+      "seedCost": 12,
+      "growthStages": 3,
+      "growthTime": 97200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 3,
+        "average": 2
+      },
+      "experienceGain": 9,
+      "purificationValue": 4,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "tomato",
+      "name": "トマト",
+      "nameEn": "Tomato",
+      "description": "赤くて甘酸っぱい夏野菜。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 50,
+      "seedCost": 20,
+      "growthStages": 4,
+      "growthTime": 129600,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 5,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 43200,
+      "experienceGain": 12,
+      "purificationValue": 5,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "cucumber",
+      "name": "きゅうり",
+      "nameEn": "Cucumber",
+      "description": "みずみずしい夏野菜。河童の好物。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 35,
+      "seedCost": 15,
+      "growthStages": 3,
+      "growthTime": 108000,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 36000,
+      "experienceGain": 10,
+      "purificationValue": 4,
+      "uses": ["cooking", "offerings", "selling"],
+      "specialEffect": "kappa_attraction"
+    },
+    {
+      "id": "eggplant",
+      "name": "茄子",
+      "nameEn": "Eggplant",
+      "description": "紫色の夏野菜。初夢にも登場。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 45,
+      "seedCost": 18,
+      "growthStages": 4,
+      "growthTime": 118800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 3,
+        "average": 2
+      },
+      "regrowable": true,
+      "regrowTime": 43200,
+      "experienceGain": 11,
+      "purificationValue": 5,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "pumpkin",
+      "name": "かぼちゃ",
+      "nameEn": "Pumpkin",
+      "description": "秋の代表的な野菜。大きく育つ。",
+      "category": "vegetable",
+      "rarity": "uncommon",
+      "sellPrice": 80,
+      "seedCost": 30,
+      "growthStages": 4,
+      "growthTime": 172800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["autumn"],
+        "canGrowIn": ["summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 18,
+      "purificationValue": 8,
+      "uses": ["cooking", "decoration", "selling"]
+    },
+    {
+      "id": "cabbage",
+      "name": "キャベツ",
+      "nameEn": "Cabbage",
+      "description": "丸い葉野菜。栄養豊富。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 40,
+      "seedCost": 16,
+      "growthStages": 3,
+      "growthTime": 129600,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn", "winter"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "experienceGain": 10,
+      "purificationValue": 4,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "lettuce",
+      "name": "レタス",
+      "nameEn": "Lettuce",
+      "description": "柔らかい葉野菜。サラダに最適。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 30,
+      "seedCost": 12,
+      "growthStages": 3,
+      "growthTime": 75600,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn", "winter"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 8,
+      "purificationValue": 3,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "potato",
+      "name": "じゃがいも",
+      "nameEn": "Potato",
+      "description": "地中で育つ根菜。料理の万能選手。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 35,
+      "seedCost": 14,
+      "growthStages": 3,
+      "growthTime": 108000,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["spring", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "experienceGain": 10,
+      "purificationValue": 4,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "onion",
+      "name": "玉ねぎ",
+      "nameEn": "Onion",
+      "description": "料理の基本。涙が出る野菜。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 32,
+      "seedCost": 13,
+      "growthStages": 3,
+      "growthTime": 118800,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["spring", "summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 9,
+      "purificationValue": 4,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "corn",
+      "name": "とうもろこし",
+      "nameEn": "Corn",
+      "description": "甘くて美味しい夏の作物。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 55,
+      "seedCost": 22,
+      "growthStages": 4,
+      "growthTime": 151200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 13,
+      "purificationValue": 6,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "strawberry",
+      "name": "いちご",
+      "nameEn": "Strawberry",
+      "description": "甘くて赤い春の果実。",
+      "category": "fruit",
+      "rarity": "uncommon",
+      "sellPrice": 90,
+      "seedCost": 35,
+      "growthStages": 4,
+      "growthTime": 129600,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 5,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 64800,
+      "experienceGain": 20,
+      "purificationValue": 10,
+      "uses": ["cooking", "offerings", "selling"]
+    },
+    {
+      "id": "melon",
+      "name": "メロン",
+      "nameEn": "Melon",
+      "description": "高級な夏の果実。甘くてジューシー。",
+      "category": "fruit",
+      "rarity": "rare",
+      "sellPrice": 200,
+      "seedCost": 80,
+      "growthStages": 5,
+      "growthTime": 216000,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "experienceGain": 40,
+      "purificationValue": 20,
+      "uses": ["offerings", "selling", "cooking"]
+    },
+    {
+      "id": "watermelon",
+      "name": "西瓜",
+      "nameEn": "Watermelon",
+      "description": "夏の風物詩。大きくて甘い。",
+      "category": "fruit",
+      "rarity": "uncommon",
+      "sellPrice": 150,
+      "seedCost": 60,
+      "growthStages": 4,
+      "growthTime": 194400,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 30,
+      "purificationValue": 15,
+      "uses": ["selling", "cooking"]
+    },
+    {
+      "id": "grapes",
+      "name": "葡萄",
+      "nameEn": "Grapes",
+      "description": "房になる秋の果実。",
+      "category": "fruit",
+      "rarity": "uncommon",
+      "sellPrice": 110,
+      "seedCost": 45,
+      "growthStages": 5,
+      "growthTime": 172800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer", "autumn"],
+        "canGrowIn": ["summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 86400,
+      "experienceGain": 25,
+      "purificationValue": 12,
+      "uses": ["cooking", "offerings", "selling"]
+    },
+    {
+      "id": "peach",
+      "name": "桃",
+      "nameEn": "Peach",
+      "description": "甘くて柔らかい果実。不老長寿の象徴。",
+      "category": "fruit",
+      "rarity": "rare",
+      "sellPrice": 180,
+      "seedCost": 75,
+      "growthStages": 5,
+      "growthTime": 259200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 3,
+        "average": 2
+      },
+      "experienceGain": 35,
+      "purificationValue": 18,
+      "uses": ["offerings", "selling"],
+      "specialEffect": "longevity_symbol",
+      "godPreference": ["shirogane"]
+    },
+    {
+      "id": "persimmon",
+      "name": "柿",
+      "nameEn": "Persimmon",
+      "description": "秋の代表的な果実。甘柿と渋柿がある。",
+      "category": "fruit",
+      "rarity": "uncommon",
+      "sellPrice": 95,
+      "seedCost": 40,
+      "growthStages": 4,
+      "growthTime": 172800,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["autumn"],
+        "canGrowIn": ["autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "experienceGain": 22,
+      "purificationValue": 11,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "sunflower",
+      "name": "向日葵",
+      "nameEn": "Sunflower",
+      "description": "太陽に向かって咲く大きな花。",
+      "category": "flower",
+      "rarity": "common",
+      "sellPrice": 60,
+      "seedCost": 25,
+      "growthStages": 4,
+      "growthTime": 118800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "byproduct": {
+        "id": "sunflower_seeds",
+        "amount": {
+          "min": 5,
+          "max": 15,
+          "average": 10
+        }
+      },
+      "experienceGain": 15,
+      "purificationValue": 8,
+      "uses": ["decoration", "offerings", "selling"]
+    },
+    {
+      "id": "tulip",
+      "name": "チューリップ",
+      "nameEn": "Tulip",
+      "description": "春を彩る可愛らしい花。",
+      "category": "flower",
+      "rarity": "common",
+      "sellPrice": 45,
+      "seedCost": 20,
+      "growthStages": 3,
+      "growthTime": 97200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 12,
+      "purificationValue": 7,
+      "uses": ["decoration", "offerings", "selling"]
+    },
+    {
+      "id": "rose",
+      "name": "薔薇",
+      "nameEn": "Rose",
+      "description": "美しく香る花の女王。",
+      "category": "flower",
+      "rarity": "uncommon",
+      "sellPrice": 100,
+      "seedCost": 40,
+      "growthStages": 4,
+      "growthTime": 151200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "regrowable": true,
+      "regrowTime": 86400,
+      "experienceGain": 20,
+      "purificationValue": 12,
+      "uses": ["decoration", "offerings", "crafting"]
+    },
+    {
+      "id": "lotus",
+      "name": "蓮",
+      "nameEn": "Lotus",
+      "description": "清らかな水面に咲く神聖な花。",
+      "category": "flower",
+      "rarity": "rare",
+      "sellPrice": 180,
+      "seedCost": 75,
+      "growthStages": 5,
+      "growthTime": 194400,
+      "waterRequirement": "aquatic",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["summer"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "requiresTile": "pond",
+      "experienceGain": 35,
+      "purificationValue": 25,
+      "uses": ["offerings", "crafting"],
+      "specialEffect": "purification_boost",
+      "godPreference": ["mizuki", "benzaiten"]
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "菊",
+      "nameEn": "Chrysanthemum",
+      "description": "秋を代表する高貴な花。",
+      "category": "flower",
+      "rarity": "uncommon",
+      "sellPrice": 85,
+      "seedCost": 35,
+      "growthStages": 4,
+      "growthTime": 151200,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["autumn"],
+        "canGrowIn": ["autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 18,
+      "purificationValue": 10,
+      "uses": ["offerings", "decoration", "selling"]
+    },
+    {
+      "id": "lavender",
+      "name": "ラベンダー",
+      "nameEn": "Lavender",
+      "description": "リラックス効果のある紫の花。",
+      "category": "flower",
+      "rarity": "uncommon",
+      "sellPrice": 75,
+      "seedCost": 30,
+      "growthStages": 4,
+      "growthTime": 129600,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 3,
+        "average": 2
+      },
+      "regrowable": true,
+      "regrowTime": 75600,
+      "experienceGain": 16,
+      "purificationValue": 9,
+      "uses": ["crafting", "selling"]
+    },
+    {
+      "id": "sacred_rice",
+      "name": "神饌米",
+      "nameEn": "Sacred Rice",
+      "description": "神に捧げるための特別な米。浄化力が高い。",
+      "category": "sacred",
+      "rarity": "rare",
+      "sellPrice": 250,
+      "seedCost": 100,
+      "growthStages": 5,
+      "growthTime": 345600,
+      "waterRequirement": "high",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "requiresTile": "rice_paddy",
+      "requiresPurity": 80,
+      "experienceGain": 50,
+      "purificationValue": 40,
+      "uses": ["offerings"],
+      "godPreference": ["inari", "amaterasu"],
+      "specialEffect": "divine_essence_boost"
+    },
+    {
+      "id": "moon_flower",
+      "name": "月見草",
+      "nameEn": "Moon Flower",
+      "description": "月の光を浴びて咲く神秘的な花。",
+      "category": "sacred",
+      "rarity": "legendary",
+      "sellPrice": 400,
+      "seedCost": 150,
+      "growthStages": 5,
+      "growthTime": 259200,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["autumn"],
+        "canGrowIn": ["autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "requiresNight": true,
+      "requiresPurity": 90,
+      "experienceGain": 80,
+      "purificationValue": 60,
+      "uses": ["offerings", "crafting"],
+      "godPreference": ["tsukuyomi", "shirogane"],
+      "specialEffect": "moon_blessing",
+      "cannotSell": false
+    },
+    {
+      "id": "divine_herb",
+      "name": "仙草",
+      "nameEn": "Divine Herb",
+      "description": "不老長寿の力を持つとされる伝説の薬草。",
+      "category": "sacred",
+      "rarity": "legendary",
+      "sellPrice": 500,
+      "seedCost": 200,
+      "growthStages": 6,
+      "growthTime": 432000,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "summer", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "requiresPurity": 95,
+      "experienceGain": 100,
+      "purificationValue": 80,
+      "uses": ["offerings", "crafting"],
+      "specialEffect": "health_restoration",
+      "godPreference": ["all"],
+      "cannotSell": false
+    },
+    {
+      "id": "spirit_flower",
+      "name": "精霊花",
+      "nameEn": "Spirit Flower",
+      "description": "神々の力が宿る虹色に輝く花。",
+      "category": "sacred",
+      "rarity": "mythical",
+      "sellPrice": 1000,
+      "seedCost": 500,
+      "growthStages": 7,
+      "growthTime": 604800,
+      "waterRequirement": "special",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "requiresPurity": 100,
+      "requiresSpecialConditions": true,
+      "experienceGain": 200,
+      "purificationValue": 150,
+      "uses": ["offerings"],
+      "cannotSell": true,
+      "specialEffect": "permanent_blessing",
+      "godPreference": ["all"],
+      "uniqueReward": {
+        "type": "blessing",
+        "id": "spirit_garden_blessing",
+        "description": "永続的に全作物の成長速度 +25%、収穫量 +1"
+      }
+    },
+    {
+      "id": "wheat",
+      "name": "小麦",
+      "nameEn": "Wheat",
+      "description": "パンやうどんの材料になる穀物。",
+      "category": "grain",
+      "rarity": "common",
+      "sellPrice": 35,
+      "seedCost": 14,
+      "growthStages": 4,
+      "growthTime": 129600,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["autumn", "winter"],
+        "canGrowIn": ["spring", "autumn", "winter"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "experienceGain": 10,
+      "purificationValue": 4,
+      "uses": ["cooking", "crafting", "selling"]
+    },
+    {
+      "id": "soybean",
+      "name": "大豆",
+      "nameEn": "Soybean",
+      "description": "豆腐や味噌の原料。栄養豊富。",
+      "category": "grain",
+      "rarity": "common",
+      "sellPrice": 38,
+      "seedCost": 15,
+      "growthStages": 3,
+      "growthTime": 118800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer", "autumn"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 5,
+        "average": 3
+      },
+      "experienceGain": 11,
+      "purificationValue": 5,
+      "uses": ["cooking", "offerings", "selling"]
+    },
+    {
+      "id": "tea_leaf",
+      "name": "茶葉",
+      "nameEn": "Tea Leaves",
+      "description": "日本茶の原料。心を落ち着かせる。",
+      "category": "herb",
+      "rarity": "uncommon",
+      "sellPrice": 70,
+      "seedCost": 28,
+      "growthStages": 4,
+      "growthTime": 172800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring", "summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 108000,
+      "experienceGain": 16,
+      "purificationValue": 8,
+      "uses": ["cooking", "offerings", "selling"]
+    },
+    {
+      "id": "bamboo_shoot",
+      "name": "筍",
+      "nameEn": "Bamboo Shoot",
+      "description": "春の味覚。若い竹の芽。",
+      "category": "vegetable",
+      "rarity": "uncommon",
+      "sellPrice": 65,
+      "seedCost": 26,
+      "growthStages": 3,
+      "growthTime": 86400,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 2,
+        "average": 1
+      },
+      "experienceGain": 14,
+      "purificationValue": 7,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "sweet_potato",
+      "name": "さつまいも",
+      "nameEn": "Sweet Potato",
+      "description": "甘くて栄養満点の秋の味覚。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 42,
+      "seedCost": 17,
+      "growthStages": 4,
+      "growthTime": 140400,
+      "waterRequirement": "low",
+      "seasonality": {
+        "bestSeasons": ["autumn"],
+        "canGrowIn": ["summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 5,
+        "average": 3
+      },
+      "experienceGain": 12,
+      "purificationValue": 6,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "bell_pepper",
+      "name": "ピーマン",
+      "nameEn": "Bell Pepper",
+      "description": "苦みのある緑の野菜。栄養価が高い。",
+      "category": "vegetable",
+      "rarity": "common",
+      "sellPrice": 38,
+      "seedCost": 15,
+      "growthStages": 4,
+      "growthTime": 118800,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["summer"],
+        "canGrowIn": ["spring", "summer", "autumn"]
+      },
+      "harvestYield": {
+        "min": 2,
+        "max": 4,
+        "average": 3
+      },
+      "regrowable": true,
+      "regrowTime": 43200,
+      "experienceGain": 11,
+      "purificationValue": 5,
+      "uses": ["cooking", "selling"]
+    },
+    {
+      "id": "sakura_blossom",
+      "name": "桜",
+      "nameEn": "Cherry Blossom",
+      "description": "春の象徴。短い期間だけ咲く美しい花。",
+      "category": "sacred",
+      "rarity": "rare",
+      "sellPrice": 300,
+      "seedCost": 120,
+      "growthStages": 5,
+      "growthTime": 302400,
+      "waterRequirement": "medium",
+      "seasonality": {
+        "bestSeasons": ["spring"],
+        "canGrowIn": ["spring"]
+      },
+      "harvestYield": {
+        "min": 1,
+        "max": 1,
+        "average": 1
+      },
+      "requiresPurity": 75,
+      "experienceGain": 60,
+      "purificationValue": 50,
+      "uses": ["offerings", "decoration", "crafting"],
+      "specialEffect": "spring_blessing",
+      "godPreference": ["amaterasu", "shirogane"]
+    }
+  ]
+}

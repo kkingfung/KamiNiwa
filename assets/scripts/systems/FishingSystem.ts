@@ -2,7 +2,9 @@ import { _decorator } from 'cc';
 import { DataManager } from '../core/DataManager';
 import { TimeManager } from '../core/TimeManager';
 import { EventManager } from '../core/EventManager';
+import { GameManager } from '../core/GameManager';
 import { CollectibleData, CollectibleCategory } from '../models/CollectibleData';
+import { ToolType } from '../models/ToolData';
 const { ccclass } = _decorator;
 
 /**
@@ -152,7 +154,23 @@ export class FishingSystem {
             return null;
         }
 
-        // 出現確率に基づいて選択
+        // 装備中の釣り竿を取得
+        const equippedRod = GameManager.instance?.toolUpgradeSystem?.getEquippedTool(ToolType.FISHING_ROD);
+        const rareFishChance = equippedRod?.stats.rareFishChance || 0;
+
+        // レア魚のチャンスがあれば、レア魚を優先
+        if (rareFishChance > 0 && Math.random() < rareFishChance) {
+            // レア度順にソート（spawnChanceが低いほどレア）
+            const sortedByRarity = [...availableFish].sort((a, b) =>
+                a.gameSettings.spawnChance - b.gameSettings.spawnChance
+            );
+
+            // 上位30%からランダム選択
+            const rarePool = sortedByRarity.slice(0, Math.max(1, Math.floor(sortedByRarity.length * 0.3)));
+            return rarePool[Math.floor(Math.random() * rarePool.length)];
+        }
+
+        // 通常選択：出現確率に基づいて選択
         const totalWeight = availableFish.reduce((sum, fish) =>
             sum + fish.gameSettings.spawnChance, 0
         );
@@ -217,12 +235,21 @@ export class FishingSystem {
 
         console.log('[FishingSystem] リールミニゲーム開始！');
 
+        // 装備中の釣り竿を取得
+        const equippedRod = GameManager.instance?.toolUpgradeSystem?.getEquippedTool(ToolType.FISHING_ROD);
+        const catchRateBonus = equippedRod?.stats.catchRateBonus || 0;
+
         // 難易度に基づいてミニゲームを実行
         // 簡易実装：難易度に応じた成功率
         const difficulty = this._currentFish?.gameSettings.catchDifficulty || 1;
-        const successChance = Math.max(0.5, 1 - (difficulty * 0.15));
+        let successChance = Math.max(0.5, 1 - (difficulty * 0.15));
+
+        // 釣り竿のボーナスを適用
+        successChance = Math.min(0.95, successChance + catchRateBonus);
 
         const success = Math.random() < successChance;
+
+        console.log(`[FishingSystem] 成功率: ${(successChance * 100).toFixed(1)}% (ボーナス: +${(catchRateBonus * 100).toFixed(0)}%)`);
 
         // 結果を遅延させる（ミニゲーム演出）
         setTimeout(() => {

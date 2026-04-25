@@ -1,0 +1,89 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/Garden.uss" />
+
+    <ui:VisualElement name="Root" class="screen-root">
+        <!-- Left Panel: Tools and Seeds -->
+        <ui:VisualElement name="LeftPanel" class="garden-left-panel panel-dark">
+            <ui:Label text="Tools" name="ToolsHeader" class="text-header text-light" />
+
+            <!-- Tool Selection -->
+            <ui:VisualElement name="ToolsContainer" class="tools-container">
+                <ui:Button name="PlantToolButton" class="tool-button">
+                    <ui:VisualElement name="PlantIcon" class="tool-icon" />
+                    <ui:Label text="Plant" class="tool-label" />
+                </ui:Button>
+
+                <ui:Button name="WaterToolButton" class="tool-button">
+                    <ui:VisualElement name="WaterIcon" class="tool-icon" />
+                    <ui:Label text="Water" class="tool-label" />
+                </ui:Button>
+
+                <ui:Button name="HarvestToolButton" class="tool-button">
+                    <ui:VisualElement name="HarvestIcon" class="tool-icon" />
+                    <ui:Label text="Harvest" class="tool-label" />
+                </ui:Button>
+
+                <ui:Button name="PurifyToolButton" class="tool-button">
+                    <ui:VisualElement name="PurifyIcon" class="tool-icon" />
+                    <ui:Label text="Purify" class="tool-label" />
+                </ui:Button>
+            </ui:VisualElement>
+
+            <!-- Seed Selection (visible when Plant tool is selected) -->
+            <ui:VisualElement name="SeedSelectionPanel" class="seed-panel hidden">
+                <ui:Label text="Select Seed" name="SeedHeader" class="text-header text-light" />
+
+                <ui:ScrollView name="SeedScrollView" class="seed-scroll">
+                    <!-- Seeds added dynamically -->
+                    <ui:VisualElement name="SeedList" class="seed-list">
+                        <!-- Sample seed item -->
+                        <ui:Button name="RiceSeed" class="seed-item">
+                            <ui:VisualElement name="RiceIcon" class="seed-icon" />
+                            <ui:Label text="Rice" class="seed-name" />
+                            <ui:Label text="x10" class="seed-count" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <!-- Garden Expansion Button -->
+            <ui:Button text="Expand Garden" name="ExpandButton" class="button-success expand-button" />
+        </ui:VisualElement>
+
+        <!-- Right Panel: Tile Info -->
+        <ui:VisualElement name="RightPanel" class="garden-right-panel panel-dark">
+            <ui:Label text="Tile Info" name="TileInfoHeader" class="text-header text-light" />
+
+            <ui:VisualElement name="TileInfoContent" class="tile-info-content">
+                <ui:Label text="Select a tile" name="TileMessage" class="text-body text-light" />
+
+                <!-- Tile Details (hidden until tile selected) -->
+                <ui:VisualElement name="TileDetails" class="tile-details hidden">
+                    <ui:Label text="Position: (0, 0)" name="TilePosition" class="tile-detail text-small text-light" />
+                    <ui:Label text="Type: Soil" name="TileType" class="tile-detail text-small text-light" />
+                    <ui:Label text="Pollution: 0%" name="TilePollution" class="tile-detail text-small text-light" />
+
+                    <!-- Plant Info (if tile has plant) -->
+                    <ui:VisualElement name="PlantInfo" class="plant-info hidden">
+                        <ui:Label text="Plant: Rice" name="PlantName" class="text-body text-light" />
+                        <ui:Label text="Growth Stage: 2/4" name="GrowthStage" class="text-small text-light" />
+
+                        <!-- Growth Progress Bar -->
+                        <ui:VisualElement name="GrowthBarContainer" class="progress-bar-container">
+                            <ui:VisualElement name="GrowthBar" class="progress-bar-fill" />
+                        </ui:VisualElement>
+
+                        <ui:Label text="Time to next stage: 1h 23m" name="TimeToGrow" class="text-small text-light" />
+                        <ui:Label text="Needs water: No" name="NeedsWater" class="text-small text-light" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Bottom Instructions -->
+        <ui:VisualElement name="Instructions" class="garden-instructions panel-transparent">
+            <ui:Label text="Select a tool, then click on a tile" name="InstructionText" class="text-small text-light text-center" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

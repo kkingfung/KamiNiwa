@@ -2,6 +2,7 @@ import { _decorator, Component, Node, director, Color, Vec3, Size } from 'cc';
 import { GameManager } from '../core/GameManager';
 import { DataManager } from '../core/DataManager';
 import { RuntimeUIBuilder } from './RuntimeUIBuilder';
+import { ToolType } from '../models/ToolData';
 
 const { ccclass, property } = _decorator;
 
@@ -73,6 +74,7 @@ export class ShopBootstrap extends Component {
     private canvas: Node | null = null;
     private currentCategory: string = 'seeds';
     private playerCoins: number = 0;
+    private productGridNode: Node | null = null;
 
     async onLoad() {
         this.log('='.repeat(60));
@@ -304,20 +306,181 @@ export class ShopBootstrap extends Component {
             new Color(30, 25, 35, 200)
         );
         gridPanel.setPosition(-150, -50, 0);
+        this.productGridNode = gridPanel;
 
-        const panelBuilder = new RuntimeUIBuilder(gridPanel);
+        // 初期カテゴリの商品を表示
+        this.updateProductDisplay();
 
-        // 商品アイテム（サンプル）
-        panelBuilder.createLabel(
-            '商品がここに表示されます',
-            new Vec3(0, 0, 0),
-            18,
-            new Color(180, 170, 160, 255)
-        );
+        this.log('  ℹ️  Product grid created');
+    }
 
-        // TODO: 実際の商品をグリッド表示
-        // カテゴリごとに商品リストを表示
-        this.log('  ℹ️  Product grid placeholder created');
+    /**
+     * 商品表示を更新
+     */
+    private updateProductDisplay(): void {
+        if (!this.productGridNode) return;
+
+        // 既存の子ノードをクリア
+        this.productGridNode.removeAllChildren();
+
+        const panelBuilder = new RuntimeUIBuilder(this.productGridNode);
+
+        // カテゴリに応じて表示を切り替え
+        if (this.currentCategory === 'tools') {
+            this.displayToolUpgrades(panelBuilder);
+        } else {
+            // 他のカテゴリはプレースホルダー
+            panelBuilder.createLabel(
+                `${this.currentCategory} の商品がここに表示されます`,
+                new Vec3(0, 0, 0),
+                18,
+                new Color(180, 170, 160, 255)
+            );
+        }
+    }
+
+    /**
+     * ツールアップグレード表示
+     */
+    private displayToolUpgrades(builder: RuntimeUIBuilder): void {
+        const toolSystem = GameManager.instance?.toolUpgradeSystem;
+        if (!toolSystem) {
+            builder.createLabel(
+                'ツールシステムが利用できません',
+                new Vec3(0, 0, 0),
+                18,
+                new Color(255, 100, 100, 255)
+            );
+            return;
+        }
+
+        // プレイヤーが所持している各ツールタイプを確認
+        const toolTypes = [
+            ToolType.FISHING_ROD,
+            ToolType.BUG_NET,
+            ToolType.SHOVEL,
+            ToolType.WATERING_CAN,
+            ToolType.AXE
+        ];
+
+        let yOffset = 230;
+        const itemHeight = 120;
+
+        toolTypes.forEach(toolType => {
+            const equippedTool = toolSystem.getEquippedTool(toolType);
+            if (!equippedTool) return;
+
+            // ツールアップグレードカードを作成
+            const cardPanel = builder.createPanel(
+                `ToolCard_${toolType}`,
+                new Size(850, 100),
+                new Color(50, 45, 60, 220)
+            );
+            cardPanel.setPosition(0, yOffset, 0);
+
+            const cardBuilder = new RuntimeUIBuilder(cardPanel);
+
+            // ツール名とティア
+            cardBuilder.createLabel(
+                `${equippedTool.getTypeName()} - ${equippedTool.getTierName()}`,
+                new Vec3(-350, 25, 0),
+                20,
+                new Color(255, 220, 150, 255)
+            );
+
+            // 現在の効果
+            const statsText = this.getToolStatsText(equippedTool);
+            cardBuilder.createLabel(
+                statsText,
+                new Vec3(-350, -5, 0),
+                14,
+                new Color(200, 200, 200, 255)
+            );
+
+            // アップグレード可能かチェック
+            if (equippedTool.canUpgrade()) {
+                const nextTool = toolSystem.getToolById(equippedTool.nextTierId!);
+
+                // コスト表示
+                const costText = `💰 ${equippedTool.upgradeCost!.coins} コイン`;
+                cardBuilder.createLabel(
+                    costText,
+                    new Vec3(170, 15, 0),
+                    16,
+                    new Color(255, 215, 0, 255)
+                );
+
+                // 素材表示
+                const materialsText = equippedTool.upgradeCost!.materials
+                    .map(m => `${m.resourceId} x${m.amount}`)
+                    .join(', ');
+                cardBuilder.createLabel(
+                    materialsText,
+                    new Vec3(170, -10, 0),
+                    12,
+                    new Color(180, 180, 180, 255)
+                );
+
+                // アップグレードボタン
+                const upgradeButton = cardBuilder.createButton(
+                    'アップグレード',
+                    new Vec3(330, 0, 0),
+                    new Size(140, 60)
+                );
+                this.attachButtonHandler(upgradeButton, () => this.onToolUpgrade(equippedTool.id));
+            } else {
+                // 最大レベル
+                cardBuilder.createLabel(
+                    '✨ 最大レベル',
+                    new Vec3(280, 0, 0),
+                    18,
+                    new Color(100, 255, 100, 255)
+                );
+            }
+
+            yOffset -= itemHeight;
+        });
+    }
+
+    /**
+     * ツール効果テキストを取得
+     */
+    private getToolStatsText(tool: any): string {
+        const stats = tool.stats;
+        const parts: string[] = [];
+
+        if (stats.catchRateBonus !== undefined) {
+            parts.push(`釣り成功率 +${(stats.catchRateBonus * 100).toFixed(0)}%`);
+        }
+        if (stats.rareFishChance !== undefined) {
+            parts.push(`レア魚 ${(stats.rareFishChance * 100).toFixed(0)}%`);
+        }
+        if (stats.catchSpeedBonus !== undefined) {
+            parts.push(`捕獲速度 x${stats.catchSpeedBonus.toFixed(1)}`);
+        }
+        if (stats.catchRangeBonus !== undefined) {
+            parts.push(`捕獲範囲 +${stats.catchRangeBonus}m`);
+        }
+        if (stats.digSpeedBonus !== undefined) {
+            parts.push(`掘る速度 x${stats.digSpeedBonus.toFixed(1)}`);
+        }
+        if (stats.rareFindChance !== undefined) {
+            parts.push(`レアアイテム ${(stats.rareFindChance * 100).toFixed(0)}%`);
+        }
+        if (stats.waterCapacity !== undefined) {
+            parts.push(`水容量 ${stats.waterCapacity}`);
+        }
+        if (stats.growthSpeedBonus !== undefined) {
+            parts.push(`成長速度 x${stats.growthSpeedBonus.toFixed(1)}`);
+        }
+        if (stats.chopSpeedBonus !== undefined) {
+            parts.push(`伐採速度 x${stats.chopSpeedBonus.toFixed(1)}`);
+        }
+        if (stats.woodYieldBonus !== undefined) {
+            parts.push(`木材収量 x${stats.woodYieldBonus.toFixed(1)}`);
+        }
+
+        return parts.join(' | ') || '効果なし';
     }
 
     /**
@@ -437,8 +600,60 @@ export class ShopBootstrap extends Component {
 
         this.currentCategory = categoryId;
 
-        // TODO: カテゴリに応じて商品表示を更新
-        console.log(`[Shop] TODO: Update products for category: ${categoryId}`);
+        // カテゴリに応じて商品表示を更新
+        this.updateProductDisplay();
+    }
+
+    /**
+     * ツールアップグレード
+     */
+    private onToolUpgrade(toolId: string): void {
+        this.log(`🔧 Tool upgrade clicked: ${toolId}`);
+
+        const toolSystem = GameManager.instance?.toolUpgradeSystem;
+        if (!toolSystem) {
+            console.error('[Shop] Tool system not available');
+            return;
+        }
+
+        // アップグレード実行
+        const success = toolSystem.upgradeTool(toolId);
+
+        if (success) {
+            this.log(`  ✅ Upgrade successful!`);
+
+            // プレイヤーコインを更新
+            this.loadPlayerData();
+            this.updateMoneyDisplay();
+
+            // 商品表示を更新
+            this.updateProductDisplay();
+
+            // セーブ
+            GameManager.instance?.saveGame();
+        } else {
+            this.log(`  ❌ Upgrade failed (insufficient resources)`);
+            // TODO: エラーメッセージを表示
+        }
+    }
+
+    /**
+     * 所持金表示を更新
+     */
+    private updateMoneyDisplay(): void {
+        if (!this.canvas) return;
+
+        const moneyPanel = this.canvas.getChildByName('MoneyDisplay');
+        if (!moneyPanel) return;
+
+        const coinsLabel = moneyPanel.getChildByName('CoinsLabel');
+        if (coinsLabel) {
+            const { Label } = require('cc');
+            const label = coinsLabel.getComponent(Label);
+            if (label) {
+                label.string = `💰 ${this.playerCoins} コイン`;
+            }
+        }
     }
 
     /**

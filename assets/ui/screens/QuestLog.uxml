@@ -1,0 +1,89 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/ui/styles/common.uss" />
+    <Style src="project://database/Assets/ui/screens/QuestLog.uss" />
+
+    <ui:VisualElement name="Root" class="overlay">
+        <ui:VisualElement name="QuestWindow" class="quest-window modal">
+            <!-- Header -->
+            <ui:VisualElement name="Header" class="quest-header row space-between">
+                <ui:Label text="Quest Log" name="Title" class="text-title" />
+                <ui:Button text="✕" name="CloseButton" class="close-button" />
+            </ui:VisualElement>
+
+            <!-- Tabs -->
+            <ui:VisualElement name="Tabs" class="tab-container">
+                <ui:Button text="Active" name="ActiveTab" class="tab-button tab-button-active" />
+                <ui:Button text="Completed" name="CompletedTab" class="tab-button" />
+                <ui:Button text="Daily" name="DailyTab" class="tab-button" />
+            </ui:VisualElement>
+
+            <!-- Content -->
+            <ui:VisualElement name="Content" class="quest-content row">
+                <!-- Left: Quest List -->
+                <ui:VisualElement name="QuestList" class="quest-list-container">
+                    <ui:ScrollView name="QuestScrollView" class="quest-scroll">
+                        <!-- Quests added dynamically -->
+                        <ui:VisualElement name="QuestItems" class="quest-items">
+                            <!-- Sample quest item -->
+                            <ui:VisualElement name="Quest1" class="quest-item list-item">
+                                <ui:VisualElement name="QuestInfo" class="quest-info flex-grow">
+                                    <ui:Label text="Catch 5 Fish" name="QuestTitle1" class="quest-title text-body" />
+                                    <ui:Label text="Progress: 3/5" name="QuestProgress1" class="quest-progress text-small" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="QuestReward" class="quest-reward">
+                                    <ui:Label text="100 PP" name="RewardText1" class="reward-text text-small" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+
+                <!-- Right: Quest Details -->
+                <ui:VisualElement name="DetailsPanel" class="quest-details-panel panel">
+                    <ui:Label text="Select a quest" name="NoSelection" class="text-body text-center" />
+
+                    <!-- Quest Details (hidden until selection) -->
+                    <ui:VisualElement name="QuestDetails" class="quest-details-content hidden">
+                        <ui:Label text="Quest Title" name="DetailTitle" class="detail-title text-header" />
+                        <ui:Label text="Type: Main Quest" name="QuestType" class="quest-type text-small" />
+
+                        <!-- Description -->
+                        <ui:Label text="Quest description goes here" name="DetailDescription" class="detail-description text-body" />
+
+                        <!-- Objectives -->
+                        <ui:VisualElement name="Objectives" class="objectives-container">
+                            <ui:Label text="Objectives" class="objectives-header text-body" />
+                            <!-- Objectives list -->
+                            <ui:VisualElement name="ObjectivesList" class="objectives-list">
+                                <ui:VisualElement name="Objective1" class="objective-item row">
+                                    <ui:Label text="☐" name="ObjectiveCheckbox1" class="objective-checkbox" />
+                                    <ui:Label text="Catch 5 fish (3/5)" name="ObjectiveText1" class="objective-text text-small" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <!-- Progress Bar -->
+                        <ui:VisualElement name="ProgressBarContainer" class="progress-bar-container">
+                            <ui:VisualElement name="ProgressBar" class="progress-bar-fill" />
+                        </ui:VisualElement>
+                        <ui:Label text="60% Complete" name="ProgressText" class="text-small text-center" />
+
+                        <!-- Rewards -->
+                        <ui:VisualElement name="Rewards" class="rewards-container">
+                            <ui:Label text="Rewards" class="rewards-header text-body" />
+                            <ui:Label text="• 100 Purification Points" name="Reward1" class="reward-line text-small" />
+                            <ui:Label text="• 50 XP" name="Reward2" class="reward-line text-small" />
+                            <ui:Label text="• Fish Bait x3" name="Reward3" class="reward-line text-small" />
+                        </ui:VisualElement>
+
+                        <!-- Claim Button (for completed quests) -->
+                        <ui:Button text="Claim Rewards" name="ClaimButton" class="button-success claim-button hidden" />
+
+                        <!-- Abandon Button -->
+                        <ui:Button text="Abandon Quest" name="AbandonButton" class="button-danger abandon-button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

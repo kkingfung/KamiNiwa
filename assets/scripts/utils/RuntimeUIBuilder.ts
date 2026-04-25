@@ -1,4 +1,4 @@
-import { _decorator, Node, Label, Button, Sprite, Canvas, UITransform, Widget, Color, Size, Vec3 } from 'cc';
+import { _decorator, Node, Label, Button, Sprite, Canvas, UITransform, Widget, Color, Size, Vec3, tween, UIOpacity } from 'cc';
 
 const { ccclass } = _decorator;
 
@@ -415,6 +415,177 @@ export class RuntimeUIBuilder {
 
         console.log(`[RuntimeUIBuilder] Created Progress Bar: ${name}`);
         return { container, background, fill, label };
+    }
+
+    /**
+     * フェードインアニメーション
+     */
+    public static fadeIn(node: Node, duration: number = 0.3): void {
+        if (!node) return;
+
+        const opacity = node.getComponent(UIOpacity) || node.addComponent(UIOpacity);
+        opacity.opacity = 0;
+
+        tween(opacity)
+            .to(duration, { opacity: 255 }, { easing: 'quadOut' })
+            .start();
+    }
+
+    /**
+     * フェードアウトアニメーション
+     */
+    public static fadeOut(node: Node, duration: number = 0.3, destroyAfter: boolean = false): void {
+        if (!node) return;
+
+        const opacity = node.getComponent(UIOpacity) || node.addComponent(UIOpacity);
+
+        tween(opacity)
+            .to(duration, { opacity: 0 }, { easing: 'quadIn' })
+            .call(() => {
+                if (destroyAfter) {
+                    node.destroy();
+                }
+            })
+            .start();
+    }
+
+    /**
+     * スケールポップアニメーション
+     */
+    public static scalePop(node: Node, targetScale: number = 1.0, duration: number = 0.2): void {
+        if (!node) return;
+
+        const originalScale = node.scale.clone();
+        node.setScale(0.8, 0.8, 0.8);
+
+        tween(node)
+            .to(duration * 0.6, { scale: new Vec3(targetScale * 1.1, targetScale * 1.1, targetScale * 1.1) }, { easing: 'backOut' })
+            .to(duration * 0.4, { scale: new Vec3(targetScale, targetScale, targetScale) }, { easing: 'quadInOut' })
+            .start();
+    }
+
+    /**
+     * スライドインアニメーション（下から）
+     */
+    public static slideInFromBottom(node: Node, duration: number = 0.4): void {
+        if (!node) return;
+
+        const originalPos = node.position.clone();
+        node.setPosition(originalPos.x, originalPos.y - 100, originalPos.z);
+
+        tween(node)
+            .to(duration, { position: originalPos }, { easing: 'backOut' })
+            .start();
+    }
+
+    /**
+     * スライドインアニメーション（上から）
+     */
+    public static slideInFromTop(node: Node, duration: number = 0.4): void {
+        if (!node) return;
+
+        const originalPos = node.position.clone();
+        node.setPosition(originalPos.x, originalPos.y + 100, originalPos.z);
+
+        tween(node)
+            .to(duration, { position: originalPos }, { easing: 'backOut' })
+            .start();
+    }
+
+    /**
+     * シェイクアニメーション
+     */
+    public static shake(node: Node, intensity: number = 10, duration: number = 0.5): void {
+        if (!node) return;
+
+        const originalPos = node.position.clone();
+        const shakeCount = 8;
+        const shakeDuration = duration / shakeCount;
+
+        let shakeTween = tween(node);
+
+        for (let i = 0; i < shakeCount; i++) {
+            const offsetX = (Math.random() - 0.5) * intensity * (1 - i / shakeCount);
+            const offsetY = (Math.random() - 0.5) * intensity * (1 - i / shakeCount);
+
+            shakeTween = shakeTween.to(shakeDuration, {
+                position: new Vec3(originalPos.x + offsetX, originalPos.y + offsetY, originalPos.z)
+            });
+        }
+
+        shakeTween
+            .to(shakeDuration, { position: originalPos })
+            .start();
+    }
+
+    /**
+     * プログレスバーを更新
+     */
+    public static updateProgressBar(
+        progressBar: { container: Node, background: Node, fill: Node, label: Node },
+        progress: number,
+        animated: boolean = true
+    ): void {
+        if (!progressBar || !progressBar.fill || !progressBar.label) return;
+
+        // 進捗を0-1にクランプ
+        const clampedProgress = Math.max(0, Math.min(1, progress));
+
+        // フィルのサイズを更新
+        const fillTransform = progressBar.fill.getComponent(UITransform);
+        const backgroundTransform = progressBar.background.getComponent(UITransform);
+
+        if (fillTransform && backgroundTransform) {
+            const targetWidth = backgroundTransform.width * clampedProgress;
+
+            if (animated) {
+                tween(fillTransform)
+                    .to(0.3, { width: targetWidth }, { easing: 'quadOut' })
+                    .start();
+            } else {
+                fillTransform.width = targetWidth;
+            }
+        }
+
+        // ラベルを更新
+        const labelComponent = progressBar.label.getComponent(Label);
+        if (labelComponent) {
+            labelComponent.string = `${Math.floor(clampedProgress * 100)}%`;
+        }
+    }
+
+    /**
+     * ボタンにホバーエフェクトを追加
+     */
+    public static addButtonHoverEffect(buttonNode: Node): void {
+        if (!buttonNode) return;
+
+        const { Button } = require('cc');
+        const button = buttonNode.getComponent(Button);
+
+        if (!button) return;
+
+        // ホバー時のスケールアップ
+        buttonNode.on(Node.EventType.MOUSE_ENTER, () => {
+            tween(buttonNode)
+                .to(0.1, { scale: new Vec3(1.05, 1.05, 1.05) }, { easing: 'quadOut' })
+                .start();
+        });
+
+        // ホバー終了時
+        buttonNode.on(Node.EventType.MOUSE_LEAVE, () => {
+            tween(buttonNode)
+                .to(0.1, { scale: new Vec3(1, 1, 1) }, { easing: 'quadOut' })
+                .start();
+        });
+
+        // クリック時のスケールダウン
+        buttonNode.on(Button.EventType.CLICK, () => {
+            tween(buttonNode)
+                .to(0.05, { scale: new Vec3(0.95, 0.95, 0.95) }, { easing: 'quadIn' })
+                .to(0.05, { scale: new Vec3(1, 1, 1) }, { easing: 'quadOut' })
+                .start();
+        });
     }
 }
 

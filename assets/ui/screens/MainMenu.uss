@@ -1,0 +1,121 @@
+/* Main Menu Specific Styles */
+
+.main-menu-background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(20, 40, 60, 1);
+    /* Background image will be set via code or can be set here */
+    /* background-image: url('project://database/Assets/textures/mainmenu_bg.png'); */
+}
+
+.main-menu-container {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+/* === Title Section === */
+.title-section {
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+.title-main {
+    font-size: 72px;
+    -unity-font-style: bold;
+    color: rgba(255, 255, 255, 1);
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.9);
+    margin-bottom: 10px;
+    -unity-text-align: middle-center;
+}
+
+.title-sub {
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: rgba(220, 220, 220, 1);
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    margin-bottom: 5px;
+    -unity-text-align: middle-center;
+}
+
+.title-english {
+    font-size: 18px;
+    -unity-font-style: italic;
+    color: rgba(200, 200, 200, 0.9);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    -unity-text-align: middle-center;
+}
+
+/* === Menu Buttons === */
+.menu-buttons {
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.menu-button {
+    min-width: 300px;
+    margin: 8px;
+    transition-duration: 0.2s;
+}
+
+.menu-button:hover {
+    scale: 1.05;
+}
+
+/* === Version Info === */
+.version-info {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+/* === Save Slot Modal === */
+.slot-list {
+    flex-direction: column;
+    margin: 20px 0;
+}
+
+.save-slot {
+    background-color: rgba(240, 240, 240, 1);
+    border-width: 2px;
+    border-color: rgba(180, 180, 180, 1);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 8px 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.save-slot:hover {
+    background-color: rgba(230, 240, 255, 1);
+    border-color: rgba(70, 130, 180, 1);
+}
+
+.slot-title {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgba(50, 50, 50, 1);
+    min-width: 80px;
+}
+
+.slot-info {
+    font-size: 14px;
+    color: rgba(80, 80, 80, 1);
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+.slot-time {
+    font-size: 12px;
+    color: rgba(120, 120, 120, 1);
+    margin-right: 15px;
+    min-width: 150px;
+    -unity-text-align: middle-right;
+}
