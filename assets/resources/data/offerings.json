@@ -1,0 +1,517 @@
+[
+  {
+    "id": "offering_moon_dango",
+    "name": "Moon Dango",
+    "nameJP": "月見団子",
+    "description": "月を見ながら食べる伝統的な団子。白銀の好物。",
+    "category": "seasonal",
+    "iconPath": "assets/icons/offerings/offering_moon_dango.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "rice",
+          "amount": 5
+        },
+        {
+          "resourceId": "sugar",
+          "amount": 3
+        },
+        {
+          "resourceId": "moonstone_powder",
+          "amount": 1
+        }
+      ],
+      "craftTime": 300,
+      "unlockedAtLevel": 5
+    },
+    "effects": {
+      "friendshipBonus": 15,
+      "attractionBoost": 0.1
+    },
+    "lovedByGods": [
+      "shirogane",
+      "tsukuyomi"
+    ]
+  },
+  {
+    "id": "offering_flower_crown",
+    "name": "Flower Crown",
+    "nameJP": "花冠",
+    "description": "季節の花で編んだ美しい冠。瑞樹が喜ぶ。",
+    "category": "nature",
+    "iconPath": "assets/icons/offerings/offering_flower_crown.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "wildflower",
+          "amount": 10
+        },
+        {
+          "resourceId": "vine",
+          "amount": 3
+        }
+      ],
+      "craftTime": 120,
+      "unlockedAtLevel": 2
+    },
+    "effects": {
+      "friendshipBonus": 10,
+      "attractionBoost": 0.07
+    },
+    "lovedByGods": [
+      "mizuki"
+    ]
+  },
+  {
+    "id": "offering_fire_crystal",
+    "name": "Fire Crystal",
+    "nameJP": "炎の結晶",
+    "description": "純粋な炎のエネルギーを閉じ込めた結晶。暁の力の源。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_fire_crystal.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "ruby",
+          "amount": 1
+        },
+        {
+          "resourceId": "flame_essence",
+          "amount": 5
+        },
+        {
+          "resourceId": "coal",
+          "amount": 10
+        }
+      ],
+      "craftTime": 600,
+      "unlockedAtLevel": 10
+    },
+    "effects": {
+      "friendshipBonus": 20,
+      "attractionBoost": 0.15000000000000002,
+      "purificationBonus": 50
+    },
+    "lovedByGods": [
+      "akatsuki",
+      "kagutsuchi"
+    ]
+  },
+  {
+    "id": "offering_silver_sake",
+    "name": "Silver Sake",
+    "nameJP": "銀の酒",
+    "description": "月光で醸造された特別な日本酒。神々の好む味。",
+    "category": "drinks",
+    "iconPath": "assets/icons/offerings/offering_silver_sake.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "rice",
+          "amount": 10
+        },
+        {
+          "resourceId": "pure_water",
+          "amount": 5
+        },
+        {
+          "resourceId": "moonstone_powder",
+          "amount": 2
+        }
+      ],
+      "craftTime": 1800,
+      "unlockedAtLevel": 8
+    },
+    "effects": {
+      "friendshipBonus": 18,
+      "attractionBoost": 0.13
+    },
+    "lovedByGods": [
+      "shirogane",
+      "tsukuyomi"
+    ]
+  },
+  {
+    "id": "offering_candy_assortment",
+    "name": "Candy Assortment",
+    "nameJP": "飴の詰め合わせ",
+    "description": "カラフルで甘い飴のセット。ちびっこ精霊の大好物。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_candy_assortment.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "sugar",
+          "amount": 5
+        },
+        {
+          "resourceId": "fruit_juice",
+          "amount": 3
+        },
+        {
+          "resourceId": "colorful_petals",
+          "amount": 2
+        }
+      ],
+      "craftTime": 90,
+      "unlockedAtLevel": 3
+    },
+    "effects": {
+      "friendshipBonus": 12,
+      "attractionBoost": 0.08
+    },
+    "lovedByGods": [
+      "chibi_spirit"
+    ]
+  },
+  {
+    "id": "offering_spicy_ramen",
+    "name": "Spicy Ramen",
+    "nameJP": "激辛ラーメン",
+    "description": "唐辛子たっぷりの超激辛ラーメン。暁が愛する味。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_spicy_ramen.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "noodles",
+          "amount": 1
+        },
+        {
+          "resourceId": "spicy_pepper",
+          "amount": 10
+        },
+        {
+          "resourceId": "bone_broth",
+          "amount": 1
+        }
+      ],
+      "craftTime": 180,
+      "unlockedAtLevel": 4
+    },
+    "effects": {
+      "friendshipBonus": 15,
+      "attractionBoost": 0.09
+    },
+    "lovedByGods": [
+      "akatsuki"
+    ]
+  },
+  {
+    "id": "offering_crystal_flower",
+    "name": "Crystal Flower",
+    "nameJP": "水晶の花",
+    "description": "永遠に枯れない美しい水晶の花。高位の神々への供物。",
+    "category": "nature",
+    "iconPath": "assets/icons/offerings/offering_crystal_flower.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "crystal",
+          "amount": 5
+        },
+        {
+          "resourceId": "rare_flower",
+          "amount": 1
+        },
+        {
+          "resourceId": "divine_essence",
+          "amount": 3
+        }
+      ],
+      "craftTime": 1200,
+      "unlockedAtLevel": 15
+    },
+    "effects": {
+      "friendshipBonus": 30,
+      "attractionBoost": 0.2,
+      "purificationBonus": 75
+    },
+    "lovedByGods": [
+      "shirogane",
+      "tsukuyomi",
+      "amaterasu"
+    ]
+  },
+  {
+    "id": "offering_fresh_fruit_basket",
+    "name": "Fresh Fruit Basket",
+    "nameJP": "新鮮なフルーツバスケット",
+    "description": "庭で採れたばかりの新鮮なフルーツの盛り合わせ。瑞々しい香りが広がる。",
+    "category": "incense",
+    "iconPath": "assets/icons/offerings/offering_fresh_fruit_basket.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "apple",
+          "amount": 3
+        },
+        {
+          "resourceId": "peach",
+          "amount": 2
+        },
+        {
+          "resourceId": "berries",
+          "amount": 5
+        }
+      ],
+      "craftTime": 30,
+      "unlockedAtLevel": 1
+    },
+    "effects": {
+      "friendshipBonus": 8,
+      "attractionBoost": 0.060000000000000005
+    },
+    "lovedByGods": [
+      "mizuki",
+      "inari"
+    ]
+  },
+  {
+    "id": "offering_ancient_scroll",
+    "name": "Ancient Scroll",
+    "nameJP": "古代の巻物",
+    "description": "失われた知識が記された貴重な巻物。月読への最高の供物。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_ancient_scroll.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "ancient_paper",
+          "amount": 1
+        },
+        {
+          "resourceId": "sacred_ink",
+          "amount": 1
+        },
+        {
+          "resourceId": "divine_essence",
+          "amount": 10
+        },
+        {
+          "resourceId": "moonstone",
+          "amount": 3
+        }
+      ],
+      "craftTime": 3600,
+      "unlockedAtLevel": 20
+    },
+    "effects": {
+      "friendshipBonus": 50,
+      "attractionBoost": 0.25,
+      "purificationBonus": 100
+    },
+    "lovedByGods": [
+      "tsukuyomi"
+    ]
+  },
+  {
+    "id": "offering_rainbow_toy",
+    "name": "Rainbow Toy",
+    "nameJP": "虹色のおもちゃ",
+    "description": "キラキラ光る楽しいおもちゃ。子供の精霊が大喜び。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_rainbow_toy.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "wood",
+          "amount": 3
+        },
+        {
+          "resourceId": "colorful_paint",
+          "amount": 5
+        },
+        {
+          "resourceId": "bells",
+          "amount": 2
+        }
+      ],
+      "craftTime": 150,
+      "unlockedAtLevel": 3
+    },
+    "effects": {
+      "friendshipBonus": 10,
+      "attractionBoost": 0.08
+    },
+    "lovedByGods": [
+      "chibi_spirit"
+    ]
+  },
+  {
+    "id": "offering_divine_sake",
+    "name": "Divine Sake",
+    "nameJP": "神酒",
+    "description": "最高級の神聖な日本酒。最高位の神々のみが飲む。",
+    "category": "drinks",
+    "iconPath": "assets/icons/offerings/offering_divine_sake.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "sacred_rice",
+          "amount": 20
+        },
+        {
+          "resourceId": "spring_water",
+          "amount": 10
+        },
+        {
+          "resourceId": "divine_essence",
+          "amount": 5
+        }
+      ],
+      "craftTime": 7200,
+      "unlockedAtLevel": 18
+    },
+    "effects": {
+      "friendshipBonus": 40,
+      "attractionBoost": 0.22999999999999998,
+      "purificationBonus": 90
+    },
+    "lovedByGods": [
+      "tsukuyomi",
+      "amaterasu"
+    ]
+  },
+  {
+    "id": "offering_ocean_blessing",
+    "name": "Ocean Blessing",
+    "nameJP": "海の祝福",
+    "description": "海の幸を集めた供物。恵比寿と弁財天が好む。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_ocean_blessing.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "seaweed",
+          "amount": 10
+        },
+        {
+          "resourceId": "sea_salt",
+          "amount": 5
+        },
+        {
+          "resourceId": "rare_shell",
+          "amount": 3
+        },
+        {
+          "resourceId": "pearl",
+          "amount": 1
+        }
+      ],
+      "craftTime": 400,
+      "unlockedAtLevel": 9
+    },
+    "effects": {
+      "friendshipBonus": 22,
+      "attractionBoost": 0.14
+    },
+    "lovedByGods": [
+      "ebisu",
+      "benzaiten"
+    ]
+  },
+  {
+    "id": "offering_storm_offering",
+    "name": "Storm Offering",
+    "nameJP": "嵐の供物",
+    "description": "嵐の力を封じた供物。須佐之男、風神、雷神が好む。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_storm_offering.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "storm_crystal",
+          "amount": 3
+        },
+        {
+          "resourceId": "lightning_essence",
+          "amount": 5
+        },
+        {
+          "resourceId": "wind_stone",
+          "amount": 4
+        }
+      ],
+      "craftTime": 550,
+      "unlockedAtLevel": 11
+    },
+    "effects": {
+      "friendshipBonus": 25,
+      "attractionBoost": 0.16,
+      "purificationBonus": 55
+    },
+    "lovedByGods": [
+      "susanoo",
+      "fujin",
+      "raijin"
+    ]
+  },
+  {
+    "id": "offering_rice_harvest",
+    "name": "Rice Harvest Offering",
+    "nameJP": "豊穣の供物",
+    "description": "豊作を祝う供物。稲荷神が特に好む。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_rice_harvest.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "sacred_rice",
+          "amount": 15
+        },
+        {
+          "resourceId": "sake",
+          "amount": 3
+        },
+        {
+          "resourceId": "fried_tofu",
+          "amount": 5
+        }
+      ],
+      "craftTime": 320,
+      "unlockedAtLevel": 7
+    },
+    "effects": {
+      "friendshipBonus": 18,
+      "attractionBoost": 0.12000000000000001
+    },
+    "lovedByGods": [
+      "inari"
+    ]
+  },
+  {
+    "id": "offering_ice_crystal",
+    "name": "Ice Crystal",
+    "nameJP": "氷の結晶",
+    "description": "永遠に溶けない氷の結晶。雪女が好む。",
+    "category": "japanese_sweets",
+    "iconPath": "assets/icons/offerings/offering_ice_crystal.png",
+    "craftingRecipe": {
+      "resources": [
+        {
+          "resourceId": "pure_ice",
+          "amount": 8
+        },
+        {
+          "resourceId": "snow_essence",
+          "amount": 5
+        },
+        {
+          "resourceId": "diamond",
+          "amount": 1
+        }
+      ],
+      "craftTime": 450,
+      "unlockedAtLevel": 10
+    },
+    "effects": {
+      "friendshipBonus": 20,
+      "attractionBoost": 0.15000000000000002,
+      "purificationBonus": 50
+    },
+    "lovedByGods": [
+      "yuki_onna"
+    ]
+  }
+]

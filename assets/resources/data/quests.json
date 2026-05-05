@@ -1,2457 +1,2413 @@
-{
-  "quests": [
-    {
-      "id": "welcome_to_garden",
-      "title": "庭園へようこそ",
-      "titleEn": "Welcome to the Garden",
-      "description": "あなたの庭園管理の旅が始まります。基本を学びましょう。",
-      "questType": "tutorial",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 1
+[
+  {
+    "id": "welcome_to_garden",
+    "name": "Welcome to the Garden",
+    "nameJP": "庭園へようこそ",
+    "description": "あなたの庭園管理の旅が始まります。基本を学びましょう。",
+    "descriptionJP": "あなたの庭園管理の旅が始まります。基本を学びましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "最初の種を植える",
+        "descriptionJP": "最初の種を植える"
       },
-      "objectives": [
-        {
-          "id": "plant_first_seed",
-          "description": "最初の種を植える",
-          "type": "plant_seed",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "water_plant",
-          "description": "植物に水をやる",
-          "type": "water_plant",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "harvest_crop",
-          "description": "作物を収穫する",
-          "type": "harvest",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 50,
-        "coins": 100,
-        "items": [
-          { "id": "seed_pack", "amount": 5 }
-        ]
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "植物に水をやる",
+        "descriptionJP": "植物に水をやる"
       },
-      "nextQuest": "expanding_garden"
-    },
-    {
-      "id": "first_catch",
-      "title": "初めての釣り",
-      "titleEn": "First Catch",
-      "description": "釣り竿を使って魚を釣りましょう。",
-      "questType": "tutorial",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 1
-      },
-      "objectives": [
-        {
-          "id": "catch_fish",
-          "description": "魚を1匹釣る",
-          "type": "catch_fish",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 40,
-        "coins": 80,
-        "items": [
-          { "id": "fishing_bait", "amount": 10 }
-        ]
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "作物を収穫する",
+        "descriptionJP": "作物を収穫する"
       }
-    },
-    {
-      "id": "bug_catching_basics",
-      "title": "虫取り入門",
-      "titleEn": "Bug Catching Basics",
-      "description": "虫取り網で虫を捕まえましょう。",
-      "questType": "tutorial",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 1
-      },
-      "objectives": [
-        {
-          "id": "catch_bug",
-          "description": "虫を1匹捕まえる",
-          "type": "catch_bug",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 40,
-        "coins": 80
-      }
-    },
-    {
-      "id": "learn_purification",
-      "title": "浄化の基礎",
-      "titleEn": "Purification Basics",
-      "description": "浄化システムを学び、庭園の汚染を取り除く方法を知りましょう。",
-      "questType": "tutorial",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2
-      },
-      "objectives": [
-        {
-          "id": "cleanse_tile",
-          "description": "タイルを浄化する",
-          "type": "cleanse_tile",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 60,
-        "purificationPoints": 50
-      },
-      "nextQuest": "first_purification"
-    },
-    {
-      "id": "crafting_introduction",
-      "title": "クラフト入門",
-      "titleEn": "Crafting Introduction",
-      "description": "クラフトシステムを使ってアイテムを作りましょう。",
-      "questType": "tutorial",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2
-      },
-      "objectives": [
-        {
-          "id": "craft_item",
-          "description": "アイテムを1つ作る",
-          "type": "craft_any",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 50,
-        "coins": 100,
-        "items": [
-          { "id": "crafting_materials", "amount": 5 }
-        ]
-      }
-    },
-    {
-      "id": "expanding_garden",
-      "title": "庭を広げよう",
-      "titleEn": "Expanding the Garden",
-      "description": "庭のタイルを増やして、より多くの作物を育てられるようにしましょう。",
-      "questType": "main",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2,
-        "completedQuests": ["welcome_to_garden"]
-      },
-      "objectives": [
-        {
-          "id": "unlock_tiles",
-          "description": "新しいタイルを3つ開放する",
-          "type": "unlock_tile",
-          "targetAmount": 3,
-          "currentAmount": 0
-        },
-        {
-          "id": "plant_variety",
-          "description": "3種類の異なる作物を植える",
-          "type": "plant_variety",
-          "targetAmount": 3,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 100,
-        "coins": 200,
-        "purificationPoints": 50,
-        "items": [
-          { "id": "fertilizer", "amount": 10 }
-        ]
-      },
-      "nextQuest": "first_purification"
-    },
-    {
-      "id": "first_purification",
-      "title": "最初の浄化",
-      "titleEn": "First Purification",
-      "description": "浄化ポイントを集めて、庭園の汚染を取り除きましょう。",
-      "questType": "main",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 3,
-        "completedQuests": ["expanding_garden"]
-      },
-      "objectives": [
-        {
-          "id": "earn_pp",
-          "description": "浄化ポイントを100集める",
-          "type": "earn_purification",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "cleanse_tile",
-          "description": "汚染されたタイルを浄化する",
-          "type": "cleanse_tile",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 150,
-        "coins": 300,
-        "divineEssence": 1,
-        "unlocks": ["purification_upgrade_1"]
-      },
-      "nextQuest": "meet_first_god"
-    },
-    {
-      "id": "meet_first_god",
-      "title": "神との出会い",
-      "titleEn": "Meeting the Gods",
-      "description": "初めて神を庭に迎え、供物を捧げましょう。",
-      "questType": "main",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5,
-        "completedQuests": ["first_purification"]
-      },
-      "objectives": [
-        {
-          "id": "craft_offering",
-          "description": "供物を作る",
-          "type": "craft_offering",
-          "targetItem": "flower_crown",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "present_offering",
-          "description": "神に供物を捧げる",
-          "type": "present_offering",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "talk_to_god",
-          "description": "神と会話する",
-          "type": "dialogue",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 300,
-        "coins": 500,
-        "divineEssence": 3,
-        "friendship": {
-          "godId": "mizuki",
-          "amount": 100
-        }
-      },
-      "nextQuest": "awakening_nature"
-    },
-    {
-      "id": "awakening_nature",
-      "title": "自然の目覚め",
-      "titleEn": "Nature's Awakening",
-      "description": "瑞樹との絆を深め、庭園に生命力を取り戻しましょう。",
-      "questType": "main",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 6,
-        "completedQuests": ["meet_first_god"]
-      },
-      "objectives": [
-        {
-          "id": "plant_flowers",
-          "description": "花を10本植える",
-          "type": "plant_flower",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "friendship_mizuki",
-          "description": "瑞樹との友好度を3にする",
-          "type": "friendship_level",
-          "targetGod": "mizuki",
-          "targetAmount": 3,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 400,
-        "divineEssence": 5,
-        "unlocks": ["nature_blessing"]
-      },
-      "nextQuest": "trial_of_fire"
-    },
-    {
-      "id": "trial_of_fire",
-      "title": "炎の試練",
-      "titleEn": "Trial of Fire",
-      "description": "暁の出す試練に挑み、炎の力を証明しましょう。",
-      "questType": "main",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 7,
-        "purificationPoints": 1000
-      },
-      "objectives": [
-        {
-          "id": "purify_high_pollution",
-          "description": "高汚染タイルを10個浄化する",
-          "type": "cleanse_tile",
-          "minPollutionLevel": 80,
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_fire_crystal",
-          "description": "炎の結晶を作る",
-          "type": "craft_offering",
-          "targetItem": "fire_crystal",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "present_to_akatsuki",
-          "description": "暁に炎の結晶を捧げる",
-          "type": "present_to_god",
-          "targetGod": "akatsuki",
-          "targetItem": "fire_crystal",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 500,
-        "divineEssence": 10,
-        "unlocks": ["akatsuki_god", "fire_crystal_recipe"],
-        "friendship": {
-          "godId": "akatsuki",
-          "amount": 500
-        }
-      },
-      "nextQuest": "goddess_of_light"
-    },
-    {
-      "id": "goddess_of_light",
-      "title": "光の女神",
-      "titleEn": "Goddess of Light",
-      "description": "天照大神を庭園に迎える準備をしましょう。",
-      "questType": "main",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 12,
-        "gardenPurity": 80,
-        "completedQuests": ["trial_of_fire"]
-      },
-      "objectives": [
-        {
-          "id": "plant_sunflowers",
-          "description": "ヒマワリを20本植える",
-          "type": "plant_specific",
-          "targetCrop": "sunflower",
-          "targetAmount": 20,
-          "currentAmount": 0
-        },
-        {
-          "id": "reach_purity",
-          "description": "庭園浄化度を90にする",
-          "type": "garden_purity",
-          "targetAmount": 90,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_mirror_offering",
-          "description": "神鏡の供物を作る",
-          "type": "craft_offering",
-          "targetItem": "mirror_offering",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 800,
-        "divineEssence": 15,
-        "unlocks": ["amaterasu_god"],
-        "friendship": {
-          "godId": "amaterasu",
-          "amount": 300
-        }
-      },
-      "nextQuest": "harvest_god_blessing"
-    },
-    {
-      "id": "harvest_god_blessing",
-      "title": "豊穣の祝福",
-      "titleEn": "Harvest God's Blessing",
-      "description": "稲荷神を迎え、豊かな収穫の祝福を受けましょう。",
-      "questType": "main",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 8,
-        "totalHarvests": 100
-      },
-      "objectives": [
-        {
-          "id": "harvest_rice",
-          "description": "米を30個収穫する",
-          "type": "harvest_specific",
-          "targetCrop": "rice_common",
-          "targetAmount": 30,
-          "currentAmount": 0
-        },
-        {
-          "id": "earn_coins",
-          "description": "5000コインを稼ぐ",
-          "type": "earn_coins",
-          "targetAmount": 5000,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_inari_sushi",
-          "description": "稲荷寿司を作る",
-          "type": "craft_offering",
-          "targetItem": "inari_sushi",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "divineEssence": 8,
-        "unlocks": ["inari_god"],
-        "friendship": {
-          "godId": "inari",
-          "amount": 400
-        }
-      },
-      "nextQuest": "storm_awakening"
-    },
-    {
-      "id": "storm_awakening",
-      "title": "嵐の目覚め",
-      "titleEn": "Storm Awakening",
-      "description": "須佐之男命を呼び覚まし、嵐の力を手に入れましょう。",
-      "questType": "main",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 10,
-        "purificationPoints": 10000
-      },
-      "objectives": [
-        {
-          "id": "survive_storms",
-          "description": "嵐を5回経験する",
-          "type": "weather_event",
-          "targetWeather": "storm",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_storm_fish",
-          "description": "嵐の時に魚を10匹釣る",
-          "type": "catch_in_weather",
-          "targetWeather": "storm",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_storm_crystal",
-          "description": "嵐の結晶を作る",
-          "type": "craft_offering",
-          "targetItem": "storm_crystal",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 900,
-        "divineEssence": 20,
-        "unlocks": ["susanoo_god", "storm_trial"],
-        "friendship": {
-          "godId": "susanoo",
-          "amount": 500
-        }
-      },
-      "nextQuest": "moon_pilgrimage"
-    },
-    {
-      "id": "moon_pilgrimage",
-      "title": "月への巡礼",
-      "titleEn": "Pilgrimage to the Moon",
-      "description": "すべての月の神々と友好を深め、月読の降臨を願いましょう。",
-      "questType": "main",
-      "difficulty": "mythical",
-      "requirements": {
-        "playerLevel": 20,
-        "completedQuests": ["meet_first_god", "moon_festival"],
-        "friendshipLevel": {
-          "shirogane": 10
-        }
-      },
-      "objectives": [
-        {
-          "id": "max_shirogane",
-          "description": "白銀との友好度を最大にする",
-          "type": "friendship_level",
-          "targetGod": "shirogane",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_ancient_scroll",
-          "description": "古代の巻物を作る",
-          "type": "craft_offering",
-          "targetItem": "ancient_scroll",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "divine_essence_collection",
-          "description": "神性エッセンスを100集める",
-          "type": "collect_resource",
-          "targetItem": "divine_essence",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "full_moon_night",
-          "description": "満月の夜に供物を捧げる",
-          "type": "special_event",
-          "requiresFullMoon": true,
-          "requiresNight": true,
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 5000,
-        "divineEssence": 100,
-        "coins": 10000,
-        "unlocks": ["tsukuyomi_god", "lunar_blessing", "time_manipulation"],
-        "specialReward": "Tsukuyomi's Divine Protection"
-      }
-    },
-    {
-      "id": "daily_harvest",
-      "title": "日々の収穫",
-      "titleEn": "Daily Harvest",
-      "description": "毎日の収穫を欠かさず行いましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 1
-      },
-      "objectives": [
-        {
-          "id": "harvest_crops",
-          "description": "作物を10個収穫する",
-          "type": "harvest",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 50,
-        "coins": 100,
-        "items": [
-          { "id": "random_seed", "amount": 3 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_fishing",
-      "title": "日々の釣り",
-      "titleEn": "Daily Fishing",
-      "description": "毎日魚を釣って新鮮な食材を手に入れましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2
-      },
-      "objectives": [
-        {
-          "id": "catch_fish",
-          "description": "魚を5匹釣る",
-          "type": "catch_fish",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 60,
-        "coins": 120,
-        "items": [
-          { "id": "fishing_bait", "amount": 5 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_bug_hunt",
-      "title": "日々の虫取り",
-      "titleEn": "Daily Bug Hunt",
-      "description": "毎日虫を捕まえてコレクションを充実させましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2
-      },
-      "objectives": [
-        {
-          "id": "catch_bugs",
-          "description": "虫を5匹捕まえる",
-          "type": "catch_bug",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 60,
-        "coins": 120
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_purification",
-      "title": "日々の浄化",
-      "titleEn": "Daily Purification",
-      "description": "毎日庭園を清めて美しく保ちましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 3
-      },
-      "objectives": [
-        {
-          "id": "cleanse_tiles",
-          "description": "タイルを10個浄化する",
-          "type": "cleanse_tile",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 70,
-        "purificationPoints": 100,
-        "divineEssence": 1
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_offering",
-      "title": "日々の供物",
-      "titleEn": "Daily Offering",
-      "description": "毎日神々に供物を捧げましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 5
-      },
-      "objectives": [
-        {
-          "id": "present_offerings",
-          "description": "供物を3つ捧げる",
-          "type": "present_offering",
-          "targetAmount": 3,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 80,
-        "divineEssence": 2,
-        "coins": 150
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_gardener",
-      "title": "庭師の日課",
-      "titleEn": "Gardener's Daily Routine",
-      "description": "植物に水をやり、庭を手入れしましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 2
-      },
-      "objectives": [
-        {
-          "id": "water_plants",
-          "description": "植物に20回水をやる",
-          "type": "water_plant",
-          "targetAmount": 20,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 50,
-        "coins": 100
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_crafter",
-      "title": "職人の日課",
-      "titleEn": "Crafter's Daily Routine",
-      "description": "毎日何かを作って技術を磨きましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 4
-      },
-      "objectives": [
-        {
-          "id": "craft_items",
-          "description": "アイテムを5つ作る",
-          "type": "craft_any",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 90,
-        "coins": 180,
-        "items": [
-          { "id": "crafting_materials", "amount": 3 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "daily_explorer",
-      "title": "探検家の日課",
-      "titleEn": "Explorer's Daily Routine",
-      "description": "庭園の各エリアを訪れて資源を集めましょう。",
-      "questType": "daily",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 3
-      },
-      "objectives": [
-        {
-          "id": "visit_areas",
-          "description": "5つの異なるエリアを訪れる",
-          "type": "visit_area",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 55,
-        "coins": 110,
-        "items": [
-          { "id": "mystery_box", "amount": 1 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "weekly_purification",
-      "title": "週間浄化目標",
-      "titleEn": "Weekly Purification Goal",
-      "description": "今週の浄化ノルマを達成しましょう。",
-      "questType": "weekly",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5
-      },
-      "objectives": [
-        {
-          "id": "earn_weekly_pp",
-          "description": "浄化ポイントを1000集める",
-          "type": "earn_purification",
-          "targetAmount": 1000,
-          "currentAmount": 0
-        },
-        {
-          "id": "cleanse_weekly_tiles",
-          "description": "タイルを50個浄化する",
-          "type": "cleanse_tile",
-          "targetAmount": 50,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 500,
-        "coins": 1000,
-        "divineEssence": 5,
-        "purificationPoints": 500
-      },
-      "repeatable": true,
-      "repeatCooldown": 604800
-    },
-    {
-      "id": "weekly_collector",
-      "title": "週間収集目標",
-      "titleEn": "Weekly Collection Goal",
-      "description": "今週の収集ノルマを達成しましょう。",
-      "questType": "weekly",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 4
-      },
-      "objectives": [
-        {
-          "id": "catch_fish_weekly",
-          "description": "魚を30匹釣る",
-          "type": "catch_fish",
-          "targetAmount": 30,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_bugs_weekly",
-          "description": "虫を30匹捕まえる",
-          "type": "catch_bug",
-          "targetAmount": 30,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "coins": 1200,
-        "items": [
-          { "id": "premium_bait", "amount": 10 },
-          { "id": "bug_net_upgrade", "amount": 1 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 604800
-    },
-    {
-      "id": "weekly_farmer",
-      "title": "週間農業目標",
-      "titleEn": "Weekly Farming Goal",
-      "description": "今週の農業ノルマを達成しましょう。",
-      "questType": "weekly",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 4
-      },
-      "objectives": [
-        {
-          "id": "harvest_weekly",
-          "description": "作物を100個収穫する",
-          "type": "harvest",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "plant_weekly",
-          "description": "種を50個植える",
-          "type": "plant_seed",
-          "targetAmount": 50,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 550,
-        "coins": 1100,
-        "items": [
-          { "id": "rare_seed_pack", "amount": 5 },
-          { "id": "golden_fertilizer", "amount": 10 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 604800
-    },
-    {
-      "id": "weekly_devotee",
-      "title": "週間奉仕目標",
-      "titleEn": "Weekly Devotion Goal",
-      "description": "今週の供物奉納ノルマを達成しましょう。",
-      "questType": "weekly",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 6
-      },
-      "objectives": [
-        {
-          "id": "offerings_weekly",
-          "description": "供物を20個捧げる",
-          "type": "present_offering",
-          "targetAmount": 20,
-          "currentAmount": 0
-        },
-        {
-          "id": "friendship_gain",
-          "description": "任意の神との友好度を500上げる",
-          "type": "gain_friendship",
-          "targetAmount": 500,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 700,
-        "divineEssence": 10,
-        "coins": 1500
-      },
-      "repeatable": true,
-      "repeatCooldown": 604800
-    },
-    {
-      "id": "spring_festival",
-      "title": "春祭り",
-      "titleEn": "Spring Festival",
-      "description": "桜の季節を祝い、花々を神々に捧げましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5,
-        "season": "spring"
-      },
-      "objectives": [
-        {
-          "id": "plant_sakura",
-          "description": "桜の花を10本植える",
-          "type": "plant_specific",
-          "targetCrop": "sakura_blossom",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_spring_butterflies",
-          "description": "桜蝶を5匹捕まえる",
-          "type": "catch_specific",
-          "targetBug": "cherry_blossom_butterfly",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 400,
-        "divineEssence": 5,
-        "items": [
-          { "id": "sakura_petal", "amount": 20 }
-        ]
-      },
-      "repeatable": false
-    },
-    {
-      "id": "summer_solstice",
-      "title": "夏至の祝祭",
-      "titleEn": "Summer Solstice Festival",
-      "description": "最も日が長い日を祝い、太陽の女神に感謝しましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 8,
-        "season": "summer",
-        "hasUnlocked": "amaterasu_god"
-      },
-      "objectives": [
-        {
-          "id": "harvest_sunflowers",
-          "description": "ヒマワリを30個収穫する",
-          "type": "harvest_specific",
-          "targetCrop": "sunflower",
-          "targetAmount": 30,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_summer_bugs",
-          "description": "夏の虫を50匹捕まえる",
-          "type": "catch_in_season",
-          "targetSeason": "summer",
-          "targetAmount": 50,
-          "currentAmount": 0
-        },
-        {
-          "id": "offer_to_amaterasu",
-          "description": "天照に供物を5つ捧げる",
-          "type": "present_to_god",
-          "targetGod": "amaterasu",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 800,
-        "divineEssence": 15,
-        "friendship": {
-          "godId": "amaterasu",
-          "amount": 500
-        }
-      },
-      "repeatable": false
-    },
-    {
-      "id": "moon_festival",
-      "title": "月見の宴",
-      "titleEn": "Moon Viewing Festival",
-      "description": "満月の夜、月見団子を作って月の女神をおもてなししましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5,
-        "season": "autumn"
-      },
-      "objectives": [
-        {
-          "id": "gather_rice",
-          "description": "米を5つ集める",
-          "type": "collect_item",
-          "targetItem": "rice",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_moon_dango",
-          "description": "月見団子を作る",
-          "type": "craft_offering",
-          "targetItem": "moon_dango",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 200,
-        "divineEssence": 2,
-        "unlocks": ["moon_dango_recipe"],
-        "friendship": {
-          "godId": "shirogane",
-          "amount": 200
-        }
-      },
-      "repeatable": false
-    },
-    {
-      "id": "harvest_moon",
-      "title": "収穫月",
-      "titleEn": "Harvest Moon",
-      "description": "秋の収穫を祝い、稲荷神に感謝しましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 6,
-        "season": "autumn"
-      },
-      "objectives": [
-        {
-          "id": "harvest_autumn_crops",
-          "description": "秋の作物を100個収穫する",
-          "type": "harvest_in_season",
-          "targetSeason": "autumn",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "offer_to_inari",
-          "description": "稲荷に供物を10個捧げる",
-          "type": "present_to_god",
-          "targetGod": "inari",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "divineEssence": 8,
-        "coins": 2000,
-        "friendship": {
-          "godId": "inari",
-          "amount": 400
-        }
-      },
-      "repeatable": false
-    },
-    {
-      "id": "winter_solstice",
-      "title": "冬至の静寂",
-      "titleEn": "Winter Solstice Silence",
-      "description": "最も夜が長い日、雪女と共に冬の美しさを味わいましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 7,
-        "season": "winter"
-      },
-      "objectives": [
-        {
-          "id": "catch_winter_moth",
-          "description": "冬蛾を3匹捕まえる",
-          "type": "catch_specific",
-          "targetBug": "winter_moth",
-          "targetAmount": 3,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_ice_crystal",
-          "description": "氷の結晶を5つ作る",
-          "type": "craft_offering",
-          "targetItem": "ice_crystal",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "meet_yuki_onna",
-          "description": "雪女と会う",
-          "type": "meet_god",
-          "targetGod": "yuki_onna",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 500,
-        "divineEssence": 7,
-        "friendship": {
-          "godId": "yuki_onna",
-          "amount": 300
-        }
-      },
-      "repeatable": false
-    },
-    {
-      "id": "new_year_celebration",
-      "title": "新年の祝い",
-      "titleEn": "New Year Celebration",
-      "description": "新しい年を迎え、全ての神々に感謝を捧げましょう。",
-      "questType": "seasonal",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 10,
-        "season": "winter"
-      },
-      "objectives": [
-        {
-          "id": "offer_to_all_gods",
-          "description": "全ての解放済み神に供物を捧げる",
-          "type": "offer_to_all",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_sacred_rice",
-          "description": "神聖な米を10個作る",
-          "type": "craft_offering",
-          "targetItem": "sacred_rice",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1000,
-        "divineEssence": 20,
-        "coins": 5000,
-        "items": [
-          { "id": "lucky_charm", "amount": 1 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 31536000
-    },
-    {
-      "id": "firefly_night",
-      "title": "蛍の夜",
-      "titleEn": "Firefly Night",
-      "description": "夏の夜、幻想的な蛍を集めましょう。",
-      "questType": "seasonal",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 6,
-        "season": "summer"
-      },
-      "objectives": [
-        {
-          "id": "catch_fireflies",
-          "description": "ホタルを20匹捕まえる",
-          "type": "catch_specific",
-          "targetBug": "firefly",
-          "targetAmount": 20,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_golden_firefly",
-          "description": "金蛍を1匹捕まえる",
-          "type": "catch_specific",
-          "targetBug": "golden_firefly",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 450,
-        "coins": 900,
-        "items": [
-          { "id": "firefly_lantern", "amount": 1 }
-        ]
-      },
-      "repeatable": false
-    },
-    {
-      "id": "cherry_blossom_viewing",
-      "title": "花見",
-      "titleEn": "Cherry Blossom Viewing",
-      "description": "満開の桜の下で宴を開きましょう。",
-      "questType": "seasonal",
-      "difficulty": "easy",
-      "requirements": {
-        "playerLevel": 4,
-        "season": "spring"
-      },
-      "objectives": [
-        {
-          "id": "plant_sakura_trees",
-          "description": "桜の木を5本植える",
-          "type": "plant_specific",
-          "targetCrop": "sakura_blossom",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "invite_gods",
-          "description": "3柱の神を庭に招く",
-          "type": "god_visit",
-          "targetAmount": 3,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 300,
-        "divineEssence": 3,
-        "items": [
-          { "id": "sakura_sake", "amount": 5 }
-        ]
-      },
-      "repeatable": false
-    },
-    {
-      "id": "mizuki_friendship",
-      "title": "瑞樹との絆",
-      "titleEn": "Bond with Mizuki",
-      "description": "森の精霊、瑞樹と深い友情を築きましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5,
-        "hasUnlocked": "mizuki"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_5",
-          "description": "瑞樹との友好度を5にする",
-          "type": "friendship_level",
-          "targetGod": "mizuki",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "plant_favorite_flowers",
-          "description": "瑞樹の好きな花を30本植える",
-          "type": "plant_specific",
-          "targetCrop": "rose",
-          "targetAmount": 30,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 400,
-        "divineEssence": 5,
-        "unlocks": ["plant_growth_boost_upgrade"],
-        "friendship": {
-          "godId": "mizuki",
-          "amount": 300
-        }
-      }
-    },
-    {
-      "id": "akatsuki_trial",
-      "title": "暁の修行",
-      "titleEn": "Akatsuki's Training",
-      "description": "炎の番人、暁から力を学びましょう。",
-      "questType": "god_quest",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 8,
-        "hasUnlocked": "akatsuki"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_7",
-          "description": "暁との友好度を7にする",
-          "type": "friendship_level",
-          "targetGod": "akatsuki",
-          "targetAmount": 7,
-          "currentAmount": 0
-        },
-        {
-          "id": "purify_with_fire",
-          "description": "炎の浄化を100回行う",
-          "type": "purify_with_element",
-          "targetElement": "fire",
-          "targetAmount": 100,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 700,
-        "divineEssence": 12,
-        "unlocks": ["fire_purification_mastery"],
-        "friendship": {
-          "godId": "akatsuki",
-          "amount": 500
-        }
-      }
-    },
-    {
-      "id": "shirogane_moonlight",
-      "title": "白銀の月光",
-      "titleEn": "Shirogane's Moonlight",
-      "description": "月の守護神、白銀と共に満月の夜を過ごしましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 10,
-        "hasUnlocked": "shirogane"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_8",
-          "description": "白銀との友好度を8にする",
-          "type": "friendship_level",
-          "targetGod": "shirogane",
-          "targetAmount": 8,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_moonfish",
-          "description": "月魚を5匹釣る",
-          "type": "catch_specific",
-          "targetFish": "moonfish",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "full_moon_offerings",
-          "description": "満月の夜に供物を10個捧げる",
-          "type": "offer_in_moon_phase",
-          "requiresFullMoon": true,
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 800,
-        "divineEssence": 15,
-        "unlocks": ["moon_lantern_recipe"],
-        "friendship": {
-          "godId": "shirogane",
-          "amount": 600
-        }
-      }
-    },
-    {
-      "id": "amaterasu_radiance",
-      "title": "天照の光輝",
-      "titleEn": "Amaterasu's Radiance",
-      "description": "太陽の女神、天照の祝福を最大限に受けましょう。",
-      "questType": "god_quest",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 14,
-        "hasUnlocked": "amaterasu"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_10",
-          "description": "天照との友好度を最大にする",
-          "type": "friendship_level",
-          "targetGod": "amaterasu",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "garden_purity_100",
-          "description": "庭園浄化度を100にする",
-          "type": "garden_purity",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_divine_mirror",
-          "description": "神鏡を作る",
-          "type": "craft_special",
-          "targetItem": "divine_mirror",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1500,
-        "divineEssence": 30,
-        "unlocks": ["divine_radiance_ultimate"],
-        "friendship": {
-          "godId": "amaterasu",
-          "amount": 1000
-        }
-      }
-    },
-    {
-      "id": "inari_prosperity",
-      "title": "稲荷の繁栄",
-      "titleEn": "Inari's Prosperity",
-      "description": "五穀豊穣の神、稲荷の加護で富を築きましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 9,
-        "hasUnlocked": "inari"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_6",
-          "description": "稲荷との友好度を6にする",
-          "type": "friendship_level",
-          "targetGod": "inari",
-          "targetAmount": 6,
-          "currentAmount": 0
-        },
-        {
-          "id": "earn_wealth",
-          "description": "10000コインを稼ぐ",
-          "type": "earn_coins",
-          "targetAmount": 10000,
-          "currentAmount": 0
-        },
-        {
-          "id": "harvest_rice_fields",
-          "description": "米を200個収穫する",
-          "type": "harvest_specific",
-          "targetCrop": "rice_common",
-          "targetAmount": 200,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 900,
-        "coins": 5000,
-        "divineEssence": 10,
-        "unlocks": ["prosperity_blessing_upgrade"],
-        "friendship": {
-          "godId": "inari",
-          "amount": 700
-        }
-      }
-    },
-    {
-      "id": "susanoo_tempest",
-      "title": "須佐之男の暴風",
-      "titleEn": "Susanoo's Tempest",
-      "description": "嵐の神、須佐之男の荒々しい力を理解しましょう。",
-      "questType": "god_quest",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 12,
-        "hasUnlocked": "susanoo"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_8",
-          "description": "須佐之男との友好度を8にする",
-          "type": "friendship_level",
-          "targetGod": "susanoo",
-          "targetAmount": 8,
-          "currentAmount": 0
-        },
-        {
-          "id": "weather_mastery",
-          "description": "嵐を10回経験する",
-          "type": "weather_event",
-          "targetWeather": "storm",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_legendary_beetle",
-          "description": "オオクワガタを3匹捕まえる",
-          "type": "catch_specific",
-          "targetBug": "giant_stag_beetle",
-          "targetAmount": 3,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1200,
-        "divineEssence": 20,
-        "unlocks": ["grass_cutter_sword"],
-        "friendship": {
-          "godId": "susanoo",
-          "amount": 800
-        }
-      }
-    },
-    {
-      "id": "benzaiten_artistry",
-      "title": "弁財天の芸術",
-      "titleEn": "Benzaiten's Artistry",
-      "description": "芸術と水の女神、弁財天から美の真髄を学びましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 13,
-        "hasUnlocked": "benzaiten"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_7",
-          "description": "弁財天との友好度を7にする",
-          "type": "friendship_level",
-          "targetGod": "benzaiten",
-          "targetAmount": 7,
-          "currentAmount": 0
-        },
-        {
-          "id": "garden_beauty_150",
-          "description": "庭園美化度を150にする",
-          "type": "garden_beauty",
-          "targetAmount": 150,
-          "currentAmount": 0
-        },
-        {
-          "id": "plant_beautiful_flowers",
-          "description": "高級な花を50本植える",
-          "type": "plant_rarity",
-          "minRarity": "rare",
-          "targetAmount": 50,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1000,
-        "divineEssence": 18,
-        "unlocks": ["sacred_fountain"],
-        "friendship": {
-          "godId": "benzaiten",
-          "amount": 700
-        }
-      }
-    },
-    {
-      "id": "ebisu_fortune",
-      "title": "恵比寿の福運",
-      "titleEn": "Ebisu's Fortune",
-      "description": "漁業と商売の神、恵比寿から富と幸運を授かりましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 7,
-        "hasUnlocked": "ebisu"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_5",
-          "description": "恵比寿との友好度を5にする",
-          "type": "friendship_level",
-          "targetGod": "ebisu",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_sea_bream",
-          "description": "鯛を10匹釣る",
-          "type": "catch_specific",
-          "targetFish": "red_snapper",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "sell_fish",
-          "description": "魚を売って5000コイン稼ぐ",
-          "type": "sell_category",
-          "targetCategory": "fish",
-          "targetCoins": 5000,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "coins": 3000,
-        "divineEssence": 8,
-        "unlocks": ["blessed_fishing_rod"],
-        "friendship": {
-          "godId": "ebisu",
-          "amount": 500
-        }
-      }
-    },
-    {
-      "id": "fujin_freedom",
-      "title": "風神の自由",
-      "titleEn": "Fujin's Freedom",
-      "description": "風の神、風神と共に自由を謳歌しましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 9,
-        "hasUnlocked": "fujin"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_6",
-          "description": "風神との友好度を6にする",
-          "type": "friendship_level",
-          "targetGod": "fujin",
-          "targetAmount": 6,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_flying_bugs",
-          "description": "飛行する虫を100匹捕まえる",
-          "type": "catch_behavior",
-          "targetBehavior": "flying",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_wind_chimes",
-          "description": "風鈴を10個作る",
-          "type": "craft_offering",
-          "targetItem": "wind_chime",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 750,
-        "divineEssence": 12,
-        "unlocks": ["sacred_wind_chime"],
-        "friendship": {
-          "godId": "fujin",
-          "amount": 600
-        }
-      }
-    },
-    {
-      "id": "yuki_onna_winter_bond",
-      "title": "雪女の冬の絆",
-      "titleEn": "Yuki-Onna's Winter Bond",
-      "description": "雪と氷の精霊、雪女の孤独を癒しましょう。",
-      "questType": "god_quest",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 8,
-        "season": "winter",
-        "hasUnlocked": "yuki_onna"
-      },
-      "objectives": [
-        {
-          "id": "friendship_level_7",
-          "description": "雪女との友好度を7にする",
-          "type": "friendship_level",
-          "targetGod": "yuki_onna",
-          "targetAmount": 7,
-          "currentAmount": 0
-        },
-        {
-          "id": "spend_time_in_winter",
-          "description": "冬を30日間過ごす",
-          "type": "time_in_season",
-          "targetSeason": "winter",
-          "targetDays": 30,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_hot_tea",
-          "description": "温かいお茶を作る",
-          "type": "craft_offering",
-          "targetItem": "hot_tea",
-          "targetAmount": 10,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 800,
-        "divineEssence": 14,
-        "unlocks": ["eternal_winter_ability"],
-        "friendship": {
-          "godId": "yuki_onna",
-          "amount": 700
-        }
-      }
-    },
-    {
-      "id": "fish_master",
-      "title": "釣り名人",
-      "titleEn": "Fishing Master",
-      "description": "全ての魚をコレクションに加えましょう。",
-      "questType": "collection",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 15
-      },
-      "objectives": [
-        {
-          "id": "catch_all_fish",
-          "description": "全種類の魚を釣る",
-          "type": "complete_collection",
-          "targetCategory": "fish",
-          "targetAmount": 52,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 2000,
-        "divineEssence": 30,
-        "coins": 10000,
-        "unlocks": ["master_fishing_rod", "fishing_master_title"],
-        "items": [
-          { "id": "golden_tackle_box", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "bug_collector",
-      "title": "虫博士",
-      "titleEn": "Bug Collector",
-      "description": "全ての虫をコレクションに加えましょう。",
-      "questType": "collection",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 15
-      },
-      "objectives": [
-        {
-          "id": "catch_all_bugs",
-          "description": "全種類の虫を捕まえる",
-          "type": "complete_collection",
-          "targetCategory": "bug",
-          "targetAmount": 82,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 2000,
-        "divineEssence": 30,
-        "coins": 10000,
-        "unlocks": ["master_bug_net", "entomologist_title"],
-        "items": [
-          { "id": "golden_insect_box", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "crop_expert",
-      "title": "農業のエキスパート",
-      "titleEn": "Crop Expert",
-      "description": "全ての作物を育てましょう。",
-      "questType": "collection",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 12
-      },
-      "objectives": [
-        {
-          "id": "grow_all_crops",
-          "description": "全種類の作物を育てる",
-          "type": "complete_collection",
-          "targetCategory": "crop",
-          "targetAmount": 36,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1500,
-        "divineEssence": 25,
-        "coins": 8000,
-        "unlocks": ["master_gardener_title"],
-        "items": [
-          { "id": "legendary_seed_pack", "amount": 10 }
-        ]
-      }
-    },
-    {
-      "id": "divine_assembly",
-      "title": "神々の集い",
-      "titleEn": "Divine Assembly",
-      "description": "全ての神々を解放し、友好を築きましょう。",
-      "questType": "collection",
-      "difficulty": "mythical",
-      "requirements": {
-        "playerLevel": 20
-      },
-      "objectives": [
-        {
-          "id": "unlock_all_gods",
-          "description": "全ての神を解放する",
-          "type": "unlock_all_gods",
-          "targetAmount": 13,
-          "currentAmount": 0
-        },
-        {
-          "id": "friendship_level_5_all",
-          "description": "全ての神との友好度を5以上にする",
-          "type": "min_friendship_all",
-          "targetLevel": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 5000,
-        "divineEssence": 100,
-        "coins": 20000,
-        "unlocks": ["divine_assembly_blessing", "god_keeper_title"],
-        "specialReward": "All Gods' Eternal Blessing"
-      }
-    },
-    {
-      "id": "museum_curator",
-      "title": "博物館の学芸員",
-      "titleEn": "Museum Curator",
-      "description": "博物館のコレクションを完成させましょう。",
-      "questType": "collection",
-      "difficulty": "mythical",
-      "requirements": {
-        "playerLevel": 18
-      },
-      "objectives": [
-        {
-          "id": "donate_all_fish",
-          "description": "全ての魚を博物館に寄贈する",
-          "type": "museum_donate",
-          "targetCategory": "fish",
-          "targetAmount": 52,
-          "currentAmount": 0
-        },
-        {
-          "id": "donate_all_bugs",
-          "description": "全ての虫を博物館に寄贈する",
-          "type": "museum_donate",
-          "targetCategory": "bug",
-          "targetAmount": 82,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 3000,
-        "divineEssence": 50,
-        "coins": 15000,
-        "unlocks": ["museum_curator_title", "golden_plaque"],
-        "items": [
-          { "id": "museum_master_key", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "rare_collector",
-      "title": "レアコレクター",
-      "titleEn": "Rare Collector",
-      "description": "レア以上の収集品を100個集めましょう。",
-      "questType": "collection",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 10
-      },
-      "objectives": [
-        {
-          "id": "collect_rare_items",
-          "description": "レア以上のアイテムを100個収集する",
-          "type": "collect_rarity",
-          "minRarity": "rare",
-          "targetAmount": 100,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1000,
-        "divineEssence": 15,
-        "coins": 5000,
-        "items": [
-          { "id": "rare_item_magnet", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "legendary_hunter",
-      "title": "伝説のハンター",
-      "titleEn": "Legendary Hunter",
-      "description": "全ての伝説級の魚と虫を捕まえましょう。",
-      "questType": "collection",
-      "difficulty": "mythical",
-      "requirements": {
-        "playerLevel": 18
-      },
-      "objectives": [
-        {
-          "id": "catch_legendary_fish",
-          "description": "伝説の魚を全て釣る",
-          "type": "catch_rarity",
-          "targetCategory": "fish",
-          "targetRarity": "legendary",
-          "targetAmount": 4,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_legendary_bugs",
-          "description": "伝説の虫を全て捕まえる",
-          "type": "catch_rarity",
-          "targetCategory": "bug",
-          "targetRarity": "legendary",
-          "targetAmount": 6,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 2500,
-        "divineEssence": 40,
-        "coins": 12000,
-        "unlocks": ["legendary_hunter_title"],
-        "items": [
-          { "id": "legendary_lure", "amount": 10 }
-        ]
-      }
-    },
-    {
-      "id": "mythical_seeker",
-      "title": "神話の探求者",
-      "titleEn": "Mythical Seeker",
-      "description": "全ての神話級の収集品を手に入れましょう。",
-      "questType": "collection",
-      "difficulty": "mythical",
-      "requirements": {
-        "playerLevel": 20,
-        "gardenPurity": 100
-      },
-      "objectives": [
-        {
-          "id": "catch_mythical_fish",
-          "description": "神話の魚を全て釣る",
-          "type": "catch_rarity",
-          "targetCategory": "fish",
-          "targetRarity": "mythical",
-          "targetAmount": 2,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_mythical_bugs",
-          "description": "神話の虫を全て捕まえる",
-          "type": "catch_rarity",
-          "targetCategory": "bug",
-          "targetRarity": "mythical",
-          "targetAmount": 3,
-          "currentAmount": 0
-        },
-        {
-          "id": "grow_mythical_crops",
-          "description": "神話の作物を全て育てる",
-          "type": "grow_rarity",
-          "targetCategory": "crop",
-          "targetRarity": "mythical",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 10000,
-        "divineEssence": 200,
-        "coins": 50000,
-        "unlocks": ["mythical_seeker_title", "ultimate_blessing"],
-        "specialReward": "Garden of Eternity"
-      }
-    },
-    {
-      "id": "master_craftsman",
-      "title": "匠の技",
-      "titleEn": "Master Craftsman",
-      "description": "最高級の供物を作れる職人を目指しましょう。",
-      "questType": "challenge",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 15,
-        "totalCraftedOfferings": 50
-      },
-      "objectives": [
-        {
-          "id": "craft_rare_offerings",
-          "description": "レア以上の供物を10個作る",
-          "type": "craft_rarity",
-          "minRarity": "rare",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "craft_crystal_flower",
-          "description": "水晶の花を作る",
-          "type": "craft_offering",
-          "targetItem": "crystal_flower",
-          "targetAmount": 1,
-          "currentAmount": 0
-        },
-        {
-          "id": "max_crafting_queue",
-          "description": "同時に5つのクラフトを進行させる",
-          "type": "crafting_queue",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1000,
-        "divineEssence": 20,
-        "coins": 5000,
-        "unlocks": ["crystal_flower_recipe", "master_craftsman_title"],
-        "permanentBonus": {
-          "craftingSpeed": 20
-        }
-      }
-    },
-    {
-      "id": "purification_master",
-      "title": "浄化の達人",
-      "titleEn": "Purification Master",
-      "description": "浄化の技を極めましょう。",
-      "questType": "challenge",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 12,
-        "purificationPoints": 50000
-      },
-      "objectives": [
-        {
-          "id": "cleanse_1000_tiles",
-          "description": "タイルを1000個浄化する",
-          "type": "cleanse_tile",
-          "targetAmount": 1000,
-          "currentAmount": 0
-        },
-        {
-          "id": "max_garden_purity",
-          "description": "庭園浄化度を100にする",
-          "type": "garden_purity",
-          "targetAmount": 100,
-          "currentAmount": 0
-        },
-        {
-          "id": "earn_pp_total",
-          "description": "浄化ポイントを累計100000集める",
-          "type": "earn_purification_total",
-          "targetAmount": 100000,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 1500,
-        "divineEssence": 30,
-        "purificationPoints": 10000,
-        "unlocks": ["purification_master_title"],
-        "permanentBonus": {
-          "purificationEfficiency": 30
-        }
-      }
-    },
-    {
-      "id": "millionaire",
-      "title": "大富豪",
-      "titleEn": "Millionaire",
-      "description": "100万コインを貯めましょう。",
-      "questType": "challenge",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 18
-      },
-      "objectives": [
-        {
-          "id": "accumulate_coins",
-          "description": "1000000コインを所持する",
-          "type": "possess_coins",
-          "targetAmount": 1000000,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 2000,
-        "divineEssence": 25,
-        "unlocks": ["millionaire_title", "golden_statue"],
-        "items": [
-          { "id": "golden_trophy", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "speed_demon",
-      "title": "スピードマスター",
-      "titleEn": "Speed Master",
-      "description": "1日で100個の作物を収穫しましょう。",
-      "questType": "challenge",
-      "difficulty": "hard",
-      "requirements": {
-        "playerLevel": 10
-      },
-      "objectives": [
-        {
-          "id": "harvest_100_one_day",
-          "description": "1日で100個収穫する",
-          "type": "harvest_in_time",
-          "targetAmount": 100,
-          "timeLimit": 86400,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 800,
-        "coins": 2000,
-        "unlocks": ["speed_master_title"],
-        "items": [
-          { "id": "time_crystal", "amount": 5 }
-        ]
-      }
-    },
-    {
-      "id": "perfect_catch",
-      "title": "完璧な一釣り",
-      "titleEn": "Perfect Catch",
-      "description": "パーフェクトキャッチを100回達成しましょう。",
-      "questType": "challenge",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 8
-      },
-      "objectives": [
-        {
-          "id": "perfect_catches",
-          "description": "パーフェクトキャッチを100回する",
-          "type": "perfect_catch",
-          "targetAmount": 100,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "coins": 1500,
-        "items": [
-          { "id": "master_bait", "amount": 20 }
-        ]
-      }
-    },
-    {
-      "id": "garden_beautification",
-      "title": "美しき庭園",
-      "titleEn": "Garden Beautification",
-      "description": "装飾と植物で庭園を美しく飾りましょう。",
-      "questType": "side",
-      "difficulty": "easy",
-      "requirements": {
-        "playerLevel": 4
-      },
-      "objectives": [
-        {
-          "id": "place_decorations",
-          "description": "装飾品を5つ配置する",
-          "type": "place_decoration",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "plant_flowers",
-          "description": "花を10本植える",
-          "type": "plant_flower",
-          "targetAmount": 10,
-          "currentAmount": 0
-        },
-        {
-          "id": "beauty_rating",
-          "description": "庭園美化度を50にする",
-          "type": "garden_beauty",
-          "targetAmount": 50,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 150,
-        "coins": 400,
-        "items": [
-          { "id": "decorative_stone", "amount": 3 },
-          { "id": "rare_flower_seed", "amount": 5 }
-        ]
-      },
-      "repeatable": true,
-      "repeatCooldown": 86400
-    },
-    {
-      "id": "first_divine_essence",
-      "title": "最初の神性",
-      "titleEn": "First Divine Essence",
-      "description": "初めて神性エッセンスを手に入れましょう。",
-      "questType": "side",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 3
-      },
-      "objectives": [
-        {
-          "id": "obtain_essence",
-          "description": "神性エッセンスを1つ獲得する",
-          "type": "obtain_item",
-          "targetItem": "divine_essence",
-          "targetAmount": 1,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 100,
-        "divineEssence": 2
-      }
-    },
-    {
-      "id": "tool_upgrade",
-      "title": "道具の強化",
-      "titleEn": "Tool Upgrade",
-      "description": "道具をアップグレードして効率を上げましょう。",
-      "questType": "side",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 6
-      },
-      "objectives": [
-        {
-          "id": "upgrade_fishing_rod",
-          "description": "釣り竿をアップグレードする",
-          "type": "upgrade_tool",
-          "targetTool": "fishing_rod",
-          "targetLevel": 2,
-          "currentAmount": 0
-        },
-        {
-          "id": "upgrade_bug_net",
-          "description": "虫取り網をアップグレードする",
-          "type": "upgrade_tool",
-          "targetTool": "bug_net",
-          "targetLevel": 2,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 300,
-        "coins": 600,
-        "items": [
-          { "id": "tool_upgrade_kit", "amount": 2 }
-        ]
-      }
-    },
-    {
-      "id": "night_owl",
-      "title": "夜更かし",
-      "titleEn": "Night Owl",
-      "description": "夜の庭園で活動しましょう。",
-      "questType": "side",
-      "difficulty": "easy",
-      "requirements": {
-        "playerLevel": 5
-      },
-      "objectives": [
-        {
-          "id": "night_activities",
-          "description": "夜に30回活動する",
-          "type": "time_of_day_activity",
-          "targetTimeOfDay": "night",
-          "targetAmount": 30,
-          "currentAmount": 0
-        },
-        {
-          "id": "catch_night_bugs",
-          "description": "夜行性の虫を20匹捕まえる",
-          "type": "catch_in_time",
-          "targetTimeOfDay": "night",
-          "targetAmount": 20,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 250,
-        "coins": 500,
-        "items": [
-          { "id": "night_lantern", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "rainy_day_gardener",
-      "title": "雨の日の庭師",
-      "titleEn": "Rainy Day Gardener",
-      "description": "雨の日も庭園の手入れを欠かしません。",
-      "questType": "side",
-      "difficulty": "easy",
-      "requirements": {
-        "playerLevel": 4
-      },
-      "objectives": [
-        {
-          "id": "rainy_day_work",
-          "description": "雨の日に作業を20回行う",
-          "type": "weather_activity",
-          "targetWeather": "rain",
-          "targetAmount": 20,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 200,
-        "coins": 400,
-        "items": [
-          { "id": "raincoat", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "social_butterfly",
-      "title": "社交家",
-      "titleEn": "Social Butterfly",
-      "description": "多くの神々と交流しましょう。",
-      "questType": "side",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 10
-      },
-      "objectives": [
-        {
-          "id": "talk_to_gods",
-          "description": "5柱以上の神と会話する",
-          "type": "unique_god_dialogues",
-          "targetAmount": 5,
-          "currentAmount": 0
-        },
-        {
-          "id": "offer_to_gods",
-          "description": "5柱以上の神に供物を捧げる",
-          "type": "offer_to_unique_gods",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 400,
-        "divineEssence": 8,
-        "coins": 800
-      }
-    },
-    {
-      "id": "hoarder",
-      "title": "収集癖",
-      "titleEn": "Hoarder",
-      "description": "アイテムをたくさん集めましょう。",
-      "questType": "side",
-      "difficulty": "easy",
-      "requirements": {
-        "playerLevel": 5
-      },
-      "objectives": [
-        {
-          "id": "own_items",
-          "description": "500個のアイテムを所持する",
-          "type": "possess_items",
-          "targetAmount": 500,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 300,
-        "coins": 600,
-        "items": [
-          { "id": "storage_upgrade", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "seasonal_traveler",
-      "title": "四季の旅人",
-      "titleEn": "Seasonal Traveler",
-      "description": "全ての季節を経験しましょう。",
-      "questType": "side",
-      "difficulty": "beginner",
-      "requirements": {
-        "playerLevel": 1
-      },
-      "objectives": [
-        {
-          "id": "experience_seasons",
-          "description": "春夏秋冬を全て経験する",
-          "type": "experience_all_seasons",
-          "targetAmount": 4,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 200,
-        "coins": 400,
-        "items": [
-          { "id": "seasonal_calendar", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "weather_watcher",
-      "title": "天候観測者",
-      "titleEn": "Weather Watcher",
-      "description": "全ての天候を経験しましょう。",
-      "questType": "side",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 5
-      },
-      "objectives": [
-        {
-          "id": "experience_weather",
-          "description": "全ての天候パターンを経験する",
-          "type": "experience_all_weather",
-          "targetAmount": 5,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 300,
-        "coins": 600,
-        "items": [
-          { "id": "weather_vane", "amount": 1 }
-        ]
-      }
-    },
-    {
-      "id": "generous_soul",
-      "title": "寛大な心",
-      "titleEn": "Generous Soul",
-      "description": "多くの供物を神々に捧げましょう。",
-      "questType": "side",
-      "difficulty": "intermediate",
-      "requirements": {
-        "playerLevel": 8
-      },
-      "objectives": [
-        {
-          "id": "total_offerings",
-          "description": "供物を100個捧げる",
-          "type": "present_offering",
-          "targetAmount": 100,
-          "currentAmount": 0
-        }
-      ],
-      "rewards": {
-        "experience": 600,
-        "divineEssence": 15,
-        "coins": 1200
-      }
+    ],
+    "rewards": {
+      "coins": 100,
+      "experience": 50,
+      "items": [
+        {
+          "itemId": "seed_pack",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 1
     }
-  ]
-}
+  },
+  {
+    "id": "first_catch",
+    "name": "First Catch",
+    "nameJP": "初めての釣り",
+    "description": "釣り竿を使って魚を釣りましょう。",
+    "descriptionJP": "釣り竿を使って魚を釣りましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "catch_fish",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "魚を1匹釣る",
+        "descriptionJP": "魚を1匹釣る"
+      }
+    ],
+    "rewards": {
+      "coins": 80,
+      "experience": 40,
+      "items": [
+        {
+          "itemId": "fishing_bait",
+          "amount": 10
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 1
+    }
+  },
+  {
+    "id": "bug_catching_basics",
+    "name": "Bug Catching Basics",
+    "nameJP": "虫取り入門",
+    "description": "虫取り網で虫を捕まえましょう。",
+    "descriptionJP": "虫取り網で虫を捕まえましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "catch_bug",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "虫を1匹捕まえる",
+        "descriptionJP": "虫を1匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 80,
+      "experience": 40
+    },
+    "unlockConditions": {
+      "minLevel": 1
+    }
+  },
+  {
+    "id": "learn_purification",
+    "name": "Purification Basics",
+    "nameJP": "浄化の基礎",
+    "description": "浄化システムを学び、庭園の汚染を取り除く方法を知りましょう。",
+    "descriptionJP": "浄化システムを学び、庭園の汚染を取り除く方法を知りましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "タイルを浄化する",
+        "descriptionJP": "タイルを浄化する"
+      }
+    ],
+    "rewards": {
+      "experience": 60
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "crafting_introduction",
+    "name": "Crafting Introduction",
+    "nameJP": "クラフト入門",
+    "description": "クラフトシステムを使ってアイテムを作りましょう。",
+    "descriptionJP": "クラフトシステムを使ってアイテムを作りましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "アイテムを1つ作る",
+        "descriptionJP": "アイテムを1つ作る"
+      }
+    ],
+    "rewards": {
+      "coins": 100,
+      "experience": 50,
+      "items": [
+        {
+          "itemId": "crafting_materials",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "expanding_garden",
+    "name": "Expanding the Garden",
+    "nameJP": "庭を広げよう",
+    "description": "庭のタイルを増やして、より多くの作物を育てられるようにしましょう。",
+    "descriptionJP": "庭のタイルを増やして、より多くの作物を育てられるようにしましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "新しいタイルを3つ開放する",
+        "descriptionJP": "新しいタイルを3つ開放する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "3種類の異なる作物を植える",
+        "descriptionJP": "3種類の異なる作物を植える"
+      }
+    ],
+    "rewards": {
+      "coins": 200,
+      "experience": 100,
+      "items": [
+        {
+          "itemId": "fertilizer",
+          "amount": 10
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "first_purification",
+    "name": "First Purification",
+    "nameJP": "最初の浄化",
+    "description": "浄化ポイントを集めて、庭園の汚染を取り除きましょう。",
+    "descriptionJP": "浄化ポイントを集めて、庭園の汚染を取り除きましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "浄化ポイントを100集める",
+        "descriptionJP": "浄化ポイントを100集める"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "汚染されたタイルを浄化する",
+        "descriptionJP": "汚染されたタイルを浄化する"
+      }
+    ],
+    "rewards": {
+      "coins": 300,
+      "experience": 150,
+      "divineEssence": 1
+    },
+    "unlockConditions": {
+      "minLevel": 3
+    }
+  },
+  {
+    "id": "meet_first_god",
+    "name": "Meeting the Gods",
+    "nameJP": "神との出会い",
+    "description": "初めて神を庭に迎え、供物を捧げましょう。",
+    "descriptionJP": "初めて神を庭に迎え、供物を捧げましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "供物を作る",
+        "descriptionJP": "供物を作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "神に供物を捧げる",
+        "descriptionJP": "神に供物を捧げる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "神と会話する",
+        "descriptionJP": "神と会話する"
+      }
+    ],
+    "rewards": {
+      "coins": 500,
+      "experience": 300,
+      "divineEssence": 3,
+      "friendship": {
+        "godId": "mizuki",
+        "amount": 100
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "awakening_nature",
+    "name": "Nature's Awakening",
+    "nameJP": "自然の目覚め",
+    "description": "瑞樹との絆を深め、庭園に生命力を取り戻しましょう。",
+    "descriptionJP": "瑞樹との絆を深め、庭園に生命力を取り戻しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "花を10本植える",
+        "descriptionJP": "花を10本植える"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "瑞樹との友好度を3にする",
+        "descriptionJP": "瑞樹との友好度を3にする"
+      }
+    ],
+    "rewards": {
+      "experience": 400,
+      "divineEssence": 5
+    },
+    "unlockConditions": {
+      "minLevel": 6
+    }
+  },
+  {
+    "id": "trial_of_fire",
+    "name": "Trial of Fire",
+    "nameJP": "炎の試練",
+    "description": "暁の出す試練に挑み、炎の力を証明しましょう。",
+    "descriptionJP": "暁の出す試練に挑み、炎の力を証明しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "高汚染タイルを10個浄化する",
+        "descriptionJP": "高汚染タイルを10個浄化する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "炎の結晶を作る",
+        "descriptionJP": "炎の結晶を作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "暁に炎の結晶を捧げる",
+        "descriptionJP": "暁に炎の結晶を捧げる"
+      }
+    ],
+    "rewards": {
+      "experience": 500,
+      "divineEssence": 10,
+      "friendship": {
+        "godId": "akatsuki",
+        "amount": 500
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 7
+    }
+  },
+  {
+    "id": "goddess_of_light",
+    "name": "Goddess of Light",
+    "nameJP": "光の女神",
+    "description": "天照大神を庭園に迎える準備をしましょう。",
+    "descriptionJP": "天照大神を庭園に迎える準備をしましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "ヒマワリを20本植える",
+        "descriptionJP": "ヒマワリを20本植える"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 90,
+        "currentAmount": 0,
+        "description": "庭園浄化度を90にする",
+        "descriptionJP": "庭園浄化度を90にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "神鏡の供物を作る",
+        "descriptionJP": "神鏡の供物を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 800,
+      "divineEssence": 15,
+      "friendship": {
+        "godId": "amaterasu",
+        "amount": 300
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 12
+    }
+  },
+  {
+    "id": "harvest_god_blessing",
+    "name": "Harvest God's Blessing",
+    "nameJP": "豊穣の祝福",
+    "description": "稲荷神を迎え、豊かな収穫の祝福を受けましょう。",
+    "descriptionJP": "稲荷神を迎え、豊かな収穫の祝福を受けましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "米を30個収穫する",
+        "descriptionJP": "米を30個収穫する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5000,
+        "currentAmount": 0,
+        "description": "5000コインを稼ぐ",
+        "descriptionJP": "5000コインを稼ぐ"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "稲荷寿司を作る",
+        "descriptionJP": "稲荷寿司を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 600,
+      "divineEssence": 8,
+      "friendship": {
+        "godId": "inari",
+        "amount": 400
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  },
+  {
+    "id": "storm_awakening",
+    "name": "Storm Awakening",
+    "nameJP": "嵐の目覚め",
+    "description": "須佐之男命を呼び覚まし、嵐の力を手に入れましょう。",
+    "descriptionJP": "須佐之男命を呼び覚まし、嵐の力を手に入れましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "嵐を5回経験する",
+        "descriptionJP": "嵐を5回経験する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "嵐の時に魚を10匹釣る",
+        "descriptionJP": "嵐の時に魚を10匹釣る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "嵐の結晶を作る",
+        "descriptionJP": "嵐の結晶を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 900,
+      "divineEssence": 20,
+      "friendship": {
+        "godId": "susanoo",
+        "amount": 500
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "moon_pilgrimage",
+    "name": "Pilgrimage to the Moon",
+    "nameJP": "月への巡礼",
+    "description": "すべての月の神々と友好を深め、月読の降臨を願いましょう。",
+    "descriptionJP": "すべての月の神々と友好を深め、月読の降臨を願いましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "白銀との友好度を最大にする",
+        "descriptionJP": "白銀との友好度を最大にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "古代の巻物を作る",
+        "descriptionJP": "古代の巻物を作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "神性エッセンスを100集める",
+        "descriptionJP": "神性エッセンスを100集める"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "満月の夜に供物を捧げる",
+        "descriptionJP": "満月の夜に供物を捧げる"
+      }
+    ],
+    "rewards": {
+      "coins": 10000,
+      "experience": 5000,
+      "divineEssence": 100
+    },
+    "unlockConditions": {
+      "minLevel": 20
+    }
+  },
+  {
+    "id": "daily_harvest",
+    "name": "Daily Harvest",
+    "nameJP": "日々の収穫",
+    "description": "毎日の収穫を欠かさず行いましょう。",
+    "descriptionJP": "毎日の収穫を欠かさず行いましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "作物を10個収穫する",
+        "descriptionJP": "作物を10個収穫する"
+      }
+    ],
+    "rewards": {
+      "coins": 100,
+      "experience": 50,
+      "items": [
+        {
+          "itemId": "random_seed",
+          "amount": 3
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 1
+    }
+  },
+  {
+    "id": "daily_fishing",
+    "name": "Daily Fishing",
+    "nameJP": "日々の釣り",
+    "description": "毎日魚を釣って新鮮な食材を手に入れましょう。",
+    "descriptionJP": "毎日魚を釣って新鮮な食材を手に入れましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "catch_fish",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "魚を5匹釣る",
+        "descriptionJP": "魚を5匹釣る"
+      }
+    ],
+    "rewards": {
+      "coins": 120,
+      "experience": 60,
+      "items": [
+        {
+          "itemId": "fishing_bait",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "daily_bug_hunt",
+    "name": "Daily Bug Hunt",
+    "nameJP": "日々の虫取り",
+    "description": "毎日虫を捕まえてコレクションを充実させましょう。",
+    "descriptionJP": "毎日虫を捕まえてコレクションを充実させましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "catch_bug",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "虫を5匹捕まえる",
+        "descriptionJP": "虫を5匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 120,
+      "experience": 60
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "daily_purification",
+    "name": "Daily Purification",
+    "nameJP": "日々の浄化",
+    "description": "毎日庭園を清めて美しく保ちましょう。",
+    "descriptionJP": "毎日庭園を清めて美しく保ちましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "タイルを10個浄化する",
+        "descriptionJP": "タイルを10個浄化する"
+      }
+    ],
+    "rewards": {
+      "experience": 70,
+      "divineEssence": 1
+    },
+    "unlockConditions": {
+      "minLevel": 3
+    }
+  },
+  {
+    "id": "daily_offering",
+    "name": "Daily Offering",
+    "nameJP": "日々の供物",
+    "description": "毎日神々に供物を捧げましょう。",
+    "descriptionJP": "毎日神々に供物を捧げましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "供物を3つ捧げる",
+        "descriptionJP": "供物を3つ捧げる"
+      }
+    ],
+    "rewards": {
+      "coins": 150,
+      "experience": 80,
+      "divineEssence": 2
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "daily_gardener",
+    "name": "Gardener's Daily Routine",
+    "nameJP": "庭師の日課",
+    "description": "植物に水をやり、庭を手入れしましょう。",
+    "descriptionJP": "植物に水をやり、庭を手入れしましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "植物に20回水をやる",
+        "descriptionJP": "植物に20回水をやる"
+      }
+    ],
+    "rewards": {
+      "coins": 100,
+      "experience": 50
+    },
+    "unlockConditions": {
+      "minLevel": 2
+    }
+  },
+  {
+    "id": "daily_crafter",
+    "name": "Crafter's Daily Routine",
+    "nameJP": "職人の日課",
+    "description": "毎日何かを作って技術を磨きましょう。",
+    "descriptionJP": "毎日何かを作って技術を磨きましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "アイテムを5つ作る",
+        "descriptionJP": "アイテムを5つ作る"
+      }
+    ],
+    "rewards": {
+      "coins": 180,
+      "experience": 90,
+      "items": [
+        {
+          "itemId": "crafting_materials",
+          "amount": 3
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "daily_explorer",
+    "name": "Explorer's Daily Routine",
+    "nameJP": "探検家の日課",
+    "description": "庭園の各エリアを訪れて資源を集めましょう。",
+    "descriptionJP": "庭園の各エリアを訪れて資源を集めましょう。",
+    "type": "daily",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "5つの異なるエリアを訪れる",
+        "descriptionJP": "5つの異なるエリアを訪れる"
+      }
+    ],
+    "rewards": {
+      "coins": 110,
+      "experience": 55,
+      "items": [
+        {
+          "itemId": "mystery_box",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 3
+    }
+  },
+  {
+    "id": "weekly_purification",
+    "name": "Weekly Purification Goal",
+    "nameJP": "週間浄化目標",
+    "description": "今週の浄化ノルマを達成しましょう。",
+    "descriptionJP": "今週の浄化ノルマを達成しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1000,
+        "currentAmount": 0,
+        "description": "浄化ポイントを1000集める",
+        "descriptionJP": "浄化ポイントを1000集める"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 50,
+        "currentAmount": 0,
+        "description": "タイルを50個浄化する",
+        "descriptionJP": "タイルを50個浄化する"
+      }
+    ],
+    "rewards": {
+      "coins": 1000,
+      "experience": 500,
+      "divineEssence": 5
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "weekly_collector",
+    "name": "Weekly Collection Goal",
+    "nameJP": "週間収集目標",
+    "description": "今週の収集ノルマを達成しましょう。",
+    "descriptionJP": "今週の収集ノルマを達成しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "catch_fish",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "魚を30匹釣る",
+        "descriptionJP": "魚を30匹釣る"
+      },
+      {
+        "type": "catch_bug",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "虫を30匹捕まえる",
+        "descriptionJP": "虫を30匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 1200,
+      "experience": 600,
+      "items": [
+        {
+          "itemId": "premium_bait",
+          "amount": 10
+        },
+        {
+          "itemId": "bug_net_upgrade",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "weekly_farmer",
+    "name": "Weekly Farming Goal",
+    "nameJP": "週間農業目標",
+    "description": "今週の農業ノルマを達成しましょう。",
+    "descriptionJP": "今週の農業ノルマを達成しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "作物を100個収穫する",
+        "descriptionJP": "作物を100個収穫する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 50,
+        "currentAmount": 0,
+        "description": "種を50個植える",
+        "descriptionJP": "種を50個植える"
+      }
+    ],
+    "rewards": {
+      "coins": 1100,
+      "experience": 550,
+      "items": [
+        {
+          "itemId": "rare_seed_pack",
+          "amount": 5
+        },
+        {
+          "itemId": "golden_fertilizer",
+          "amount": 10
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "weekly_devotee",
+    "name": "Weekly Devotion Goal",
+    "nameJP": "週間奉仕目標",
+    "description": "今週の供物奉納ノルマを達成しましょう。",
+    "descriptionJP": "今週の供物奉納ノルマを達成しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "供物を20個捧げる",
+        "descriptionJP": "供物を20個捧げる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 500,
+        "currentAmount": 0,
+        "description": "任意の神との友好度を500上げる",
+        "descriptionJP": "任意の神との友好度を500上げる"
+      }
+    ],
+    "rewards": {
+      "coins": 1500,
+      "experience": 700,
+      "divineEssence": 10
+    },
+    "unlockConditions": {
+      "minLevel": 6
+    }
+  },
+  {
+    "id": "spring_festival",
+    "name": "Spring Festival",
+    "nameJP": "春祭り",
+    "description": "桜の季節を祝い、花々を神々に捧げましょう。",
+    "descriptionJP": "桜の季節を祝い、花々を神々に捧げましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "桜の花を10本植える",
+        "descriptionJP": "桜の花を10本植える"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "桜蝶を5匹捕まえる",
+        "descriptionJP": "桜蝶を5匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "experience": 400,
+      "divineEssence": 5,
+      "items": [
+        {
+          "itemId": "sakura_petal",
+          "amount": 20
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "summer_solstice",
+    "name": "Summer Solstice Festival",
+    "nameJP": "夏至の祝祭",
+    "description": "最も日が長い日を祝い、太陽の女神に感謝しましょう。",
+    "descriptionJP": "最も日が長い日を祝い、太陽の女神に感謝しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "ヒマワリを30個収穫する",
+        "descriptionJP": "ヒマワリを30個収穫する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 50,
+        "currentAmount": 0,
+        "description": "夏の虫を50匹捕まえる",
+        "descriptionJP": "夏の虫を50匹捕まえる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "天照に供物を5つ捧げる",
+        "descriptionJP": "天照に供物を5つ捧げる"
+      }
+    ],
+    "rewards": {
+      "experience": 800,
+      "divineEssence": 15,
+      "friendship": {
+        "godId": "amaterasu",
+        "amount": 500
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  },
+  {
+    "id": "moon_festival",
+    "name": "Moon Viewing Festival",
+    "nameJP": "月見の宴",
+    "description": "満月の夜、月見団子を作って月の女神をおもてなししましょう。",
+    "descriptionJP": "満月の夜、月見団子を作って月の女神をおもてなししましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "米を5つ集める",
+        "descriptionJP": "米を5つ集める"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "月見団子を作る",
+        "descriptionJP": "月見団子を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 200,
+      "divineEssence": 2,
+      "friendship": {
+        "godId": "shirogane",
+        "amount": 200
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "harvest_moon",
+    "name": "Harvest Moon",
+    "nameJP": "収穫月",
+    "description": "秋の収穫を祝い、稲荷神に感謝しましょう。",
+    "descriptionJP": "秋の収穫を祝い、稲荷神に感謝しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "秋の作物を100個収穫する",
+        "descriptionJP": "秋の作物を100個収穫する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "稲荷に供物を10個捧げる",
+        "descriptionJP": "稲荷に供物を10個捧げる"
+      }
+    ],
+    "rewards": {
+      "coins": 2000,
+      "experience": 600,
+      "divineEssence": 8,
+      "friendship": {
+        "godId": "inari",
+        "amount": 400
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 6
+    }
+  },
+  {
+    "id": "winter_solstice",
+    "name": "Winter Solstice Silence",
+    "nameJP": "冬至の静寂",
+    "description": "最も夜が長い日、雪女と共に冬の美しさを味わいましょう。",
+    "descriptionJP": "最も夜が長い日、雪女と共に冬の美しさを味わいましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "冬蛾を3匹捕まえる",
+        "descriptionJP": "冬蛾を3匹捕まえる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "氷の結晶を5つ作る",
+        "descriptionJP": "氷の結晶を5つ作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "雪女と会う",
+        "descriptionJP": "雪女と会う"
+      }
+    ],
+    "rewards": {
+      "experience": 500,
+      "divineEssence": 7,
+      "friendship": {
+        "godId": "yuki_onna",
+        "amount": 300
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 7
+    }
+  },
+  {
+    "id": "new_year_celebration",
+    "name": "New Year Celebration",
+    "nameJP": "新年の祝い",
+    "description": "新しい年を迎え、全ての神々に感謝を捧げましょう。",
+    "descriptionJP": "新しい年を迎え、全ての神々に感謝を捧げましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "全ての解放済み神に供物を捧げる",
+        "descriptionJP": "全ての解放済み神に供物を捧げる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "神聖な米を10個作る",
+        "descriptionJP": "神聖な米を10個作る"
+      }
+    ],
+    "rewards": {
+      "coins": 5000,
+      "experience": 1000,
+      "divineEssence": 20,
+      "items": [
+        {
+          "itemId": "lucky_charm",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "firefly_night",
+    "name": "Firefly Night",
+    "nameJP": "蛍の夜",
+    "description": "夏の夜、幻想的な蛍を集めましょう。",
+    "descriptionJP": "夏の夜、幻想的な蛍を集めましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "ホタルを20匹捕まえる",
+        "descriptionJP": "ホタルを20匹捕まえる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "金蛍を1匹捕まえる",
+        "descriptionJP": "金蛍を1匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 900,
+      "experience": 450,
+      "items": [
+        {
+          "itemId": "firefly_lantern",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 6
+    }
+  },
+  {
+    "id": "cherry_blossom_viewing",
+    "name": "Cherry Blossom Viewing",
+    "nameJP": "花見",
+    "description": "満開の桜の下で宴を開きましょう。",
+    "descriptionJP": "満開の桜の下で宴を開きましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "桜の木を5本植える",
+        "descriptionJP": "桜の木を5本植える"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "3柱の神を庭に招く",
+        "descriptionJP": "3柱の神を庭に招く"
+      }
+    ],
+    "rewards": {
+      "experience": 300,
+      "divineEssence": 3,
+      "items": [
+        {
+          "itemId": "sakura_sake",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "mizuki_friendship",
+    "name": "Bond with Mizuki",
+    "nameJP": "瑞樹との絆",
+    "description": "森の精霊、瑞樹と深い友情を築きましょう。",
+    "descriptionJP": "森の精霊、瑞樹と深い友情を築きましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "瑞樹との友好度を5にする",
+        "descriptionJP": "瑞樹との友好度を5にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "瑞樹の好きな花を30本植える",
+        "descriptionJP": "瑞樹の好きな花を30本植える"
+      }
+    ],
+    "rewards": {
+      "experience": 400,
+      "divineEssence": 5,
+      "friendship": {
+        "godId": "mizuki",
+        "amount": 300
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "akatsuki_trial",
+    "name": "Akatsuki's Training",
+    "nameJP": "暁の修行",
+    "description": "炎の番人、暁から力を学びましょう。",
+    "descriptionJP": "炎の番人、暁から力を学びましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 7,
+        "currentAmount": 0,
+        "description": "暁との友好度を7にする",
+        "descriptionJP": "暁との友好度を7にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "炎の浄化を100回行う",
+        "descriptionJP": "炎の浄化を100回行う"
+      }
+    ],
+    "rewards": {
+      "experience": 700,
+      "divineEssence": 12,
+      "friendship": {
+        "godId": "akatsuki",
+        "amount": 500
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  },
+  {
+    "id": "shirogane_moonlight",
+    "name": "Shirogane's Moonlight",
+    "nameJP": "白銀の月光",
+    "description": "月の守護神、白銀と共に満月の夜を過ごしましょう。",
+    "descriptionJP": "月の守護神、白銀と共に満月の夜を過ごしましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 8,
+        "currentAmount": 0,
+        "description": "白銀との友好度を8にする",
+        "descriptionJP": "白銀との友好度を8にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "月魚を5匹釣る",
+        "descriptionJP": "月魚を5匹釣る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "満月の夜に供物を10個捧げる",
+        "descriptionJP": "満月の夜に供物を10個捧げる"
+      }
+    ],
+    "rewards": {
+      "experience": 800,
+      "divineEssence": 15,
+      "friendship": {
+        "godId": "shirogane",
+        "amount": 600
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "amaterasu_radiance",
+    "name": "Amaterasu's Radiance",
+    "nameJP": "天照の光輝",
+    "description": "太陽の女神、天照の祝福を最大限に受けましょう。",
+    "descriptionJP": "太陽の女神、天照の祝福を最大限に受けましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "天照との友好度を最大にする",
+        "descriptionJP": "天照との友好度を最大にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "庭園浄化度を100にする",
+        "descriptionJP": "庭園浄化度を100にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "神鏡を作る",
+        "descriptionJP": "神鏡を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 1500,
+      "divineEssence": 30,
+      "friendship": {
+        "godId": "amaterasu",
+        "amount": 1000
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 14
+    }
+  },
+  {
+    "id": "inari_prosperity",
+    "name": "Inari's Prosperity",
+    "nameJP": "稲荷の繁栄",
+    "description": "五穀豊穣の神、稲荷の加護で富を築きましょう。",
+    "descriptionJP": "五穀豊穣の神、稲荷の加護で富を築きましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 6,
+        "currentAmount": 0,
+        "description": "稲荷との友好度を6にする",
+        "descriptionJP": "稲荷との友好度を6にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10000,
+        "currentAmount": 0,
+        "description": "10000コインを稼ぐ",
+        "descriptionJP": "10000コインを稼ぐ"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 200,
+        "currentAmount": 0,
+        "description": "米を200個収穫する",
+        "descriptionJP": "米を200個収穫する"
+      }
+    ],
+    "rewards": {
+      "coins": 5000,
+      "experience": 900,
+      "divineEssence": 10,
+      "friendship": {
+        "godId": "inari",
+        "amount": 700
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 9
+    }
+  },
+  {
+    "id": "susanoo_tempest",
+    "name": "Susanoo's Tempest",
+    "nameJP": "須佐之男の暴風",
+    "description": "嵐の神、須佐之男の荒々しい力を理解しましょう。",
+    "descriptionJP": "嵐の神、須佐之男の荒々しい力を理解しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 8,
+        "currentAmount": 0,
+        "description": "須佐之男との友好度を8にする",
+        "descriptionJP": "須佐之男との友好度を8にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "嵐を10回経験する",
+        "descriptionJP": "嵐を10回経験する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "オオクワガタを3匹捕まえる",
+        "descriptionJP": "オオクワガタを3匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "experience": 1200,
+      "divineEssence": 20,
+      "friendship": {
+        "godId": "susanoo",
+        "amount": 800
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 12
+    }
+  },
+  {
+    "id": "benzaiten_artistry",
+    "name": "Benzaiten's Artistry",
+    "nameJP": "弁財天の芸術",
+    "description": "芸術と水の女神、弁財天から美の真髄を学びましょう。",
+    "descriptionJP": "芸術と水の女神、弁財天から美の真髄を学びましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 7,
+        "currentAmount": 0,
+        "description": "弁財天との友好度を7にする",
+        "descriptionJP": "弁財天との友好度を7にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 150,
+        "currentAmount": 0,
+        "description": "庭園美化度を150にする",
+        "descriptionJP": "庭園美化度を150にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 50,
+        "currentAmount": 0,
+        "description": "高級な花を50本植える",
+        "descriptionJP": "高級な花を50本植える"
+      }
+    ],
+    "rewards": {
+      "experience": 1000,
+      "divineEssence": 18,
+      "friendship": {
+        "godId": "benzaiten",
+        "amount": 700
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 13
+    }
+  },
+  {
+    "id": "ebisu_fortune",
+    "name": "Ebisu's Fortune",
+    "nameJP": "恵比寿の福運",
+    "description": "漁業と商売の神、恵比寿から富と幸運を授かりましょう。",
+    "descriptionJP": "漁業と商売の神、恵比寿から富と幸運を授かりましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "恵比寿との友好度を5にする",
+        "descriptionJP": "恵比寿との友好度を5にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "鯛を10匹釣る",
+        "descriptionJP": "鯛を10匹釣る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "魚を売って5000コイン稼ぐ",
+        "descriptionJP": "魚を売って5000コイン稼ぐ"
+      }
+    ],
+    "rewards": {
+      "coins": 3000,
+      "experience": 600,
+      "divineEssence": 8,
+      "friendship": {
+        "godId": "ebisu",
+        "amount": 500
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 7
+    }
+  },
+  {
+    "id": "fujin_freedom",
+    "name": "Fujin's Freedom",
+    "nameJP": "風神の自由",
+    "description": "風の神、風神と共に自由を謳歌しましょう。",
+    "descriptionJP": "風の神、風神と共に自由を謳歌しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 6,
+        "currentAmount": 0,
+        "description": "風神との友好度を6にする",
+        "descriptionJP": "風神との友好度を6にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "飛行する虫を100匹捕まえる",
+        "descriptionJP": "飛行する虫を100匹捕まえる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "風鈴を10個作る",
+        "descriptionJP": "風鈴を10個作る"
+      }
+    ],
+    "rewards": {
+      "experience": 750,
+      "divineEssence": 12,
+      "friendship": {
+        "godId": "fujin",
+        "amount": 600
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 9
+    }
+  },
+  {
+    "id": "yuki_onna_winter_bond",
+    "name": "Yuki-Onna's Winter Bond",
+    "nameJP": "雪女の冬の絆",
+    "description": "雪と氷の精霊、雪女の孤独を癒しましょう。",
+    "descriptionJP": "雪と氷の精霊、雪女の孤独を癒しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 7,
+        "currentAmount": 0,
+        "description": "雪女との友好度を7にする",
+        "descriptionJP": "雪女との友好度を7にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "冬を30日間過ごす",
+        "descriptionJP": "冬を30日間過ごす"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "温かいお茶を作る",
+        "descriptionJP": "温かいお茶を作る"
+      }
+    ],
+    "rewards": {
+      "experience": 800,
+      "divineEssence": 14,
+      "friendship": {
+        "godId": "yuki_onna",
+        "amount": 700
+      }
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  },
+  {
+    "id": "fish_master",
+    "name": "Fishing Master",
+    "nameJP": "釣り名人",
+    "description": "全ての魚をコレクションに加えましょう。",
+    "descriptionJP": "全ての魚をコレクションに加えましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 52,
+        "currentAmount": 0,
+        "description": "全種類の魚を釣る",
+        "descriptionJP": "全種類の魚を釣る"
+      }
+    ],
+    "rewards": {
+      "coins": 10000,
+      "experience": 2000,
+      "divineEssence": 30,
+      "items": [
+        {
+          "itemId": "golden_tackle_box",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 15
+    }
+  },
+  {
+    "id": "bug_collector",
+    "name": "Bug Collector",
+    "nameJP": "虫博士",
+    "description": "全ての虫をコレクションに加えましょう。",
+    "descriptionJP": "全ての虫をコレクションに加えましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 82,
+        "currentAmount": 0,
+        "description": "全種類の虫を捕まえる",
+        "descriptionJP": "全種類の虫を捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 10000,
+      "experience": 2000,
+      "divineEssence": 30,
+      "items": [
+        {
+          "itemId": "golden_insect_box",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 15
+    }
+  },
+  {
+    "id": "crop_expert",
+    "name": "Crop Expert",
+    "nameJP": "農業のエキスパート",
+    "description": "全ての作物を育てましょう。",
+    "descriptionJP": "全ての作物を育てましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 36,
+        "currentAmount": 0,
+        "description": "全種類の作物を育てる",
+        "descriptionJP": "全種類の作物を育てる"
+      }
+    ],
+    "rewards": {
+      "coins": 8000,
+      "experience": 1500,
+      "divineEssence": 25,
+      "items": [
+        {
+          "itemId": "legendary_seed_pack",
+          "amount": 10
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 12
+    }
+  },
+  {
+    "id": "divine_assembly",
+    "name": "Divine Assembly",
+    "nameJP": "神々の集い",
+    "description": "全ての神々を解放し、友好を築きましょう。",
+    "descriptionJP": "全ての神々を解放し、友好を築きましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 13,
+        "currentAmount": 0,
+        "description": "全ての神を解放する",
+        "descriptionJP": "全ての神を解放する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "全ての神との友好度を5以上にする",
+        "descriptionJP": "全ての神との友好度を5以上にする"
+      }
+    ],
+    "rewards": {
+      "coins": 20000,
+      "experience": 5000,
+      "divineEssence": 100
+    },
+    "unlockConditions": {
+      "minLevel": 20
+    }
+  },
+  {
+    "id": "museum_curator",
+    "name": "Museum Curator",
+    "nameJP": "博物館の学芸員",
+    "description": "博物館のコレクションを完成させましょう。",
+    "descriptionJP": "博物館のコレクションを完成させましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 52,
+        "currentAmount": 0,
+        "description": "全ての魚を博物館に寄贈する",
+        "descriptionJP": "全ての魚を博物館に寄贈する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 82,
+        "currentAmount": 0,
+        "description": "全ての虫を博物館に寄贈する",
+        "descriptionJP": "全ての虫を博物館に寄贈する"
+      }
+    ],
+    "rewards": {
+      "coins": 15000,
+      "experience": 3000,
+      "divineEssence": 50,
+      "items": [
+        {
+          "itemId": "museum_master_key",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 18
+    }
+  },
+  {
+    "id": "rare_collector",
+    "name": "Rare Collector",
+    "nameJP": "レアコレクター",
+    "description": "レア以上の収集品を100個集めましょう。",
+    "descriptionJP": "レア以上の収集品を100個集めましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "レア以上のアイテムを100個収集する",
+        "descriptionJP": "レア以上のアイテムを100個収集する"
+      }
+    ],
+    "rewards": {
+      "coins": 5000,
+      "experience": 1000,
+      "divineEssence": 15,
+      "items": [
+        {
+          "itemId": "rare_item_magnet",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "legendary_hunter",
+    "name": "Legendary Hunter",
+    "nameJP": "伝説のハンター",
+    "description": "全ての伝説級の魚と虫を捕まえましょう。",
+    "descriptionJP": "全ての伝説級の魚と虫を捕まえましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 4,
+        "currentAmount": 0,
+        "description": "伝説の魚を全て釣る",
+        "descriptionJP": "伝説の魚を全て釣る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 6,
+        "currentAmount": 0,
+        "description": "伝説の虫を全て捕まえる",
+        "descriptionJP": "伝説の虫を全て捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 12000,
+      "experience": 2500,
+      "divineEssence": 40,
+      "items": [
+        {
+          "itemId": "legendary_lure",
+          "amount": 10
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 18
+    }
+  },
+  {
+    "id": "mythical_seeker",
+    "name": "Mythical Seeker",
+    "nameJP": "神話の探求者",
+    "description": "全ての神話級の収集品を手に入れましょう。",
+    "descriptionJP": "全ての神話級の収集品を手に入れましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 2,
+        "currentAmount": 0,
+        "description": "神話の魚を全て釣る",
+        "descriptionJP": "神話の魚を全て釣る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 3,
+        "currentAmount": 0,
+        "description": "神話の虫を全て捕まえる",
+        "descriptionJP": "神話の虫を全て捕まえる"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "神話の作物を全て育てる",
+        "descriptionJP": "神話の作物を全て育てる"
+      }
+    ],
+    "rewards": {
+      "coins": 50000,
+      "experience": 10000,
+      "divineEssence": 200
+    },
+    "unlockConditions": {
+      "minLevel": 20
+    }
+  },
+  {
+    "id": "master_craftsman",
+    "name": "Master Craftsman",
+    "nameJP": "匠の技",
+    "description": "最高級の供物を作れる職人を目指しましょう。",
+    "descriptionJP": "最高級の供物を作れる職人を目指しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "レア以上の供物を10個作る",
+        "descriptionJP": "レア以上の供物を10個作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "水晶の花を作る",
+        "descriptionJP": "水晶の花を作る"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "同時に5つのクラフトを進行させる",
+        "descriptionJP": "同時に5つのクラフトを進行させる"
+      }
+    ],
+    "rewards": {
+      "coins": 5000,
+      "experience": 1000,
+      "divineEssence": 20
+    },
+    "unlockConditions": {
+      "minLevel": 15
+    }
+  },
+  {
+    "id": "purification_master",
+    "name": "Purification Master",
+    "nameJP": "浄化の達人",
+    "description": "浄化の技を極めましょう。",
+    "descriptionJP": "浄化の技を極めましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1000,
+        "currentAmount": 0,
+        "description": "タイルを1000個浄化する",
+        "descriptionJP": "タイルを1000個浄化する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "庭園浄化度を100にする",
+        "descriptionJP": "庭園浄化度を100にする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 100000,
+        "currentAmount": 0,
+        "description": "浄化ポイントを累計100000集める",
+        "descriptionJP": "浄化ポイントを累計100000集める"
+      }
+    ],
+    "rewards": {
+      "experience": 1500,
+      "divineEssence": 30
+    },
+    "unlockConditions": {
+      "minLevel": 12
+    }
+  },
+  {
+    "id": "millionaire",
+    "name": "Millionaire",
+    "nameJP": "大富豪",
+    "description": "100万コインを貯めましょう。",
+    "descriptionJP": "100万コインを貯めましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1000000,
+        "currentAmount": 0,
+        "description": "1000000コインを所持する",
+        "descriptionJP": "1000000コインを所持する"
+      }
+    ],
+    "rewards": {
+      "experience": 2000,
+      "divineEssence": 25,
+      "items": [
+        {
+          "itemId": "golden_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 18
+    }
+  },
+  {
+    "id": "speed_demon",
+    "name": "Speed Master",
+    "nameJP": "スピードマスター",
+    "description": "1日で100個の作物を収穫しましょう。",
+    "descriptionJP": "1日で100個の作物を収穫しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "1日で100個収穫する",
+        "descriptionJP": "1日で100個収穫する"
+      }
+    ],
+    "rewards": {
+      "coins": 2000,
+      "experience": 800,
+      "items": [
+        {
+          "itemId": "time_crystal",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "perfect_catch",
+    "name": "Perfect Catch",
+    "nameJP": "完璧な一釣り",
+    "description": "パーフェクトキャッチを100回達成しましょう。",
+    "descriptionJP": "パーフェクトキャッチを100回達成しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "パーフェクトキャッチを100回する",
+        "descriptionJP": "パーフェクトキャッチを100回する"
+      }
+    ],
+    "rewards": {
+      "coins": 1500,
+      "experience": 600,
+      "items": [
+        {
+          "itemId": "master_bait",
+          "amount": 20
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  },
+  {
+    "id": "garden_beautification",
+    "name": "Garden Beautification",
+    "nameJP": "美しき庭園",
+    "description": "装飾と植物で庭園を美しく飾りましょう。",
+    "descriptionJP": "装飾と植物で庭園を美しく飾りましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "place_decoration",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "装飾品を5つ配置する",
+        "descriptionJP": "装飾品を5つ配置する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 10,
+        "currentAmount": 0,
+        "description": "花を10本植える",
+        "descriptionJP": "花を10本植える"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 50,
+        "currentAmount": 0,
+        "description": "庭園美化度を50にする",
+        "descriptionJP": "庭園美化度を50にする"
+      }
+    ],
+    "rewards": {
+      "coins": 400,
+      "experience": 150,
+      "items": [
+        {
+          "itemId": "decorative_stone",
+          "amount": 3
+        },
+        {
+          "itemId": "rare_flower_seed",
+          "amount": 5
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "first_divine_essence",
+    "name": "First Divine Essence",
+    "nameJP": "最初の神性",
+    "description": "初めて神性エッセンスを手に入れましょう。",
+    "descriptionJP": "初めて神性エッセンスを手に入れましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "神性エッセンスを1つ獲得する",
+        "descriptionJP": "神性エッセンスを1つ獲得する"
+      }
+    ],
+    "rewards": {
+      "experience": 100,
+      "divineEssence": 2
+    },
+    "unlockConditions": {
+      "minLevel": 3
+    }
+  },
+  {
+    "id": "tool_upgrade",
+    "name": "Tool Upgrade",
+    "nameJP": "道具の強化",
+    "description": "道具をアップグレードして効率を上げましょう。",
+    "descriptionJP": "道具をアップグレードして効率を上げましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "釣り竿をアップグレードする",
+        "descriptionJP": "釣り竿をアップグレードする"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 1,
+        "currentAmount": 0,
+        "description": "虫取り網をアップグレードする",
+        "descriptionJP": "虫取り網をアップグレードする"
+      }
+    ],
+    "rewards": {
+      "coins": 600,
+      "experience": 300,
+      "items": [
+        {
+          "itemId": "tool_upgrade_kit",
+          "amount": 2
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 6
+    }
+  },
+  {
+    "id": "night_owl",
+    "name": "Night Owl",
+    "nameJP": "夜更かし",
+    "description": "夜の庭園で活動しましょう。",
+    "descriptionJP": "夜の庭園で活動しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 30,
+        "currentAmount": 0,
+        "description": "夜に30回活動する",
+        "descriptionJP": "夜に30回活動する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "夜行性の虫を20匹捕まえる",
+        "descriptionJP": "夜行性の虫を20匹捕まえる"
+      }
+    ],
+    "rewards": {
+      "coins": 500,
+      "experience": 250,
+      "items": [
+        {
+          "itemId": "night_lantern",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "rainy_day_gardener",
+    "name": "Rainy Day Gardener",
+    "nameJP": "雨の日の庭師",
+    "description": "雨の日も庭園の手入れを欠かしません。",
+    "descriptionJP": "雨の日も庭園の手入れを欠かしません。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 20,
+        "currentAmount": 0,
+        "description": "雨の日に作業を20回行う",
+        "descriptionJP": "雨の日に作業を20回行う"
+      }
+    ],
+    "rewards": {
+      "coins": 400,
+      "experience": 200,
+      "items": [
+        {
+          "itemId": "raincoat",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 4
+    }
+  },
+  {
+    "id": "social_butterfly",
+    "name": "Social Butterfly",
+    "nameJP": "社交家",
+    "description": "多くの神々と交流しましょう。",
+    "descriptionJP": "多くの神々と交流しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "5柱以上の神と会話する",
+        "descriptionJP": "5柱以上の神と会話する"
+      },
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "5柱以上の神に供物を捧げる",
+        "descriptionJP": "5柱以上の神に供物を捧げる"
+      }
+    ],
+    "rewards": {
+      "coins": 800,
+      "experience": 400,
+      "divineEssence": 8
+    },
+    "unlockConditions": {
+      "minLevel": 10
+    }
+  },
+  {
+    "id": "hoarder",
+    "name": "Hoarder",
+    "nameJP": "収集癖",
+    "description": "アイテムをたくさん集めましょう。",
+    "descriptionJP": "アイテムをたくさん集めましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 500,
+        "currentAmount": 0,
+        "description": "500個のアイテムを所持する",
+        "descriptionJP": "500個のアイテムを所持する"
+      }
+    ],
+    "rewards": {
+      "coins": 600,
+      "experience": 300,
+      "items": [
+        {
+          "itemId": "storage_upgrade",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "seasonal_traveler",
+    "name": "Seasonal Traveler",
+    "nameJP": "四季の旅人",
+    "description": "全ての季節を経験しましょう。",
+    "descriptionJP": "全ての季節を経験しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 4,
+        "currentAmount": 0,
+        "description": "春夏秋冬を全て経験する",
+        "descriptionJP": "春夏秋冬を全て経験する"
+      }
+    ],
+    "rewards": {
+      "coins": 400,
+      "experience": 200,
+      "items": [
+        {
+          "itemId": "seasonal_calendar",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 1
+    }
+  },
+  {
+    "id": "weather_watcher",
+    "name": "Weather Watcher",
+    "nameJP": "天候観測者",
+    "description": "全ての天候を経験しましょう。",
+    "descriptionJP": "全ての天候を経験しましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 5,
+        "currentAmount": 0,
+        "description": "全ての天候パターンを経験する",
+        "descriptionJP": "全ての天候パターンを経験する"
+      }
+    ],
+    "rewards": {
+      "coins": 600,
+      "experience": 300,
+      "items": [
+        {
+          "itemId": "weather_vane",
+          "amount": 1
+        }
+      ]
+    },
+    "unlockConditions": {
+      "minLevel": 5
+    }
+  },
+  {
+    "id": "generous_soul",
+    "name": "Generous Soul",
+    "nameJP": "寛大な心",
+    "description": "多くの供物を神々に捧げましょう。",
+    "descriptionJP": "多くの供物を神々に捧げましょう。",
+    "type": "story",
+    "status": "not_started",
+    "objectives": [
+      {
+        "type": "collect_item",
+        "targetAmount": 100,
+        "currentAmount": 0,
+        "description": "供物を100個捧げる",
+        "descriptionJP": "供物を100個捧げる"
+      }
+    ],
+    "rewards": {
+      "coins": 1200,
+      "experience": 600,
+      "divineEssence": 15
+    },
+    "unlockConditions": {
+      "minLevel": 8
+    }
+  }
+]

@@ -6,7 +6,7 @@
       "name": "基本的な釣り竿",
       "nameEn": "Basic Fishing Rod",
       "category": "tool",
-      "description": "シンプルな木の釣り竿。魚釣りを始めるのに十分。",
+      "description": "シンプルな木の釣り竿。これで釣りの旅が始まる。",
       "craftTime": 120,
       "requiredLevel": 1,
       "resources": [
@@ -75,7 +75,7 @@
       "name": "基本的な虫取り網",
       "nameEn": "Basic Bug Net",
       "category": "tool",
-      "description": "シンプルな虫取り網。小さな虫を捕まえられる。",
+      "description": "シンプルな虫取り網。夏の思い出を作る必需品。",
       "craftTime": 100,
       "requiredLevel": 1,
       "resources": [
@@ -356,7 +356,7 @@
       "name": "木の椅子",
       "nameEn": "Wooden Chair",
       "category": "furniture",
-      "description": "快適な木製の椅子。",
+      "description": "快適な木製の椅子。座り心地の良さが自慢。",
       "craftTime": 120,
       "requiredLevel": 2,
       "resources": [
@@ -409,7 +409,7 @@
       "name": "石灯籠",
       "nameEn": "Stone Lantern",
       "category": "furniture",
-      "description": "伝統的な日本庭園の石灯籠。美しさ+10。",
+      "description": "伝統的な日本庭園の石灯籠。夜には柔らかな光で庭を照らす。",
       "craftTime": 400,
       "requiredLevel": 8,
       "resources": [
@@ -429,7 +429,7 @@
       "name": "竹垣",
       "nameEn": "Bamboo Fence",
       "category": "furniture",
-      "description": "美しい竹の垣根。庭のエリアを区切る。",
+      "description": "美しい竹の垣根。風に揺れるたびに涼やかな音を立てる。",
       "craftTime": 200,
       "requiredLevel": 6,
       "resources": [
@@ -522,7 +522,7 @@
       "name": "桜の木",
       "nameEn": "Sakura Tree",
       "category": "furniture",
-      "description": "春に美しい花を咲かせる桜の木。",
+      "description": "春に美しい花を咲かせる桜の木。花びらが散る様は「桜吹雪」と呼ばれる。",
       "craftTime": 1200,
       "requiredLevel": 16,
       "resources": [
@@ -542,7 +542,7 @@
       "name": "畳",
       "nameEn": "Tatami Mat",
       "category": "furniture",
-      "description": "伝統的な日本の床材。家の中に敷ける。",
+      "description": "伝統的な日本の床材。い草の香りが心を落ち着かせる。",
       "craftTime": 140,
       "requiredLevel": 5,
       "resources": [
@@ -557,7 +557,7 @@
       "name": "障子",
       "nameEn": "Shoji Screen",
       "category": "furniture",
-      "description": "伝統的な障子。部屋を仕切る。",
+      "description": "伝統的な障子。柔らかな光を通し、部屋を優雅に仕切る。",
       "craftTime": 220,
       "requiredLevel": 7,
       "resources": [
@@ -572,7 +572,7 @@
       "name": "盆栽",
       "nameEn": "Bonsai Tree",
       "category": "furniture",
-      "description": "手入れされた美しい盆栽。美しさ+8。",
+      "description": "手入れされた美しい盆栽。長年の手入れで生まれる芸術作品。",
       "craftTime": 500,
       "requiredLevel": 10,
       "resources": [
@@ -631,7 +631,7 @@
       "name": "風鈴",
       "nameEn": "Wind Chime",
       "category": "furniture",
-      "description": "涼しげな音色の風鈴。夏の美しさ+5。",
+      "description": "涼しげな音色の風鈴。チリンという音が夏の暑さを和らげる。",
       "craftTime": 120,
       "requiredLevel": 4,
       "resources": [
@@ -651,7 +651,7 @@
       "name": "こたつ",
       "nameEn": "Kotatsu",
       "category": "furniture",
-      "description": "冬に暖かいこたつ。冬の快適度+15。",
+      "description": "冬に暖かいこたつ。一度入ったら出られない魔法の暖房器具。",
       "craftTime": 300,
       "requiredLevel": 8,
       "resources": [
@@ -692,7 +692,7 @@
       "name": "鹿威し",
       "nameEn": "Bamboo Water Feature",
       "category": "furniture",
-      "description": "カコンと鳴る竹の装置。庭園の美しさ+12。",
+      "description": "カコンと鳴る竹の装置。水が溜まると傾き、石を打つ音が響く。",
       "craftTime": 280,
       "requiredLevel": 11,
       "resources": [
@@ -843,7 +843,7 @@
       "name": "新鮮なフルーツバスケット",
       "nameEn": "Fresh Fruit Basket",
       "category": "offering",
-      "description": "庭で採れたばかりの新鮮なフルーツの盛り合わせ。",
+      "description": "庭で採れたばかりの新鮮なフルーツの盛り合わせ。瑞々しい香りが広がる。",
       "craftTime": 30,
       "requiredLevel": 1,
       "resources": [
@@ -996,7 +996,7 @@
       "name": "薬草茶",
       "nameEn": "Herbal Tea",
       "category": "consumable",
-      "description": "庭で採れた薬草で淹れた健康的なお茶。体力回復+20。",
+      "description": "庭で採れた薬草で淹れた健康的なお茶。ほのかな香りで心身を癒す。",
       "craftTime": 60,
       "requiredLevel": 1,
       "resources": [
@@ -1177,7 +1177,7 @@
       "name": "活力ドリンク",
       "nameEn": "Stamina Drink",
       "category": "consumable",
-      "description": "即座にスタミナを全回復する飲み物。",
+      "description": "即座にスタミナを全回復する飲み物。爽やかな味わいで活力が湧く。",
       "craftTime": 90,
       "requiredLevel": 3,
       "resources": [
@@ -1254,7 +1254,7 @@
       "name": "庭園拡張許可証",
       "nameEn": "Garden Expansion Permit",
       "category": "special",
-      "description": "庭園のサイズを拡張できる許可証。",
+      "description": "庭園のサイズを拡張できる許可証。神々からの特別な認可が必要。",
       "craftTime": 3600,
       "requiredLevel": 15,
       "resources": [
@@ -1271,7 +1271,7 @@
       "name": "瞬間移動の石",
       "nameEn": "Teleport Stone",
       "category": "special",
-      "description": "庭園内の任意の場所に瞬間移動できる石。消耗品。",
+      "description": "庭園内の任意の場所に瞬間移動できる石。空間を歪める魔力を秘める。",
       "craftTime": 600,
       "requiredLevel": 13,
       "resources": [

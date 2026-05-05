@@ -1,2478 +1,3604 @@
-{
-  "fish": [
-    {
-      "id": "koi_common",
-      "name": "錦鯉（普通）",
-      "nameEn": "Common Koi",
-      "description": "美しい色合いの鯉。庭園の池によく見られる。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 50,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "rain"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.35,
-      "habitat": "pond",
-      "museumDescription": "日本の庭園で愛されてきた観賞魚。様々な色彩パターンがある。"
+[
+  {
+    "id": "koi_common",
+    "name": "Common Koi",
+    "nameJP": "錦鯉（普通）",
+    "description": "美しい色合いの鯉。庭園の池によく見られる。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/koi_common.png",
+    "spritePath": "assets/sprites/fish/koi_common.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "rain"
+      ]
     },
-    {
-      "id": "golden_koi",
-      "name": "黄金鯉",
-      "nameEn": "Golden Koi",
-      "description": "まばゆい金色に輝く幸運の鯉。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 500,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "gameSettings": {
+      "spawnChance": 0.35,
+      "catchDifficulty": 1,
+      "size": "medium"
+    },
+    "sellPrice": 50,
+    "lovedByGods": []
+  },
+  {
+    "id": "golden_koi",
+    "name": "Golden Koi",
+    "nameJP": "黄金鯉",
+    "description": "まばゆい金色に輝く幸運の鯉。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/golden_koi.png",
+    "spritePath": "assets/sprites/fish/golden_koi.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "habitat": "pond",
-      "museumDescription": "極めて珍しい金色の鯉。幸運と繁栄の象徴とされる。",
-      "specialEffect": "luck_boost"
-    },
-    {
-      "id": "carp",
-      "name": "鯉",
-      "nameEn": "Carp",
-      "description": "どこにでもいる鯉だが、その力強い泳ぎには生命力が満ちている。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 30,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn", "winter"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "rain", "cloudy"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.40,
-      "habitat": "river",
-      "museumDescription": "最も一般的な淡水魚の一つ。力強い泳ぎが特徴。"
-    },
-    {
-      "id": "rainbow_trout",
-      "name": "ニジマス",
-      "nameEn": "Rainbow Trout",
-      "description": "虹色に輝く美しいマス。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 150,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "autumn"],
-        "timeOfDay": ["morning", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.15,
-      "habitat": "river",
-      "museumDescription": "側面に虹色の帯を持つ美しいマス。清流に生息する。"
-    },
-    {
-      "id": "moonfish",
-      "name": "月魚",
-      "nameEn": "Moonfish",
-      "description": "月光を浴びて輝く神秘的な魚。",
-      "rarity": "legendary",
-      "category": "fish",
-      "size": "small",
-      "sellPrice": 2000,
-      "shadowSize": "small",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"],
-        "requiresFullMoon": true
-      },
-      "catchDifficulty": 5,
-      "spawnChance": 0.01,
-      "habitat": "pond",
-      "museumDescription": "満月の夜にのみ姿を現す伝説の魚。月の女神の使いと言われる。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["shirogane", "tsukuyomi"]
-    },
-    {
-      "id": "catfish",
-      "name": "ナマズ",
-      "nameEn": "Catfish",
-      "description": "大きなひげを持つ底生魚。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 80,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["rain", "cloudy"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.20,
-      "habitat": "river",
-      "museumDescription": "夜行性の底生魚。長いひげで獲物を探す。"
-    },
-    {
-      "id": "cherry_salmon",
-      "name": "桜鱒",
-      "nameEn": "Cherry Salmon",
-      "description": "桜の季節に現れる美しい鱒。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 600,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 4,
-      "spawnChance": 0.08,
-      "habitat": "river",
-      "museumDescription": "春の清流を遡上する美しい鱒。桜色の体が特徴。"
+      "size": "large"
     },
-    {
-      "id": "crucian_carp",
-      "name": "フナ",
-      "nameEn": "Crucian Carp",
-      "description": "小さくても逞しく生きる淡水魚。日本の原風景を彩る存在。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "small",
-      "sellPrice": 20,
-      "shadowSize": "small",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn", "winter"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "rain", "cloudy"]
-      },
+    "sellPrice": 500,
+    "lovedByGods": []
+  },
+  {
+    "id": "carp",
+    "name": "Carp",
+    "nameJP": "鯉",
+    "description": "どこにでもいる鯉だが、その力強い泳ぎには生命力が満ちている。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/carp.png",
+    "spritePath": "assets/sprites/fish/carp.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear",
+        "rain",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.4,
       "catchDifficulty": 1,
-      "spawnChance": 0.50,
-      "habitat": "pond",
-      "museumDescription": "日本全国に分布する最も身近な淡水魚。"
+      "size": "medium"
     },
-    {
-      "id": "loach",
-      "name": "ドジョウ",
-      "nameEn": "Loach",
-      "description": "泥の中に潜む細長い魚。どじょう掬いの歌でもおなじみ。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "small",
-      "sellPrice": 35,
-      "shadowSize": "small",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["rain", "cloudy"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.30,
-      "habitat": "rice_paddy",
-      "museumDescription": "泥の中に住む。ひげを持ち、水質悪化にも強い。"
+    "sellPrice": 30,
+    "lovedByGods": []
+  },
+  {
+    "id": "rainbow_trout",
+    "name": "Rainbow Trout",
+    "nameJP": "ニジマス",
+    "description": "虹色に輝く美しいマス。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/rainbow_trout.png",
+    "spritePath": "assets/sprites/fish/rainbow_trout.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
     },
-    {
-      "id": "goldfish",
-      "name": "金魚",
-      "nameEn": "Goldfish",
-      "description": "赤く美しい観賞魚。夏祭りの金魚すくいを思い出させる。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "small",
-      "sellPrice": 40,
-      "shadowSize": "small",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.25,
-      "habitat": "pond",
-      "museumDescription": "フナを改良した観賞魚。様々な品種がある。"
-    },
-    {
-      "id": "black_bass",
-      "name": "ブラックバス",
-      "nameEn": "Black Bass",
-      "description": "力強い引きが魅力の外来魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 180,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.18,
-      "habitat": "lake",
-      "museumDescription": "北アメリカ原産の肉食魚。釣りの対象魚として人気。"
-    },
-    {
-      "id": "bluegill",
-      "name": "ブルーギル",
-      "nameEn": "Bluegill",
-      "description": "エラの青い外来魚。繁殖力の強さで在来種を脅かしている。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "small",
-      "sellPrice": 25,
-      "shadowSize": "small",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy", "rain"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.35,
-      "habitat": "lake",
-      "museumDescription": "エラが青く光る小型の外来魚。繁殖力が強い。"
-    },
-    {
-      "id": "pike",
-      "name": "カワカマス",
-      "nameEn": "Pike",
-      "description": "鋭い歯を持つ獰猛な魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 220,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.12,
-      "habitat": "lake",
-      "museumDescription": "北方に住む大型の肉食魚。魚雷のような体形。"
-    },
-    {
-      "id": "sweetfish",
-      "name": "アユ",
-      "nameEn": "Sweetfish",
-      "description": "清流の香魚。独特の香りがする。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 140,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.20,
-      "habitat": "river",
-      "museumDescription": "清流に生息する香魚。苔を食べて独特の香りを持つ。"
-    },
-    {
-      "id": "char",
-      "name": "イワナ",
-      "nameEn": "Char",
-      "description": "清冽な渓流に住む美しい魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 160,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
+    "gameSettings": {
       "spawnChance": 0.15,
-      "habitat": "stream",
-      "museumDescription": "冷たい渓流を好む。体に美しい斑点がある。"
-    },
-    {
-      "id": "yamame",
-      "name": "ヤマメ",
-      "nameEn": "Yamame",
-      "description": "渓流の女王と呼ばれる美しい魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 170,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
       "catchDifficulty": 3,
-      "spawnChance": 0.14,
-      "habitat": "stream",
-      "museumDescription": "渓流の女王と称される美しいマス。繊細で臆病。"
+      "size": "medium"
     },
-    {
-      "id": "eel",
-      "name": "ウナギ",
-      "nameEn": "Eel",
-      "description": "長い体のぬるぬるした魚。夏バテに良い。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 250,
-      "shadowSize": "long",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["rain", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.10,
-      "habitat": "river",
-      "museumDescription": "神秘的な回遊魚。夏の滋養食として親しまれる。"
+    "sellPrice": 150,
+    "lovedByGods": []
+  },
+  {
+    "id": "moonfish",
+    "name": "Moonfish",
+    "nameJP": "月魚",
+    "description": "月光を浴びて輝く神秘的な魚。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/moonfish.png",
+    "spritePath": "assets/sprites/fish/moonfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
     },
-    {
-      "id": "pond_smelt",
-      "name": "ワカサギ",
-      "nameEn": "Pond Smelt",
-      "description": "冬の氷上釣りで人気の小魚。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "tiny",
-      "sellPrice": 45,
-      "shadowSize": "tiny",
-      "availability": {
-        "seasons": ["winter"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy", "snow"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.35,
-      "habitat": "lake",
-      "museumDescription": "冬の湖で釣れる小さな魚。天ぷらが美味しい。"
+    "gameSettings": {
+      "spawnChance": 0.01,
+      "catchDifficulty": 5,
+      "size": "small"
     },
-    {
-      "id": "goby",
-      "name": "ハゼ",
-      "nameEn": "Goby",
-      "description": "川底に住む小さな魚。縄張りを守る姿は勇ましくもある。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "tiny",
-      "sellPrice": 15,
-      "shadowSize": "tiny",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy", "rain"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.40,
-      "habitat": "river",
-      "museumDescription": "川底で暮らす小型魚。縄張り意識が強い。"
+    "sellPrice": 2000,
+    "lovedByGods": []
+  },
+  {
+    "id": "catfish",
+    "name": "Catfish",
+    "nameJP": "ナマズ",
+    "description": "大きなひげを持つ底生魚。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/catfish.png",
+    "spritePath": "assets/sprites/fish/catfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "rain",
+        "cloudy"
+      ]
     },
-    {
-      "id": "salmon",
-      "name": "サケ",
-      "nameEn": "Salmon",
-      "description": "秋に川を遡上する力強い魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 280,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "rain"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.12,
-      "habitat": "river",
-      "museumDescription": "生まれた川に戻る本能を持つ。力強い遡上で知られる。"
-    },
-    {
-      "id": "seabass",
-      "name": "スズキ",
-      "nameEn": "Sea Bass",
-      "description": "河口付近に住む大型魚。出世魚として縁起が良いとされる。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 190,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.13,
-      "habitat": "ocean",
-      "museumDescription": "海と川を行き来する大型魚。出世魚の一つ。"
-    },
-    {
-      "id": "flounder",
-      "name": "ヒラメ",
-      "nameEn": "Flounder",
-      "description": "砂に潜む平らな魚。「左ヒラメ右カレイ」で見分けられる高級魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 200,
-      "shadowSize": "wide",
-      "availability": {
-        "seasons": ["winter", "spring"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.11,
-      "habitat": "ocean",
-      "museumDescription": "砂底に身を潜める高級魚。左ヒラメ右カレイ。"
-    },
-    {
-      "id": "mackerel",
-      "name": "サバ",
-      "nameEn": "Mackerel",
-      "description": "銀色に輝く青魚。鮮度が命のため「サバの生き腐れ」とも言われる。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 60,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear", "cloudy"]
-      },
+    "gameSettings": {
+      "spawnChance": 0.2,
       "catchDifficulty": 2,
+      "size": "large"
+    },
+    "sellPrice": 80,
+    "lovedByGods": []
+  },
+  {
+    "id": "cherry_salmon",
+    "name": "Cherry Salmon",
+    "nameJP": "桜鱒",
+    "description": "桜の季節に現れる美しい鱒。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/cherry_salmon.png",
+    "spritePath": "assets/sprites/fish/cherry_salmon.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.08,
+      "catchDifficulty": 4,
+      "size": "large"
+    },
+    "sellPrice": 600,
+    "lovedByGods": []
+  },
+  {
+    "id": "crucian_carp",
+    "name": "Crucian Carp",
+    "nameJP": "フナ",
+    "description": "小さくても逞しく生きる淡水魚。日本の原風景を彩る存在。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/crucian_carp.png",
+    "spritePath": "assets/sprites/fish/crucian_carp.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "rain",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.5,
+      "catchDifficulty": 1,
+      "size": "small"
+    },
+    "sellPrice": 20,
+    "lovedByGods": []
+  },
+  {
+    "id": "loach",
+    "name": "Loach",
+    "nameJP": "ドジョウ",
+    "description": "泥の中に潜む細長い魚。どじょう掬いの歌でもおなじみ。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/loach.png",
+    "spritePath": "assets/sprites/fish/loach.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "rice_paddy"
+      ],
+      "weather": [
+        "rain",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.3,
+      "catchDifficulty": 1,
+      "size": "small"
+    },
+    "sellPrice": 35,
+    "lovedByGods": []
+  },
+  {
+    "id": "goldfish",
+    "name": "Goldfish",
+    "nameJP": "金魚",
+    "description": "赤く美しい観賞魚。夏祭りの金魚すくいを思い出させる。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/goldfish.png",
+    "spritePath": "assets/sprites/fish/goldfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.25,
+      "catchDifficulty": 1,
+      "size": "small"
+    },
+    "sellPrice": 40,
+    "lovedByGods": []
+  },
+  {
+    "id": "black_bass",
+    "name": "Black Bass",
+    "nameJP": "ブラックバス",
+    "description": "力強い引きが魅力の外来魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/black_bass.png",
+    "spritePath": "assets/sprites/fish/black_bass.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "lake"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.18,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 180,
+    "lovedByGods": []
+  },
+  {
+    "id": "bluegill",
+    "name": "Bluegill",
+    "nameJP": "ブルーギル",
+    "description": "エラの青い外来魚。繁殖力の強さで在来種を脅かしている。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/bluegill.png",
+    "spritePath": "assets/sprites/fish/bluegill.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "lake"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.35,
+      "catchDifficulty": 1,
+      "size": "small"
+    },
+    "sellPrice": 25,
+    "lovedByGods": []
+  },
+  {
+    "id": "pike",
+    "name": "Pike",
+    "nameJP": "カワカマス",
+    "description": "鋭い歯を持つ獰猛な魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/pike.png",
+    "spritePath": "assets/sprites/fish/pike.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "lake"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 220,
+    "lovedByGods": []
+  },
+  {
+    "id": "sweetfish",
+    "name": "Sweetfish",
+    "nameJP": "アユ",
+    "description": "清流の香魚。独特の香りがする。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/sweetfish.png",
+    "spritePath": "assets/sprites/fish/sweetfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.2,
+      "catchDifficulty": 2,
+      "size": "medium"
+    },
+    "sellPrice": 140,
+    "lovedByGods": []
+  },
+  {
+    "id": "char",
+    "name": "Char",
+    "nameJP": "イワナ",
+    "description": "清冽な渓流に住む美しい魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/char.png",
+    "spritePath": "assets/sprites/fish/char.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "stream"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.15,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 160,
+    "lovedByGods": []
+  },
+  {
+    "id": "yamame",
+    "name": "Yamame",
+    "nameJP": "ヤマメ",
+    "description": "渓流の女王と呼ばれる美しい魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/yamame.png",
+    "spritePath": "assets/sprites/fish/yamame.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "stream"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.14,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 170,
+    "lovedByGods": []
+  },
+  {
+    "id": "eel",
+    "name": "Eel",
+    "nameJP": "ウナギ",
+    "description": "長い体のぬるぬるした魚。夏バテに良い。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/eel.png",
+    "spritePath": "assets/sprites/fish/eel.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "rain",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.1,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 250,
+    "lovedByGods": []
+  },
+  {
+    "id": "pond_smelt",
+    "name": "Pond Smelt",
+    "nameJP": "ワカサギ",
+    "description": "冬の氷上釣りで人気の小魚。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/pond_smelt.png",
+    "spritePath": "assets/sprites/fish/pond_smelt.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "lake"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "snow"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.35,
+      "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 45,
+    "lovedByGods": []
+  },
+  {
+    "id": "goby",
+    "name": "Goby",
+    "nameJP": "ハゼ",
+    "description": "川底に住む小さな魚。縄張りを守る姿は勇ましくもある。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/goby.png",
+    "spritePath": "assets/sprites/fish/goby.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear",
+        "cloudy",
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.4,
+      "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 15,
+    "lovedByGods": []
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "nameJP": "サケ",
+    "description": "秋に川を遡上する力強い魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/salmon.png",
+    "spritePath": "assets/sprites/fish/salmon.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear",
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 280,
+    "lovedByGods": []
+  },
+  {
+    "id": "seabass",
+    "name": "Sea Bass",
+    "nameJP": "スズキ",
+    "description": "河口付近に住む大型魚。出世魚として縁起が良いとされる。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/seabass.png",
+    "spritePath": "assets/sprites/fish/seabass.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.13,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 190,
+    "lovedByGods": []
+  },
+  {
+    "id": "flounder",
+    "name": "Flounder",
+    "nameJP": "ヒラメ",
+    "description": "砂に潜む平らな魚。「左ヒラメ右カレイ」で見分けられる高級魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/flounder.png",
+    "spritePath": "assets/sprites/fish/flounder.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter",
+        "spring"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.11,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 200,
+    "lovedByGods": []
+  },
+  {
+    "id": "mackerel",
+    "name": "Mackerel",
+    "nameJP": "サバ",
+    "description": "銀色に輝く青魚。鮮度が命のため「サバの生き腐れ」とも言われる。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/mackerel.png",
+    "spritePath": "assets/sprites/fish/mackerel.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.28,
-      "habitat": "ocean",
-      "museumDescription": "群れで泳ぐ青魚。鮮度が落ちやすい。"
-    },
-    {
-      "id": "squid",
-      "name": "イカ",
-      "nameEn": "Squid",
-      "description": "10本の足を持つ頭足類。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 70,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear", "cloudy"]
-      },
       "catchDifficulty": 2,
+      "size": "medium"
+    },
+    "sellPrice": 60,
+    "lovedByGods": []
+  },
+  {
+    "id": "squid",
+    "name": "Squid",
+    "nameJP": "イカ",
+    "description": "10本の足を持つ頭足類。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/squid.png",
+    "spritePath": "assets/sprites/fish/squid.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.25,
-      "habitat": "ocean",
-      "museumDescription": "夜の海で光に集まる。墨を吐いて逃げる。"
+      "catchDifficulty": 2,
+      "size": "medium"
     },
-    {
-      "id": "octopus",
-      "name": "タコ",
-      "nameEn": "Octopus",
-      "description": "8本の足を持つ知能の高い生物。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 150,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 70,
+    "lovedByGods": []
+  },
+  {
+    "id": "octopus",
+    "name": "Octopus",
+    "nameJP": "タコ",
+    "description": "8本の足を持つ知能の高い生物。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/octopus.png",
+    "spritePath": "assets/sprites/fish/octopus.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "habitat": "ocean",
-      "museumDescription": "岩の間に隠れる。非常に賢く、壺を好む。"
+      "catchDifficulty": 3,
+      "size": "medium"
     },
-    {
-      "id": "red_snapper",
-      "name": "マダイ",
-      "nameEn": "Red Snapper",
-      "description": "めでたい魚の代表格。その名は「鯛=めでたい」の語呂合わせから。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 450,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 150,
+    "lovedByGods": []
+  },
+  {
+    "id": "red_snapper",
+    "name": "Red Snapper",
+    "nameJP": "マダイ",
+    "description": "めでたい魚の代表格。その名は「鯛=めでたい」の語呂合わせから。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/red_snapper.png",
+    "spritePath": "assets/sprites/fish/red_snapper.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.08,
-      "habitat": "ocean",
-      "museumDescription": "お祝いの席に欠かせない高級魚。美しい赤色が特徴。"
-    },
-    {
-      "id": "tuna",
-      "name": "マグロ",
-      "nameEn": "Tuna",
-      "description": "海の王者。超高速で泳ぐ大型魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 800,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["winter", "spring"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
-      "spawnChance": 0.05,
-      "habitat": "ocean",
-      "museumDescription": "時速100kmで泳ぐ大型回遊魚。寿司ネタの王様。"
-    },
-    {
-      "id": "sunfish",
-      "name": "マンボウ",
-      "nameEn": "Ocean Sunfish",
-      "description": "のんびり泳ぐ巨大魚。その姿はまるで海に浮かぶ月のよう。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 700,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 4,
-      "spawnChance": 0.06,
-      "habitat": "ocean",
-      "museumDescription": "世界最大級の硬骨魚。ゆったりと泳ぎ、日光浴を好む。"
+      "size": "large"
     },
-    {
-      "id": "whale_shark",
-      "name": "ジンベエザメ",
-      "nameEn": "Whale Shark",
-      "description": "巨大だが大人しい優しいサメ。",
-      "rarity": "legendary",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 1500,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 450,
+    "lovedByGods": []
+  },
+  {
+    "id": "tuna",
+    "name": "Tuna",
+    "nameJP": "マグロ",
+    "description": "海の王者。超高速で泳ぐ大型魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/tuna.png",
+    "spritePath": "assets/sprites/fish/tuna.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter",
+        "spring"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.05,
       "catchDifficulty": 5,
+      "size": "huge"
+    },
+    "sellPrice": 800,
+    "lovedByGods": []
+  },
+  {
+    "id": "sunfish",
+    "name": "Ocean Sunfish",
+    "nameJP": "マンボウ",
+    "description": "のんびり泳ぐ巨大魚。その姿はまるで海に浮かぶ月のよう。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/sunfish.png",
+    "spritePath": "assets/sprites/fish/sunfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.06,
+      "catchDifficulty": 4,
+      "size": "huge"
+    },
+    "sellPrice": 700,
+    "lovedByGods": []
+  },
+  {
+    "id": "whale_shark",
+    "name": "Whale Shark",
+    "nameJP": "ジンベエザメ",
+    "description": "巨大だが大人しい優しいサメ。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/whale_shark.png",
+    "spritePath": "assets/sprites/fish/whale_shark.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.03,
-      "habitat": "ocean",
-      "museumDescription": "世界最大の魚類。プランクトンを食べる温和な巨体。"
-    },
-    {
-      "id": "coelacanth",
-      "name": "シーラカンス",
-      "nameEn": "Coelacanth",
-      "description": "生きた化石。古代から姿を変えていない。",
-      "rarity": "legendary",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 1800,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn", "winter"],
-        "timeOfDay": ["night"],
-        "weather": ["rain"]
-      },
       "catchDifficulty": 5,
-      "spawnChance": 0.02,
-      "habitat": "ocean",
-      "museumDescription": "3億年前から姿を変えない生きた化石。深海に生息。"
+      "size": "huge"
     },
-    {
-      "id": "oarfish",
-      "name": "リュウグウノツカイ",
-      "nameEn": "Oarfish",
-      "description": "深海から現れる幻の魚。竜宮の使い。",
-      "rarity": "legendary",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 1200,
-      "shadowSize": "long",
-      "availability": {
-        "seasons": ["winter"],
-        "timeOfDay": ["night"],
-        "weather": ["storm"]
-      },
+    "sellPrice": 1500,
+    "lovedByGods": []
+  },
+  {
+    "id": "coelacanth",
+    "name": "Coelacanth",
+    "nameJP": "シーラカンス",
+    "description": "生きた化石。古代から姿を変えていない。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/coelacanth.png",
+    "spritePath": "assets/sprites/fish/coelacanth.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.02,
       "catchDifficulty": 5,
-      "spawnChance": 0.02,
-      "habitat": "ocean",
-      "museumDescription": "深海魚の王。嵐の夜に姿を現す神秘的な長魚。"
+      "size": "large"
     },
-    {
-      "id": "sturgeon",
-      "name": "チョウザメ",
-      "nameEn": "Sturgeon",
-      "description": "キャビアを産む古代魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 900,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["autumn", "winter"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 1800,
+    "lovedByGods": []
+  },
+  {
+    "id": "oarfish",
+    "name": "Oarfish",
+    "nameJP": "リュウグウノツカイ",
+    "description": "深海から現れる幻の魚。竜宮の使い。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/oarfish.png",
+    "spritePath": "assets/sprites/fish/oarfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "storm"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.02,
+      "catchDifficulty": 5,
+      "size": "huge"
+    },
+    "sellPrice": 1200,
+    "lovedByGods": []
+  },
+  {
+    "id": "sturgeon",
+    "name": "Sturgeon",
+    "nameJP": "チョウザメ",
+    "description": "キャビアを産む古代魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/sturgeon.png",
+    "spritePath": "assets/sprites/fish/sturgeon.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "habitat": "river",
-      "museumDescription": "恐竜時代から生き延びた古代魚。高級食材キャビアの親。"
+      "catchDifficulty": 4,
+      "size": "huge"
     },
-    {
-      "id": "arapaima",
-      "name": "ピラルク",
-      "nameEn": "Arapaima",
-      "description": "アマゾンの巨大魚。空気呼吸をする世界最大級の淡水魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 850,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["rain"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 900,
+    "lovedByGods": []
+  },
+  {
+    "id": "arapaima",
+    "name": "Arapaima",
+    "nameJP": "ピラルク",
+    "description": "アマゾンの巨大魚。空気呼吸をする世界最大級の淡水魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/arapaima.png",
+    "spritePath": "assets/sprites/fish/arapaima.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.04,
-      "habitat": "river",
-      "museumDescription": "世界最大級の淡水魚。空気呼吸ができる古代魚。"
+      "catchDifficulty": 5,
+      "size": "huge"
     },
-    {
-      "id": "koi_showa",
-      "name": "錦鯉（昭和）",
-      "nameEn": "Showa Koi",
-      "description": "黒・赤・白の三色が美しい錦鯉。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 120,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
+    "sellPrice": 850,
+    "lovedByGods": []
+  },
+  {
+    "id": "koi_showa",
+    "name": "Showa Koi",
+    "nameJP": "錦鯉（昭和）",
+    "description": "黒・赤・白の三色が美しい錦鯉。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/koi_showa.png",
+    "spritePath": "assets/sprites/fish/koi_showa.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "habitat": "pond",
-      "museumDescription": "三色の調和が美しい錦鯉の一品種。昭和三色とも呼ばれる。"
-    },
-    {
-      "id": "koi_kohaku",
-      "name": "錦鯉（紅白）",
-      "nameEn": "Kohaku Koi",
-      "description": "白地に紅の模様が映える錦鯉。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 130,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
       "catchDifficulty": 2,
+      "size": "medium"
+    },
+    "sellPrice": 120,
+    "lovedByGods": []
+  },
+  {
+    "id": "koi_kohaku",
+    "name": "Kohaku Koi",
+    "nameJP": "錦鯉（紅白）",
+    "description": "白地に紅の模様が映える錦鯉。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/koi_kohaku.png",
+    "spritePath": "assets/sprites/fish/koi_kohaku.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.16,
-      "habitat": "pond",
-      "museumDescription": "白地に紅の斑紋。錦鯉の基本となる品種。"
-    },
-    {
-      "id": "black_koi",
-      "name": "真鯉",
-      "nameEn": "Black Koi",
-      "description": "黒い体色の野生的な鯉。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 55,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn", "winter"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "rain", "cloudy"]
-      },
       "catchDifficulty": 2,
-      "spawnChance": 0.30,
-      "habitat": "pond",
-      "museumDescription": "錦鯉の原種。黒い体色が特徴的な力強い鯉。"
+      "size": "medium"
     },
-    {
-      "id": "bitterling",
-      "name": "タナゴ",
-      "nameEn": "Bitterling",
-      "description": "小さく美しい淡水魚。婚姻色に染まる姿が美しい。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "tiny",
-      "sellPrice": 25,
-      "shadowSize": "tiny",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.30,
-      "habitat": "pond",
-      "museumDescription": "二枚貝に産卵する小さな魚。婚姻色が美しい。"
+    "sellPrice": 130,
+    "lovedByGods": []
+  },
+  {
+    "id": "black_koi",
+    "name": "Black Koi",
+    "nameJP": "真鯉",
+    "description": "黒い体色の野生的な鯉。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/black_koi.png",
+    "spritePath": "assets/sprites/fish/black_koi.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "rain",
+        "cloudy"
+      ]
     },
-    {
-      "id": "medaka",
-      "name": "メダカ",
-      "nameEn": "Medaka",
-      "description": "メダカの学校が有名な小魚。",
-      "rarity": "common",
-      "category": "fish",
-      "size": "tiny",
-      "sellPrice": 10,
-      "shadowSize": "tiny",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear", "cloudy"]
-      },
+    "gameSettings": {
+      "spawnChance": 0.3,
+      "catchDifficulty": 2,
+      "size": "large"
+    },
+    "sellPrice": 55,
+    "lovedByGods": []
+  },
+  {
+    "id": "bitterling",
+    "name": "Bitterling",
+    "nameJP": "タナゴ",
+    "description": "小さく美しい淡水魚。婚姻色に染まる姿が美しい。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/bitterling.png",
+    "spritePath": "assets/sprites/fish/bitterling.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.3,
       "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 25,
+    "lovedByGods": []
+  },
+  {
+    "id": "medaka",
+    "name": "Medaka",
+    "nameJP": "メダカ",
+    "description": "メダカの学校が有名な小魚。",
+    "category": "fish",
+    "rarity": "common",
+    "iconPath": "assets/icons/fish/medaka.png",
+    "spritePath": "assets/sprites/fish/medaka.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "rice_paddy"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.45,
-      "habitat": "rice_paddy",
-      "museumDescription": "日本の原風景を彩る小魚。群れで泳ぐ姿が可愛らしい。"
+      "catchDifficulty": 1,
+      "size": "tiny"
     },
-    {
-      "id": "giant_trevally",
-      "name": "ロウニンアジ",
-      "nameEn": "Giant Trevally",
-      "description": "強烈な引きを持つ大型のアジ。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 650,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 10,
+    "lovedByGods": []
+  },
+  {
+    "id": "giant_trevally",
+    "name": "Giant Trevally",
+    "nameJP": "ロウニンアジ",
+    "description": "強烈な引きを持つ大型のアジ。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/giant_trevally.png",
+    "spritePath": "assets/sprites/fish/giant_trevally.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.07,
-      "habitat": "ocean",
-      "museumDescription": "南海の猛者。凄まじいパワーで釣り人を魅了する。"
-    },
-    {
-      "id": "marlin",
-      "name": "カジキマグロ",
-      "nameEn": "Marlin",
-      "description": "槍のような吻を持つ大型魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 950,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
-      "spawnChance": 0.04,
-      "habitat": "ocean",
-      "museumDescription": "長い吻を武器に高速で泳ぐ。スポーツフィッシングの華。"
-    },
-    {
-      "id": "hammerhead_shark",
-      "name": "シュモクザメ",
-      "nameEn": "Hammerhead Shark",
-      "description": "ハンマー型の頭を持つ奇妙なサメ。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 750,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 4,
+      "size": "large"
+    },
+    "sellPrice": 650,
+    "lovedByGods": []
+  },
+  {
+    "id": "marlin",
+    "name": "Marlin",
+    "nameJP": "カジキマグロ",
+    "description": "槍のような吻を持つ大型魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/marlin.png",
+    "spritePath": "assets/sprites/fish/marlin.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.04,
+      "catchDifficulty": 5,
+      "size": "huge"
+    },
+    "sellPrice": 950,
+    "lovedByGods": []
+  },
+  {
+    "id": "hammerhead_shark",
+    "name": "Hammerhead Shark",
+    "nameJP": "シュモクザメ",
+    "description": "ハンマー型の頭を持つ奇妙なサメ。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/hammerhead_shark.png",
+    "spritePath": "assets/sprites/fish/hammerhead_shark.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "habitat": "ocean",
-      "museumDescription": "独特の頭部形状を持つサメ。電気センサーで獲物を探す。"
+      "catchDifficulty": 4,
+      "size": "huge"
     },
-    {
-      "id": "anglerfish",
-      "name": "アンコウ",
-      "nameEn": "Anglerfish",
-      "description": "提灯のような発光器を持つ深海魚。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 240,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["winter"],
-        "timeOfDay": ["night"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.10,
-      "habitat": "ocean",
-      "museumDescription": "頭の提灯で獲物をおびき寄せる。鍋料理で有名。"
+    "sellPrice": 750,
+    "lovedByGods": []
+  },
+  {
+    "id": "anglerfish",
+    "name": "Anglerfish",
+    "nameJP": "アンコウ",
+    "description": "提灯のような発光器を持つ深海魚。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/anglerfish.png",
+    "spritePath": "assets/sprites/fish/anglerfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
     },
-    {
-      "id": "pufferfish",
-      "name": "フグ",
-      "nameEn": "Pufferfish",
-      "description": "膨らむ魚。毒があるが美味。「フグは食いたし命は惜しし」。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 300,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["winter", "spring"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
+    "gameSettings": {
+      "spawnChance": 0.1,
       "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 240,
+    "lovedByGods": []
+  },
+  {
+    "id": "pufferfish",
+    "name": "Pufferfish",
+    "nameJP": "フグ",
+    "description": "膨らむ魚。毒があるが美味。「フグは食いたし命は惜しし」。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/pufferfish.png",
+    "spritePath": "assets/sprites/fish/pufferfish.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter",
+        "spring"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.11,
-      "habitat": "ocean",
-      "museumDescription": "危険を感じると膨らむ。高級食材だが毒がある。"
-    },
-    {
-      "id": "mahi_mahi",
-      "name": "シイラ",
-      "nameEn": "Mahi Mahi",
-      "description": "虹色に輝く美しい魚。ハワイでは「マヒマヒ」の愛称で親しまれる。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 210,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
-      "spawnChance": 0.12,
-      "habitat": "ocean",
-      "museumDescription": "水面近くを泳ぐ美しい魚。ジャンプが得意。"
+      "size": "medium"
     },
-    {
-      "id": "sea_bream",
-      "name": "チダイ",
-      "nameEn": "Sea Bream",
-      "description": "マダイに似た美しい魚。血鯛（チダイ）の名は赤みが強いことから。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 180,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
-      "catchDifficulty": 2,
+    "sellPrice": 300,
+    "lovedByGods": []
+  },
+  {
+    "id": "mahi_mahi",
+    "name": "Mahi Mahi",
+    "nameJP": "シイラ",
+    "description": "虹色に輝く美しい魚。ハワイでは「マヒマヒ」の愛称で親しまれる。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/mahi_mahi.png",
+    "spritePath": "assets/sprites/fish/mahi_mahi.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 210,
+    "lovedByGods": []
+  },
+  {
+    "id": "sea_bream",
+    "name": "Sea Bream",
+    "nameJP": "チダイ",
+    "description": "マダイに似た美しい魚。血鯛（チダイ）の名は赤みが強いことから。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/sea_bream.png",
+    "spritePath": "assets/sprites/fish/sea_bream.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.16,
-      "habitat": "ocean",
-      "museumDescription": "マダイより小ぶりだが味は良い。血鯛の名の通り赤みが強い。"
+      "catchDifficulty": 2,
+      "size": "medium"
     },
-    {
-      "id": "barracuda",
-      "name": "カマス",
-      "nameEn": "Barracuda",
-      "description": "鋭い歯を持つ細長い魚。干物にすると旨味が凝縮される。",
-      "rarity": "uncommon",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 160,
-      "shadowSize": "long",
-      "availability": {
-        "seasons": ["autumn", "winter"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 180,
+    "lovedByGods": []
+  },
+  {
+    "id": "barracuda",
+    "name": "Barracuda",
+    "nameJP": "カマス",
+    "description": "鋭い歯を持つ細長い魚。干物にすると旨味が凝縮される。",
+    "category": "fish",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/fish/barracuda.png",
+    "spritePath": "assets/sprites/fish/barracuda.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.13,
-      "habitat": "ocean",
-      "museumDescription": "細長い体と鋭い歯を持つ肉食魚。干物が美味。"
+      "catchDifficulty": 3,
+      "size": "medium"
     },
-    {
-      "id": "napoleon_wrasse",
-      "name": "ナポレオンフィッシュ",
-      "nameEn": "Napoleon Wrasse",
-      "description": "額のコブが特徴的な大型魚。",
-      "rarity": "legendary",
-      "category": "fish",
-      "size": "huge",
-      "sellPrice": 1600,
-      "shadowSize": "huge",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 160,
+    "lovedByGods": []
+  },
+  {
+    "id": "napoleon_wrasse",
+    "name": "Napoleon Wrasse",
+    "nameJP": "ナポレオンフィッシュ",
+    "description": "額のコブが特徴的な大型魚。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/napoleon_wrasse.png",
+    "spritePath": "assets/sprites/fish/napoleon_wrasse.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "ocean"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.02,
-      "habitat": "ocean",
-      "museumDescription": "巨大な額のコブが特徴。珊瑚礁の王者。"
-    },
-    {
-      "id": "dragon_fish",
-      "name": "龍魚",
-      "nameEn": "Dragon Fish",
-      "description": "龍のような姿の神秘的な魚。",
-      "rarity": "mythical",
-      "category": "fish",
-      "size": "large",
-      "sellPrice": 8000,
-      "shadowSize": "large",
-      "availability": {
-        "seasons": ["spring"],
-        "timeOfDay": ["dawn"],
-        "weather": ["rain"],
-        "requiresHighPurity": true
-      },
       "catchDifficulty": 5,
+      "size": "huge"
+    },
+    "sellPrice": 1600,
+    "lovedByGods": []
+  },
+  {
+    "id": "dragon_fish",
+    "name": "Dragon Fish",
+    "nameJP": "龍魚",
+    "description": "龍のような姿の神秘的な魚。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/dragon_fish.png",
+    "spritePath": "assets/sprites/fish/dragon_fish.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring"
+      ],
+      "timeStart": 5,
+      "timeEnd": 7,
+      "locations": [
+        "waterfall"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.003,
-      "habitat": "waterfall",
-      "museumDescription": "伝説の龍魚。滝を登り龍となるという言い伝えがある。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["mizuki"],
-      "cannotSell": true,
-      "uniqueReward": {
-        "type": "blessing",
-        "id": "dragon_blessing",
-        "description": "永続的に全作物の成長速度 +15%"
-      }
-    },
-    {
-      "id": "phoenix_fish",
-      "name": "鳳凰魚",
-      "nameEn": "Phoenix Fish",
-      "description": "炎のように輝く伝説の魚。",
-      "rarity": "mythical",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 10000,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["noon"],
-        "weather": ["hot"],
-        "requiresHighPurity": true,
-        "requiresSpecialEvent": true
-      },
       "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 8000,
+    "lovedByGods": []
+  },
+  {
+    "id": "phoenix_fish",
+    "name": "Phoenix Fish",
+    "nameJP": "鳳凰魚",
+    "description": "炎のように輝く伝説の魚。",
+    "category": "fish",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/fish/phoenix_fish.png",
+    "spritePath": "assets/sprites/fish/phoenix_fish.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 0,
+      "timeEnd": 23,
+      "locations": [
+        "sacred_spring"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.001,
-      "habitat": "sacred_spring",
-      "museumDescription": "炎のような赤金色に輝く神魚。千年に一度現れるという。",
-      "specialEffect": "purification_boost",
-      "godPreference": ["amaterasu", "shirogane"],
-      "cannotSell": true,
-      "uniqueReward": {
-        "type": "blessing",
-        "id": "phoenix_blessing",
-        "description": "永続的に浄化ポイント獲得量 +20%"
-      }
+      "catchDifficulty": 5,
+      "size": "medium"
     },
-    {
-      "id": "kappa_fish",
-      "name": "河童魚",
-      "nameEn": "Kappa Fish",
-      "description": "河童の好物と言われる不思議な魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "medium",
-      "sellPrice": 550,
-      "shadowSize": "medium",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["rain"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 10000,
+    "lovedByGods": []
+  },
+  {
+    "id": "kappa_fish",
+    "name": "Kappa Fish",
+    "nameJP": "河童魚",
+    "description": "河童の好物と言われる不思議な魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/kappa_fish.png",
+    "spritePath": "assets/sprites/fish/kappa_fish.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "river"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "habitat": "river",
-      "museumDescription": "河童が好んで食べるという伝承のある魚。キュウリの香りがする。",
-      "specialEffect": "friendship_boost"
+      "catchDifficulty": 4,
+      "size": "medium"
     },
-    {
-      "id": "star_fish_rare",
-      "name": "星魚",
-      "nameEn": "Star Fish",
-      "description": "星のように輝く小さな魚。",
-      "rarity": "rare",
-      "category": "fish",
-      "size": "tiny",
-      "sellPrice": 480,
-      "shadowSize": "tiny",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 550,
+    "lovedByGods": []
+  },
+  {
+    "id": "star_fish_rare",
+    "name": "Star Fish",
+    "nameJP": "星魚",
+    "description": "星のように輝く小さな魚。",
+    "category": "fish",
+    "rarity": "rare",
+    "iconPath": "assets/icons/fish/star_fish_rare.png",
+    "spritePath": "assets/sprites/fish/star_fish_rare.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.07,
-      "habitat": "pond",
-      "museumDescription": "満天の星空の下でのみ輝く神秘的な小魚。",
-      "specialEffect": "luck_boost",
-      "godPreference": ["tsukuyomi"]
-    }
-  ],
-  "bugs": [
-    {
-      "id": "white_butterfly",
-      "name": "モンシロチョウ",
-      "nameEn": "White Butterfly",
-      "description": "最も一般的な白い蝶。春の訪れを告げる可憐な姿。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 20,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.40,
-      "location": "flower_fields",
-      "museumDescription": "春の花畑でよく見られる蝶。白い翅が特徴的。",
-      "experienceGain": 5
+      "catchDifficulty": 3,
+      "size": "tiny"
     },
-    {
-      "id": "cabbage_butterfly",
-      "name": "キャベツ蝶",
-      "nameEn": "Cabbage Butterfly",
-      "description": "野菜畑によく見られる小さな白蝶。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 15,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day", "evening"],
-        "weather": ["clear", "cloudy"]
-      },
+    "sellPrice": 480,
+    "lovedByGods": []
+  },
+  {
+    "id": "white_butterfly",
+    "name": "White Butterfly",
+    "nameJP": "モンシロチョウ",
+    "description": "最も一般的な白い蝶。春の訪れを告げる可憐な姿。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/white_butterfly.png",
+    "spritePath": "assets/sprites/bug/white_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.4,
       "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 20,
+    "lovedByGods": []
+  },
+  {
+    "id": "cabbage_butterfly",
+    "name": "Cabbage Butterfly",
+    "nameJP": "キャベツ蝶",
+    "description": "野菜畑によく見られる小さな白蝶。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/cabbage_butterfly.png",
+    "spritePath": "assets/sprites/bug/cabbage_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.35,
-      "location": "garden",
-      "museumDescription": "キャベツ畑の害虫としても知られる。",
-      "experienceGain": 5
+      "catchDifficulty": 1,
+      "size": "tiny"
     },
-    {
-      "id": "yellow_butterfly",
-      "name": "キチョウ",
-      "nameEn": "Yellow Butterfly",
-      "description": "鮮やかな黄色の蝶。花畑を華やかに彩る存在。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 25,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 15,
+    "lovedByGods": []
+  },
+  {
+    "id": "yellow_butterfly",
+    "name": "Yellow Butterfly",
+    "nameJP": "キチョウ",
+    "description": "鮮やかな黄色の蝶。花畑を華やかに彩る存在。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/yellow_butterfly.png",
+    "spritePath": "assets/sprites/bug/yellow_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.3,
       "catchDifficulty": 2,
-      "spawnChance": 0.30,
-      "location": "flower_fields",
-      "museumDescription": "明るい黄色の翅を持つ美しい蝶。",
-      "experienceGain": 8
+      "size": "tiny"
     },
-    {
-      "id": "swallowtail",
-      "name": "アゲハチョウ",
-      "nameEn": "Swallowtail Butterfly",
-      "description": "大きくて優雅な黒と黄色の蝶。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 80,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 25,
+    "lovedByGods": []
+  },
+  {
+    "id": "swallowtail",
+    "name": "Swallowtail Butterfly",
+    "nameJP": "アゲハチョウ",
+    "description": "大きくて優雅な黒と黄色の蝶。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/swallowtail.png",
+    "spritePath": "assets/sprites/bug/swallowtail.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "location": "flower_fields",
-      "museumDescription": "尾状突起が特徴的な大型の蝶。優雅な飛び方をする。",
-      "experienceGain": 15
-    },
-    {
-      "id": "tiger_swallowtail",
-      "name": "キアゲハ",
-      "nameEn": "Tiger Swallowtail",
-      "description": "黄色と黒のストライプが美しい蝶。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 100,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "small"
+    },
+    "sellPrice": 80,
+    "lovedByGods": []
+  },
+  {
+    "id": "tiger_swallowtail",
+    "name": "Tiger Swallowtail",
+    "nameJP": "キアゲハ",
+    "description": "黄色と黒のストライプが美しい蝶。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/tiger_swallowtail.png",
+    "spritePath": "assets/sprites/bug/tiger_swallowtail.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.12,
-      "location": "flower_fields",
-      "museumDescription": "虎のような黄黒の模様が美しい。",
-      "experienceGain": 18
-    },
-    {
-      "id": "peacock_butterfly",
-      "name": "タテハチョウ",
-      "nameEn": "Peacock Butterfly",
-      "description": "翅に眼状紋のある蝶。孔雀の目のような模様で敵を威嚇する。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 90,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "small"
+    },
+    "sellPrice": 100,
+    "lovedByGods": []
+  },
+  {
+    "id": "peacock_butterfly",
+    "name": "Peacock Butterfly",
+    "nameJP": "タテハチョウ",
+    "description": "翅に眼状紋のある蝶。孔雀の目のような模様で敵を威嚇する。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/peacock_butterfly.png",
+    "spritePath": "assets/sprites/bug/peacock_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.13,
-      "location": "forest",
-      "museumDescription": "翅の模様が孔雀の目のように見える。",
-      "experienceGain": 16
+      "catchDifficulty": 3,
+      "size": "small"
     },
-    {
-      "id": "monarch_butterfly",
-      "name": "オオカバマダラ",
-      "nameEn": "Monarch Butterfly",
-      "description": "オレンジと黒の美しい大型蝶。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 200,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 90,
+    "lovedByGods": []
+  },
+  {
+    "id": "monarch_butterfly",
+    "name": "Monarch Butterfly",
+    "nameJP": "オオカバマダラ",
+    "description": "オレンジと黒の美しい大型蝶。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/monarch_butterfly.png",
+    "spritePath": "assets/sprites/bug/monarch_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.08,
-      "location": "flower_fields",
-      "museumDescription": "長距離を移動することで知られる美しい蝶。",
-      "specialEffect": "luck_boost",
-      "experienceGain": 25
+      "catchDifficulty": 4,
+      "size": "small"
     },
-    {
-      "id": "blue_morpho",
-      "name": "モルフォチョウ",
-      "nameEn": "Blue Morpho",
-      "description": "息を呑むような青い輝きを持つ蝶。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 350,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 200,
+    "lovedByGods": []
+  },
+  {
+    "id": "blue_morpho",
+    "name": "Blue Morpho",
+    "nameJP": "モルフォチョウ",
+    "description": "息を呑むような青い輝きを持つ蝶。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/blue_morpho.png",
+    "spritePath": "assets/sprites/bug/blue_morpho.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "location": "forest",
-      "museumDescription": "メタリックブルーの翅が光を反射して輝く。",
-      "specialEffect": "purification_boost",
-      "godPreference": ["shirogane"],
-      "experienceGain": 35
-    },
-    {
-      "id": "birdwing_butterfly",
-      "name": "トリバネアゲハ",
-      "nameEn": "Birdwing Butterfly",
-      "description": "世界最大級の蝶。その大きさと美しさから「鳥の翼」と呼ばれる。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 800,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 5,
+      "size": "small"
+    },
+    "sellPrice": 350,
+    "lovedByGods": []
+  },
+  {
+    "id": "birdwing_butterfly",
+    "name": "Birdwing Butterfly",
+    "nameJP": "トリバネアゲハ",
+    "description": "世界最大級の蝶。その大きさと美しさから「鳥の翼」と呼ばれる。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/birdwing_butterfly.png",
+    "spritePath": "assets/sprites/bug/birdwing_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.02,
-      "location": "forest",
-      "requiresHighPurity": true,
-      "museumDescription": "鳥のような大きさと美しさを持つ伝説的な蝶。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["shirogane", "inari"],
-      "experienceGain": 50
+      "catchDifficulty": 5,
+      "size": "medium"
     },
-    {
-      "id": "cherry_blossom_butterfly",
-      "name": "桜蝶",
-      "nameEn": "Cherry Blossom Butterfly",
-      "description": "桜の花びらのような淡いピンクの蝶。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 250,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["spring"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 800,
+    "lovedByGods": []
+  },
+  {
+    "id": "cherry_blossom_butterfly",
+    "name": "Cherry Blossom Butterfly",
+    "nameJP": "桜蝶",
+    "description": "桜の花びらのような淡いピンクの蝶。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/cherry_blossom_butterfly.png",
+    "spritePath": "assets/sprites/bug/cherry_blossom_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "location": "sakura_grove",
-      "museumDescription": "桜の季節にのみ現れる幻想的な蝶。",
-      "specialEffect": "purification_boost",
-      "experienceGain": 30
-    },
-    {
-      "id": "emperor_butterfly",
-      "name": "オオムラサキ",
-      "nameEn": "Japanese Emperor Butterfly",
-      "description": "日本の国蝶。紫色の翅が美しい。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 300,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 4,
+      "size": "small"
+    },
+    "sellPrice": 250,
+    "lovedByGods": []
+  },
+  {
+    "id": "emperor_butterfly",
+    "name": "Japanese Emperor Butterfly",
+    "nameJP": "オオムラサキ",
+    "description": "日本の国蝶。紫色の翅が美しい。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/emperor_butterfly.png",
+    "spritePath": "assets/sprites/bug/emperor_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.07,
-      "location": "forest",
-      "museumDescription": "日本を代表する美しい蝶。雄の翅は鮮やかな紫色。",
-      "godPreference": ["amaterasu"],
-      "experienceGain": 35
+      "catchDifficulty": 4,
+      "size": "small"
     },
-    {
-      "id": "glasswing_butterfly",
-      "name": "ガラス翅蝶",
-      "nameEn": "Glasswing Butterfly",
-      "description": "透明な翅を持つ神秘的な蝶。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 280,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["morning"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 300,
+    "lovedByGods": []
+  },
+  {
+    "id": "glasswing_butterfly",
+    "name": "Glasswing Butterfly",
+    "nameJP": "ガラス翅蝶",
+    "description": "透明な翅を持つ神秘的な蝶。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/glasswing_butterfly.png",
+    "spritePath": "assets/sprites/bug/glasswing_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "location": "forest",
-      "museumDescription": "ガラスのように透明な翅が幻想的。",
-      "experienceGain": 32
-    },
-    {
-      "id": "sunset_moth",
-      "name": "夕焼け蛾",
-      "nameEn": "Sunset Moth",
-      "description": "夕焼けのような色彩の蛾。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 120,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
-      "spawnChance": 0.15,
-      "location": "flower_fields",
-      "museumDescription": "夕暮れ時に活動する美しい蛾。",
-      "experienceGain": 20
-    },
-    {
-      "id": "luna_moth",
-      "name": "オオミズアオ",
-      "nameEn": "Luna Moth",
-      "description": "淡い緑色の大型の蛾。月夜に舞う。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 400,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
-      "spawnChance": 0.06,
-      "location": "forest",
-      "museumDescription": "月光の下で輝く淡緑色の翅が神秘的。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["tsukuyomi"],
-      "experienceGain": 40
-    },
-    {
-      "id": "atlas_moth",
-      "name": "ヨナグニサン",
-      "nameEn": "Atlas Moth",
-      "description": "世界最大級の蛾。蛇の頭のような模様で敵を威嚇する。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 1000,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 5,
-      "spawnChance": 0.02,
-      "location": "forest",
-      "requiresHighPurity": true,
-      "museumDescription": "巨大な翅を持つ蛾の王者。蛇の頭のような模様がある。",
-      "specialEffect": "divine_essence_boost",
-      "experienceGain": 55
+      "size": "tiny"
     },
-    {
-      "id": "death_head_moth",
-      "name": "スズメガ",
-      "nameEn": "Death's Head Moth",
-      "description": "髑髏の模様を持つ不吉な蛾。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 110,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["night"],
-        "weather": ["cloudy"]
-      },
+    "sellPrice": 280,
+    "lovedByGods": []
+  },
+  {
+    "id": "sunset_moth",
+    "name": "Sunset Moth",
+    "nameJP": "夕焼け蛾",
+    "description": "夕焼けのような色彩の蛾。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/sunset_moth.png",
+    "spritePath": "assets/sprites/bug/sunset_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.15,
       "catchDifficulty": 3,
-      "spawnChance": 0.12,
-      "location": "forest",
-      "museumDescription": "背中に髑髏のような模様がある珍しい蛾。",
-      "experienceGain": 22
+      "size": "small"
     },
-    {
-      "id": "winter_moth",
-      "name": "冬蛾",
-      "nameEn": "Winter Moth",
-      "description": "冬にのみ現れる珍しい蛾。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 220,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["winter"],
-        "timeOfDay": ["night"],
-        "weather": ["clear", "snow"]
-      },
+    "sellPrice": 120,
+    "lovedByGods": []
+  },
+  {
+    "id": "luna_moth",
+    "name": "Luna Moth",
+    "nameJP": "オオミズアオ",
+    "description": "淡い緑色の大型の蛾。月夜に舞う。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/luna_moth.png",
+    "spritePath": "assets/sprites/bug/luna_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.06,
       "catchDifficulty": 4,
-      "spawnChance": 0.08,
-      "location": "forest",
-      "museumDescription": "寒い冬の夜に活動する不思議な蛾。",
-      "experienceGain": 28
+      "size": "medium"
     },
-    {
-      "id": "silk_moth",
-      "name": "カイコガ",
-      "nameEn": "Silk Moth",
-      "description": "絹糸を生産する有用な蛾。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 95,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
+    "sellPrice": 400,
+    "lovedByGods": []
+  },
+  {
+    "id": "atlas_moth",
+    "name": "Atlas Moth",
+    "nameJP": "ヨナグニサン",
+    "description": "世界最大級の蛾。蛇の頭のような模様で敵を威嚇する。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/atlas_moth.png",
+    "spritePath": "assets/sprites/bug/atlas_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.02,
+      "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 1000,
+    "lovedByGods": []
+  },
+  {
+    "id": "death_head_moth",
+    "name": "Death's Head Moth",
+    "nameJP": "スズメガ",
+    "description": "髑髏の模様を持つ不吉な蛾。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/death_head_moth.png",
+    "spritePath": "assets/sprites/bug/death_head_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "cloudy"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 110,
+    "lovedByGods": []
+  },
+  {
+    "id": "winter_moth",
+    "name": "Winter Moth",
+    "nameJP": "冬蛾",
+    "description": "冬にのみ現れる珍しい蛾。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/winter_moth.png",
+    "spritePath": "assets/sprites/bug/winter_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "winter"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "snow"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.08,
+      "catchDifficulty": 4,
+      "size": "tiny"
+    },
+    "sellPrice": 220,
+    "lovedByGods": []
+  },
+  {
+    "id": "silk_moth",
+    "name": "Silk Moth",
+    "nameJP": "カイコガ",
+    "description": "絹糸を生産する有用な蛾。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/silk_moth.png",
+    "spritePath": "assets/sprites/bug/silk_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.18,
-      "location": "garden",
-      "museumDescription": "古来より絹の生産に使われてきた。",
-      "experienceGain": 15,
-      "uses": ["crafting"]
+      "catchDifficulty": 2,
+      "size": "small"
     },
-    {
-      "id": "hawk_moth",
-      "name": "ホウジャク",
-      "nameEn": "Hawk Moth",
-      "description": "ホバリングしながら蜜を吸う蛾。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 85,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 95,
+    "lovedByGods": []
+  },
+  {
+    "id": "hawk_moth",
+    "name": "Hawk Moth",
+    "nameJP": "ホウジャク",
+    "description": "ホバリングしながら蜜を吸う蛾。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/hawk_moth.png",
+    "spritePath": "assets/sprites/bug/hawk_moth.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.14,
-      "location": "flower_fields",
-      "museumDescription": "空中で静止しながら花の蜜を吸う高速飛行の蛾。",
-      "experienceGain": 18
-    },
-    {
-      "id": "stag_beetle",
-      "name": "ノコギリクワガタ",
-      "nameEn": "Stag Beetle",
-      "description": "大きなノコギリ状の顎を持つクワガタムシ。夏の夜の樹液に集まる。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 150,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "small"
+    },
+    "sellPrice": 85,
+    "lovedByGods": []
+  },
+  {
+    "id": "stag_beetle",
+    "name": "Stag Beetle",
+    "nameJP": "ノコギリクワガタ",
+    "description": "大きなノコギリ状の顎を持つクワガタムシ。夏の夜の樹液に集まる。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/stag_beetle.png",
+    "spritePath": "assets/sprites/bug/stag_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.12,
-      "location": "tree",
-      "museumDescription": "樹液に集まる。雄は大きな顎で戦う。",
-      "experienceGain": 25
-    },
-    {
-      "id": "miyama_stag_beetle",
-      "name": "ミヤマクワガタ",
-      "nameEn": "Miyama Stag Beetle",
-      "description": "深山に住む立派なクワガタムシ。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 300,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
-      "spawnChance": 0.07,
-      "location": "tree",
-      "museumDescription": "山地に生息する大型のクワガタムシ。",
-      "experienceGain": 35
-    },
-    {
-      "id": "giant_stag_beetle",
-      "name": "オオクワガタ",
-      "nameEn": "Giant Stag Beetle",
-      "description": "クワガタムシの王者。非常に希少。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 1200,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
-      "spawnChance": 0.02,
-      "location": "tree",
-      "museumDescription": "黒いダイヤモンドと呼ばれる最高級のクワガタムシ。",
-      "godPreference": ["susanoo"],
-      "experienceGain": 60
-    },
-    {
-      "id": "rhinoceros_beetle",
-      "name": "カブトムシ",
-      "nameEn": "Rhinoceros Beetle",
-      "description": "日本を代表する立派な角を持つ昆虫。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 180,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
-      "spawnChance": 0.15,
-      "location": "tree",
-      "museumDescription": "夏の夜、樹液に集まる。子供たちに大人気。",
-      "experienceGain": 28
+      "size": "medium"
     },
-    {
-      "id": "hercules_beetle",
-      "name": "ヘラクレスオオカブト",
-      "nameEn": "Hercules Beetle",
-      "description": "世界最大級のカブトムシ。ヘラクレスの名に恥じぬ圧倒的な大きさ。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "huge",
-      "sellPrice": 1500,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["rain"]
-      },
+    "sellPrice": 150,
+    "lovedByGods": []
+  },
+  {
+    "id": "miyama_stag_beetle",
+    "name": "Miyama Stag Beetle",
+    "nameJP": "ミヤマクワガタ",
+    "description": "深山に住む立派なクワガタムシ。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/miyama_stag_beetle.png",
+    "spritePath": "assets/sprites/bug/miyama_stag_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.07,
+      "catchDifficulty": 4,
+      "size": "medium"
+    },
+    "sellPrice": 300,
+    "lovedByGods": []
+  },
+  {
+    "id": "giant_stag_beetle",
+    "name": "Giant Stag Beetle",
+    "nameJP": "オオクワガタ",
+    "description": "クワガタムシの王者。非常に希少。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/giant_stag_beetle.png",
+    "spritePath": "assets/sprites/bug/giant_stag_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.02,
       "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 1200,
+    "lovedByGods": []
+  },
+  {
+    "id": "rhinoceros_beetle",
+    "name": "Rhinoceros Beetle",
+    "nameJP": "カブトムシ",
+    "description": "日本を代表する立派な角を持つ昆虫。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/rhinoceros_beetle.png",
+    "spritePath": "assets/sprites/bug/rhinoceros_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.15,
+      "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 180,
+    "lovedByGods": []
+  },
+  {
+    "id": "hercules_beetle",
+    "name": "Hercules Beetle",
+    "nameJP": "ヘラクレスオオカブト",
+    "description": "世界最大級のカブトムシ。ヘラクレスの名に恥じぬ圧倒的な大きさ。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/hercules_beetle.png",
+    "spritePath": "assets/sprites/bug/hercules_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.01,
-      "location": "tree",
-      "requiresHighPurity": true,
-      "museumDescription": "カブトムシの王者。巨大な角と力を持つ。",
-      "specialEffect": "strength_boost",
-      "godPreference": ["susanoo"],
-      "experienceGain": 70
+      "catchDifficulty": 5,
+      "size": "huge"
     },
-    {
-      "id": "ladybug",
-      "name": "テントウムシ",
-      "nameEn": "Ladybug",
-      "description": "赤い背中に黒い斑点がある小さな虫。幸運を運ぶと言われる。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 30,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 1,
+    "sellPrice": 1500,
+    "lovedByGods": []
+  },
+  {
+    "id": "ladybug",
+    "name": "Ladybug",
+    "nameJP": "テントウムシ",
+    "description": "赤い背中に黒い斑点がある小さな虫。幸運を運ぶと言われる。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/ladybug.png",
+    "spritePath": "assets/sprites/bug/ladybug.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.35,
-      "location": "garden",
-      "museumDescription": "幸運の象徴とされる可愛らしい昆虫。",
-      "specialEffect": "luck_boost",
-      "experienceGain": 8
-    },
-    {
-      "id": "seven_spot_ladybug",
-      "name": "ナナホシテントウ",
-      "nameEn": "Seven-Spot Ladybug",
-      "description": "7つの斑点を持つテントウムシ。アブラムシを食べる庭の守り神。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 35,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 30,
+    "lovedByGods": []
+  },
+  {
+    "id": "seven_spot_ladybug",
+    "name": "Seven-Spot Ladybug",
+    "nameJP": "ナナホシテントウ",
+    "description": "7つの斑点を持つテントウムシ。アブラムシを食べる庭の守り神。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/seven_spot_ladybug.png",
+    "spritePath": "assets/sprites/bug/seven_spot_ladybug.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.32,
-      "location": "garden",
-      "museumDescription": "7つの黒い斑点が特徴。害虫を食べる益虫。",
-      "experienceGain": 9
+      "catchDifficulty": 1,
+      "size": "tiny"
     },
-    {
-      "id": "jewel_beetle",
-      "name": "タマムシ",
-      "nameEn": "Jewel Beetle",
-      "description": "虹色に輝く美しい甲虫。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 280,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 35,
+    "lovedByGods": []
+  },
+  {
+    "id": "jewel_beetle",
+    "name": "Jewel Beetle",
+    "nameJP": "タマムシ",
+    "description": "虹色に輝く美しい甲虫。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/jewel_beetle.png",
+    "spritePath": "assets/sprites/bug/jewel_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "location": "tree",
-      "museumDescription": "金属光沢の美しい翅を持つ。古来より装飾に使われた。",
-      "specialEffect": "purification_boost",
-      "experienceGain": 32
-    },
-    {
-      "id": "tiger_beetle",
-      "name": "ハンミョウ",
-      "nameEn": "Tiger Beetle",
-      "description": "鮮やかな色彩の俊敏な甲虫。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 75,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 4,
-      "spawnChance": 0.10,
-      "location": "path",
-      "museumDescription": "道案内をするように人の前を飛ぶことから道教えの別名がある。",
-      "experienceGain": 18
+      "size": "small"
     },
-    {
-      "id": "firefly",
-      "name": "ホタル",
-      "nameEn": "Firefly",
-      "description": "夏の夜に光を放つ幻想的な虫。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 120,
-      "behavior": "glowing",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 280,
+    "lovedByGods": []
+  },
+  {
+    "id": "tiger_beetle",
+    "name": "Tiger Beetle",
+    "nameJP": "ハンミョウ",
+    "description": "鮮やかな色彩の俊敏な甲虫。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/tiger_beetle.png",
+    "spritePath": "assets/sprites/bug/tiger_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.1,
+      "catchDifficulty": 4,
+      "size": "small"
+    },
+    "sellPrice": 75,
+    "lovedByGods": []
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "nameJP": "ホタル",
+    "description": "夏の夜に光を放つ幻想的な虫。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/firefly.png",
+    "spritePath": "assets/sprites/bug/firefly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "location": "river",
-      "museumDescription": "清流の近くで光りながら飛ぶ。夏の風物詩。",
-      "specialEffect": "purification_boost",
-      "experienceGain": 22
-    },
-    {
-      "id": "golden_firefly",
-      "name": "金蛍",
-      "nameEn": "Golden Firefly",
-      "description": "金色の光を放つ珍しいホタル。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 350,
-      "behavior": "glowing",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
-      "spawnChance": 0.05,
-      "location": "river",
-      "requiresHighPurity": true,
-      "museumDescription": "金色の光を放つ伝説のホタル。清浄な水辺にのみ現れる。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["shirogane", "mizuki"],
-      "experienceGain": 40
-    },
-    {
-      "id": "rainbow_firefly",
-      "name": "虹蛍",
-      "nameEn": "Rainbow Firefly",
-      "description": "七色の光を放つ神秘的なホタル。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 800,
-      "behavior": "glowing",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["rain"]
-      },
-      "catchDifficulty": 5,
-      "spawnChance": 0.02,
-      "location": "sacred_spring",
-      "requiresHighPurity": true,
-      "museumDescription": "虹色の光を放つ幻のホタル。神々の祝福を受けているという。",
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["shirogane", "tsukuyomi", "mizuki"],
-      "experienceGain": 55
-    },
-    {
-      "id": "dragonfly_red",
-      "name": "アカトンボ",
-      "nameEn": "Red Dragonfly",
-      "description": "赤いトンボ。秋の象徴。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 40,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.35,
-      "location": "pond",
-      "museumDescription": "秋になると体が赤く色づく。日本の原風景。",
-      "experienceGain": 10
-    },
-    {
-      "id": "dragonfly_green",
-      "name": "ギンヤンマ",
-      "nameEn": "Green Darner",
-      "description": "大型の緑色のトンボ。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 100,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
-      "spawnChance": 0.12,
-      "location": "pond",
-      "museumDescription": "大型で力強い飛行をする。メスは水辺に産卵する。",
-      "experienceGain": 20
+      "size": "tiny"
     },
-    {
-      "id": "dragonfly_emperor",
-      "name": "オニヤンマ",
-      "nameEn": "Emperor Dragonfly",
-      "description": "日本最大のトンボ。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 250,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 120,
+    "lovedByGods": []
+  },
+  {
+    "id": "golden_firefly",
+    "name": "Golden Firefly",
+    "nameJP": "金蛍",
+    "description": "金色の光を放つ珍しいホタル。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/golden_firefly.png",
+    "spritePath": "assets/sprites/bug/golden_firefly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.05,
       "catchDifficulty": 4,
+      "size": "tiny"
+    },
+    "sellPrice": 350,
+    "lovedByGods": []
+  },
+  {
+    "id": "rainbow_firefly",
+    "name": "Rainbow Firefly",
+    "nameJP": "虹蛍",
+    "description": "七色の光を放つ神秘的なホタル。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/rainbow_firefly.png",
+    "spritePath": "assets/sprites/bug/rainbow_firefly.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.02,
+      "catchDifficulty": 5,
+      "size": "tiny"
+    },
+    "sellPrice": 800,
+    "lovedByGods": []
+  },
+  {
+    "id": "dragonfly_red",
+    "name": "Red Dragonfly",
+    "nameJP": "アカトンボ",
+    "description": "赤いトンボ。秋の象徴。「夕焼け小焼けの赤とんぼ」で親しまれる。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/dragonfly_red.png",
+    "spritePath": "assets/sprites/bug/dragonfly_red.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.35,
+      "catchDifficulty": 2,
+      "size": "small"
+    },
+    "sellPrice": 40,
+    "lovedByGods": []
+  },
+  {
+    "id": "dragonfly_green",
+    "name": "Green Darner",
+    "nameJP": "ギンヤンマ",
+    "description": "大型の緑色のトンボ。「銀ヤンマ」の名は銀色に輝く腹部から。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/dragonfly_green.png",
+    "spritePath": "assets/sprites/bug/dragonfly_green.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
+      "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 100,
+    "lovedByGods": []
+  },
+  {
+    "id": "dragonfly_emperor",
+    "name": "Emperor Dragonfly",
+    "nameJP": "オニヤンマ",
+    "description": "日本最大のトンボ。「鬼ヤンマ」の名は圧倒的な大きさから。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/dragonfly_emperor.png",
+    "spritePath": "assets/sprites/bug/dragonfly_emperor.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.07,
-      "location": "river",
-      "museumDescription": "日本最大のトンボ。黄色と黒の縞模様が特徴。",
-      "experienceGain": 35
+      "catchDifficulty": 4,
+      "size": "large"
     },
-    {
-      "id": "damselfly",
-      "name": "イトトンボ",
-      "nameEn": "Damselfly",
-      "description": "細身の小さなトンボ。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 25,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.30,
-      "location": "pond",
-      "museumDescription": "細くて優雅な飛び方をする小型のトンボ。",
-      "experienceGain": 8
+    "sellPrice": 250,
+    "lovedByGods": []
+  },
+  {
+    "id": "damselfly",
+    "name": "Damselfly",
+    "nameJP": "イトトンボ",
+    "description": "細身の小さなトンボ。糸のように細い体が特徴的で可憐。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/damselfly.png",
+    "spritePath": "assets/sprites/bug/damselfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
     },
-    {
-      "id": "cicada_brown",
-      "name": "アブラゼミ",
-      "nameEn": "Brown Cicada",
-      "description": "夏を代表する鳴き声の大きな虫。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 35,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
+    "gameSettings": {
+      "spawnChance": 0.3,
       "catchDifficulty": 2,
-      "spawnChance": 0.40,
-      "location": "tree",
-      "museumDescription": "ジリジリと鳴く。夏の風物詩。",
-      "experienceGain": 10
+      "size": "tiny"
     },
-    {
-      "id": "cicada_min",
-      "name": "ミンミンゼミ",
-      "nameEn": "Min-Min Cicada",
-      "description": "ミーンミーンと鳴くセミ。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 40,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 25,
+    "lovedByGods": []
+  },
+  {
+    "id": "cicada_brown",
+    "name": "Brown Cicada",
+    "nameJP": "アブラゼミ",
+    "description": "夏を代表する鳴き声の大きな虫。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/cicada_brown.png",
+    "spritePath": "assets/sprites/bug/cicada_brown.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.4,
       "catchDifficulty": 2,
+      "size": "medium"
+    },
+    "sellPrice": 35,
+    "lovedByGods": []
+  },
+  {
+    "id": "cicada_min",
+    "name": "Min-Min Cicada",
+    "nameJP": "ミンミンゼミ",
+    "description": "ミーンミーンと鳴くセミ。その鳴き声は夏の代名詞。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/cicada_min.png",
+    "spritePath": "assets/sprites/bug/cicada_min.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.35,
-      "location": "tree",
-      "museumDescription": "特徴的な鳴き声が名前の由来。",
-      "experienceGain": 10
+      "catchDifficulty": 2,
+      "size": "medium"
     },
-    {
-      "id": "cicada_evening",
-      "name": "ヒグラシ",
-      "nameEn": "Evening Cicada",
-      "description": "朝夕に美しい声で鳴く。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 80,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["morning", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 40,
+    "lovedByGods": []
+  },
+  {
+    "id": "cicada_evening",
+    "name": "Evening Cicada",
+    "nameJP": "ヒグラシ",
+    "description": "朝夕に美しい声で鳴く。「カナカナ」という物悲しい音色が心に響く。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/cicada_evening.png",
+    "spritePath": "assets/sprites/bug/cicada_evening.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "location": "forest",
-      "museumDescription": "カナカナカナと物悲しい声で鳴く。",
-      "experienceGain": 18
-    },
-    {
-      "id": "cicada_giant",
-      "name": "クマゼミ",
-      "nameEn": "Giant Cicada",
-      "description": "大型で鳴き声の大きなセミ。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 90,
-      "behavior": "clinging",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 80,
+    "lovedByGods": []
+  },
+  {
+    "id": "cicada_giant",
+    "name": "Giant Cicada",
+    "nameJP": "クマゼミ",
+    "description": "大型で鳴き声の大きなセミ。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/cicada_giant.png",
+    "spritePath": "assets/sprites/bug/cicada_giant.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.12,
-      "location": "tree",
-      "museumDescription": "日本最大のセミ。シャンシャンと大きな声で鳴く。",
-      "experienceGain": 20
-    },
-    {
-      "id": "cricket",
-      "name": "エンマコオロギ",
-      "nameEn": "Cricket",
-      "description": "秋の夜に鳴く虫。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 30,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.30,
-      "location": "grass",
-      "museumDescription": "コロコロリーと美しい声で鳴く。",
-      "experienceGain": 10
-    },
-    {
-      "id": "bell_cricket",
-      "name": "スズムシ",
-      "nameEn": "Bell Cricket",
-      "description": "鈴のような美しい音色で鳴く。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 75,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["evening", "night"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "large"
+    },
+    "sellPrice": 90,
+    "lovedByGods": []
+  },
+  {
+    "id": "cricket",
+    "name": "Cricket",
+    "nameJP": "エンマコオロギ",
+    "description": "秋の夜に鳴く虫。コロコロリーという音色が秋の風情を醸し出す。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/cricket.png",
+    "spritePath": "assets/sprites/bug/cricket.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.3,
+      "catchDifficulty": 2,
+      "size": "small"
+    },
+    "sellPrice": 30,
+    "lovedByGods": []
+  },
+  {
+    "id": "bell_cricket",
+    "name": "Bell Cricket",
+    "nameJP": "スズムシ",
+    "description": "鈴のような美しい音色で鳴く。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/bell_cricket.png",
+    "spritePath": "assets/sprites/bug/bell_cricket.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 18,
+      "timeEnd": 23,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "location": "grass",
-      "museumDescription": "リーンリーンと澄んだ音で鳴く。古くから愛でられてきた。",
-      "specialEffect": "luck_boost",
-      "experienceGain": 18
+      "catchDifficulty": 3,
+      "size": "small"
     },
-    {
-      "id": "grasshopper",
-      "name": "バッタ",
-      "nameEn": "Grasshopper",
-      "description": "草むらによくいる跳ねる虫。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 20,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 2,
-      "spawnChance": 0.40,
-      "location": "grass",
-      "museumDescription": "高く跳ねることができる。後脚が発達している。",
-      "experienceGain": 8
+    "sellPrice": 75,
+    "lovedByGods": []
+  },
+  {
+    "id": "grasshopper",
+    "name": "Grasshopper",
+    "nameJP": "バッタ",
+    "description": "草むらによくいる跳ねる虫。発達した後脚で力強く跳躍する。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/grasshopper.png",
+    "spritePath": "assets/sprites/bug/grasshopper.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
     },
-    {
-      "id": "locust",
-      "name": "イナゴ",
-      "nameEn": "Locust",
-      "description": "水田によくいる食用にもなる虫。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 25,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "gameSettings": {
+      "spawnChance": 0.4,
       "catchDifficulty": 2,
+      "size": "small"
+    },
+    "sellPrice": 20,
+    "lovedByGods": []
+  },
+  {
+    "id": "locust",
+    "name": "Locust",
+    "nameJP": "イナゴ",
+    "description": "水田によくいる食用にもなる虫。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/locust.png",
+    "spritePath": "assets/sprites/bug/locust.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.35,
-      "location": "rice_paddy",
-      "museumDescription": "稲によくつく。佃煮として食べられる。",
-      "experienceGain": 9,
-      "uses": ["cooking"]
+      "catchDifficulty": 2,
+      "size": "small"
     },
-    {
-      "id": "katydid",
-      "name": "キリギリス",
-      "nameEn": "Katydid",
-      "description": "鋭い鳴き声を出す大型のキリギリス。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 70,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 25,
+    "lovedByGods": []
+  },
+  {
+    "id": "katydid",
+    "name": "Katydid",
+    "nameJP": "キリギリス",
+    "description": "鋭い鳴き声を出す大型のキリギリス。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/katydid.png",
+    "spritePath": "assets/sprites/bug/katydid.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.12,
-      "location": "grass",
-      "museumDescription": "チョンギースと鋭く鳴く。肉食性が強い。",
-      "experienceGain": 16
-    },
-    {
-      "id": "mantis",
-      "name": "カマキリ",
-      "nameEn": "Praying Mantis",
-      "description": "鎌のような前脚を持つ肉食昆虫。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 95,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 70,
+    "lovedByGods": []
+  },
+  {
+    "id": "mantis",
+    "name": "Praying Mantis",
+    "nameJP": "カマキリ",
+    "description": "鎌のような前脚を持つ肉食昆虫。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/mantis.png",
+    "spritePath": "assets/sprites/bug/mantis.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.13,
-      "location": "grass",
-      "museumDescription": "鎌のような前脚で獲物を捕らえる。",
-      "experienceGain": 20
+      "catchDifficulty": 3,
+      "size": "large"
     },
-    {
-      "id": "giant_mantis",
-      "name": "オオカマキリ",
-      "nameEn": "Giant Mantis",
-      "description": "日本最大のカマキリ。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 180,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 4,
+    "sellPrice": 95,
+    "lovedByGods": []
+  },
+  {
+    "id": "giant_mantis",
+    "name": "Giant Mantis",
+    "nameJP": "オオカマキリ",
+    "description": "日本最大のカマキリ。首を180度回転させて獲物を狙う狩人。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/giant_mantis.png",
+    "spritePath": "assets/sprites/bug/giant_mantis.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.08,
-      "location": "forest",
-      "museumDescription": "大型で狩りの名手。首を180度回せる。",
-      "experienceGain": 28
+      "catchDifficulty": 4,
+      "size": "large"
     },
-    {
-      "id": "orchid_mantis",
-      "name": "ハナカマキリ",
-      "nameEn": "Orchid Mantis",
-      "description": "花に擬態する美しいカマキリ。",
-      "rarity": "legendary",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 900,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 180,
+    "lovedByGods": []
+  },
+  {
+    "id": "orchid_mantis",
+    "name": "Orchid Mantis",
+    "nameJP": "ハナカマキリ",
+    "description": "花に擬態する美しいカマキリ。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/orchid_mantis.png",
+    "spritePath": "assets/sprites/bug/orchid_mantis.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.02,
-      "location": "flower_fields",
-      "requiresHighPurity": true,
-      "museumDescription": "蘭の花に擬態する驚異的な美しさを持つカマキリ。",
-      "specialEffect": "purification_boost",
-      "godPreference": ["shirogane"],
-      "experienceGain": 50
+      "catchDifficulty": 5,
+      "size": "medium"
     },
-    {
-      "id": "honeybee",
-      "name": "ミツバチ",
-      "nameEn": "Honeybee",
-      "description": "蜜を集める働き者の蜂。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 35,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning", "day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 900,
+    "lovedByGods": []
+  },
+  {
+    "id": "honeybee",
+    "name": "Honeybee",
+    "nameJP": "ミツバチ",
+    "description": "蜜を集める働き者の蜂。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/honeybee.png",
+    "spritePath": "assets/sprites/bug/honeybee.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.3,
       "catchDifficulty": 2,
-      "spawnChance": 0.30,
-      "location": "flower_fields",
-      "museumDescription": "花の蜜を集めて蜂蜜を作る。受粉の役割も果たす。",
-      "experienceGain": 10,
-      "uses": ["offerings"]
+      "size": "tiny"
     },
-    {
-      "id": "bumblebee",
-      "name": "クマバチ",
-      "nameEn": "Bumblebee",
-      "description": "大きくて丸い体の蜂。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 65,
-      "behavior": "flying",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 35,
+    "lovedByGods": []
+  },
+  {
+    "id": "bumblebee",
+    "name": "Bumblebee",
+    "nameJP": "クマバチ",
+    "description": "大きくて丸い体の蜂。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/bumblebee.png",
+    "spritePath": "assets/sprites/bug/bumblebee.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.15,
-      "location": "flower_fields",
-      "museumDescription": "ブーンという大きな羽音が特徴。穴を掘って巣を作る。",
-      "experienceGain": 16
+      "catchDifficulty": 3,
+      "size": "small"
     },
-    {
-      "id": "hornet",
-      "name": "スズメバチ",
-      "nameEn": "Hornet",
-      "description": "攻撃的で危険な大型の蜂。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 110,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 65,
+    "lovedByGods": []
+  },
+  {
+    "id": "hornet",
+    "name": "Hornet",
+    "nameJP": "スズメバチ",
+    "description": "攻撃的で危険な大型の蜂。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/hornet.png",
+    "spritePath": "assets/sprites/bug/hornet.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.1,
       "catchDifficulty": 4,
-      "spawnChance": 0.10,
-      "location": "forest",
-      "museumDescription": "非常に攻撃的。刺されると危険。",
-      "experienceGain": 22
+      "size": "medium"
     },
-    {
-      "id": "giant_hornet",
-      "name": "オオスズメバチ",
-      "nameEn": "Giant Hornet",
-      "description": "世界最大のスズメバチ。非常に危険。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 220,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 110,
+    "lovedByGods": []
+  },
+  {
+    "id": "giant_hornet",
+    "name": "Giant Hornet",
+    "nameJP": "オオスズメバチ",
+    "description": "世界最大のスズメバチ。非常に危険。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/giant_hornet.png",
+    "spritePath": "assets/sprites/bug/giant_hornet.png",
+    "spawnConditions": {
+      "seasons": [
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "location": "forest",
-      "museumDescription": "世界最大のスズメバチ。極めて危険だが生態系に重要。",
-      "experienceGain": 30
+      "catchDifficulty": 5,
+      "size": "large"
     },
-    {
-      "id": "ant",
-      "name": "アリ",
-      "nameEn": "Ant",
-      "description": "集団で行動する働き者。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 10,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 1,
+    "sellPrice": 220,
+    "lovedByGods": []
+  },
+  {
+    "id": "ant",
+    "name": "Ant",
+    "nameJP": "アリ",
+    "description": "集団で行動する働き者。高度な社会性を持つ昆虫の代表格。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/ant.png",
+    "spritePath": "assets/sprites/bug/ant.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.45,
-      "location": "ground",
-      "museumDescription": "社会性昆虫。女王を中心とした社会を作る。",
-      "experienceGain": 5
-    },
-    {
-      "id": "carpenter_ant",
-      "name": "オオアリ",
-      "nameEn": "Carpenter Ant",
-      "description": "大型のアリ。木に巣を作る。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 15,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 10,
+    "lovedByGods": []
+  },
+  {
+    "id": "carpenter_ant",
+    "name": "Carpenter Ant",
+    "nameJP": "オオアリ",
+    "description": "大型のアリ。木に巣を作る。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/carpenter_ant.png",
+    "spritePath": "assets/sprites/bug/carpenter_ant.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.35,
-      "location": "tree",
-      "museumDescription": "木材に穴を掘って巣を作る大型のアリ。",
-      "experienceGain": 6
+      "catchDifficulty": 1,
+      "size": "tiny"
     },
-    {
-      "id": "leafcutter_ant",
-      "name": "ハキリアリ",
-      "nameEn": "Leafcutter Ant",
-      "description": "葉を切り取って運ぶアリ。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 50,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 15,
+    "lovedByGods": []
+  },
+  {
+    "id": "leafcutter_ant",
+    "name": "Leafcutter Ant",
+    "nameJP": "ハキリアリ",
+    "description": "葉を切り取って運ぶアリ。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/leafcutter_ant.png",
+    "spritePath": "assets/sprites/bug/leafcutter_ant.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.12,
       "catchDifficulty": 2,
-      "spawnChance": 0.12,
-      "location": "forest",
-      "museumDescription": "葉を切り取ってキノコを栽培する賢いアリ。",
-      "experienceGain": 12
+      "size": "tiny"
     },
-    {
-      "id": "walking_stick",
-      "name": "ナナフシ",
-      "nameEn": "Walking Stick",
-      "description": "枝に擬態する細長い虫。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 80,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
+    "sellPrice": 50,
+    "lovedByGods": []
+  },
+  {
+    "id": "walking_stick",
+    "name": "Walking Stick",
+    "nameJP": "ナナフシ",
+    "description": "枝に擬態する細長い虫。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/walking_stick.png",
+    "spritePath": "assets/sprites/bug/walking_stick.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.1,
       "catchDifficulty": 4,
-      "spawnChance": 0.10,
-      "location": "tree",
-      "museumDescription": "木の枝そっくりに擬態する。見つけるのが難しい。",
-      "experienceGain": 18
+      "size": "medium"
     },
-    {
-      "id": "leaf_insect",
-      "name": "コノハムシ",
-      "nameEn": "Leaf Insect",
-      "description": "葉に擬態する驚異的な虫。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 260,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 80,
+    "lovedByGods": []
+  },
+  {
+    "id": "leaf_insect",
+    "name": "Leaf Insect",
+    "nameJP": "コノハムシ",
+    "description": "葉に擬態する驚異的な虫。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/leaf_insect.png",
+    "spritePath": "assets/sprites/bug/leaf_insect.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "location": "forest",
-      "museumDescription": "葉と見分けがつかないほど完璧な擬態。",
-      "experienceGain": 35
+      "catchDifficulty": 5,
+      "size": "medium"
     },
-    {
-      "id": "centipede",
-      "name": "ムカデ",
-      "nameEn": "Centipede",
-      "description": "多数の脚を持つ節足動物。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 60,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["night"],
-        "weather": ["rain"]
-      },
-      "catchDifficulty": 3,
+    "sellPrice": 260,
+    "lovedByGods": []
+  },
+  {
+    "id": "centipede",
+    "name": "Centipede",
+    "nameJP": "ムカデ",
+    "description": "多数の脚を持つ節足動物。毒を持つため取り扱い注意。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/centipede.png",
+    "spritePath": "assets/sprites/bug/centipede.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.14,
-      "location": "ground",
-      "museumDescription": "毒を持つ。湿った場所を好む。",
-      "experienceGain": 15
-    },
-    {
-      "id": "pill_bug",
-      "name": "ダンゴムシ",
-      "nameEn": "Pill Bug",
-      "description": "丸まることができる小さな虫。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 12,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["spring", "summer", "autumn"],
-        "timeOfDay": ["day"],
-        "weather": ["clear", "rain"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.42,
-      "location": "ground",
-      "museumDescription": "危険を感じると丸くなる。実は甲殻類の仲間。",
-      "experienceGain": 5
-    },
-    {
-      "id": "snail",
-      "name": "カタツムリ",
-      "nameEn": "Snail",
-      "description": "殻を背負うゆっくり動く軟体動物。",
-      "rarity": "common",
-      "category": "bug",
-      "size": "tiny",
-      "sellPrice": 18,
-      "behavior": "crawling",
-      "availability": {
-        "seasons": ["spring", "summer"],
-        "timeOfDay": ["morning"],
-        "weather": ["rain"]
-      },
-      "catchDifficulty": 1,
-      "spawnChance": 0.38,
-      "location": "garden",
-      "museumDescription": "雨の日によく見られる。渦巻きの殻が特徴。",
-      "experienceGain": 6
-    },
-    {
-      "id": "spider_garden",
-      "name": "ジョロウグモ",
-      "nameEn": "Garden Spider",
-      "description": "美しい模様の大型のクモ。",
-      "rarity": "uncommon",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 70,
-      "behavior": "hiding",
-      "availability": {
-        "seasons": ["summer", "autumn"],
-        "timeOfDay": ["day", "evening"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 3,
+      "size": "medium"
+    },
+    "sellPrice": 60,
+    "lovedByGods": []
+  },
+  {
+    "id": "pill_bug",
+    "name": "Pill Bug",
+    "nameJP": "ダンゴムシ",
+    "description": "丸まることができる小さな虫。実は昆虫ではなく甲殻類の仲間。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/pill_bug.png",
+    "spritePath": "assets/sprites/bug/pill_bug.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear",
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.42,
+      "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 12,
+    "lovedByGods": []
+  },
+  {
+    "id": "snail",
+    "name": "Snail",
+    "nameJP": "カタツムリ",
+    "description": "殻を背負うゆっくり動く軟体動物。",
+    "category": "bug",
+    "rarity": "common",
+    "iconPath": "assets/icons/bug/snail.png",
+    "spritePath": "assets/sprites/bug/snail.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 11,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
+      "spawnChance": 0.38,
+      "catchDifficulty": 1,
+      "size": "tiny"
+    },
+    "sellPrice": 18,
+    "lovedByGods": []
+  },
+  {
+    "id": "spider_garden",
+    "name": "Garden Spider",
+    "nameJP": "ジョロウグモ",
+    "description": "美しい模様の大型のクモ。",
+    "category": "bug",
+    "rarity": "uncommon",
+    "iconPath": "assets/icons/bug/spider_garden.png",
+    "spritePath": "assets/sprites/bug/spider_garden.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer",
+        "autumn"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.12,
-      "location": "garden",
-      "museumDescription": "黄色と黒の縞模様が美しい。大きな巣を張る。",
-      "experienceGain": 16
+      "catchDifficulty": 3,
+      "size": "small"
     },
-    {
-      "id": "tarantula",
-      "name": "タランチュラ",
-      "nameEn": "Tarantula",
-      "description": "大型で毛深いクモ。危険。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 300,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
-      "catchDifficulty": 5,
+    "sellPrice": 70,
+    "lovedByGods": []
+  },
+  {
+    "id": "tarantula",
+    "name": "Tarantula",
+    "nameJP": "タランチュラ",
+    "description": "大型で毛深いクモ。危険。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/tarantula.png",
+    "spritePath": "assets/sprites/bug/tarantula.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.05,
-      "location": "ground",
-      "museumDescription": "大型の毒グモ。攻撃的で捕獲には注意が必要。",
-      "experienceGain": 35
-    },
-    {
-      "id": "scorpion",
-      "name": "サソリ",
-      "nameEn": "Scorpion",
-      "description": "尾に毒針を持つ節足動物。",
-      "rarity": "rare",
-      "category": "bug",
-      "size": "medium",
-      "sellPrice": 280,
-      "behavior": "aggressive",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 300,
+    "lovedByGods": []
+  },
+  {
+    "id": "scorpion",
+    "name": "Scorpion",
+    "nameJP": "サソリ",
+    "description": "尾に毒針を持つ節足動物。",
+    "category": "bug",
+    "rarity": "rare",
+    "iconPath": "assets/icons/bug/scorpion.png",
+    "spritePath": "assets/sprites/bug/scorpion.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.06,
-      "location": "ground",
-      "museumDescription": "尾の先に毒針を持つ危険な生物。",
-      "experienceGain": 32
-    },
-    {
-      "id": "rainbow_stag_beetle",
-      "name": "虹鍬形虫",
-      "nameEn": "Rainbow Stag Beetle",
-      "description": "虹色に輝く伝説のクワガタムシ。",
-      "rarity": "mythical",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 5000,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["night"],
-        "weather": ["rain"]
-      },
       "catchDifficulty": 5,
+      "size": "medium"
+    },
+    "sellPrice": 280,
+    "lovedByGods": []
+  },
+  {
+    "id": "rainbow_stag_beetle",
+    "name": "Rainbow Stag Beetle",
+    "nameJP": "虹鍬形虫",
+    "description": "虹色に輝く伝説のクワガタムシ。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/rainbow_stag_beetle.png",
+    "spritePath": "assets/sprites/bug/rainbow_stag_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 19,
+      "timeEnd": 5,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "rain"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.003,
-      "location": "sacred_tree",
-      "requiresHighPurity": true,
-      "requiresFullMoon": true,
-      "cannotSell": true,
-      "museumDescription": "虹色に輝く神秘的なクワガタムシ。神々の祝福を受けた存在。",
-      "uniqueReward": {
-        "type": "blessing",
-        "id": "rainbow_blessing",
-        "description": "永続的に虫採集の成功率 +20%、レア種出現率 +10%"
-      },
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["shirogane", "susanoo"],
-      "experienceGain": 100
-    },
-    {
-      "id": "spirit_butterfly",
-      "name": "精霊蝶",
-      "nameEn": "Spirit Butterfly",
-      "description": "精霊が宿る神聖な蝶。",
-      "rarity": "mythical",
-      "category": "bug",
-      "size": "small",
-      "sellPrice": 8000,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["spring"],
-        "timeOfDay": ["dawn"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 5000,
+    "lovedByGods": []
+  },
+  {
+    "id": "spirit_butterfly",
+    "name": "Spirit Butterfly",
+    "nameJP": "精霊蝶",
+    "description": "精霊が宿る神聖な蝶。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/spirit_butterfly.png",
+    "spritePath": "assets/sprites/bug/spirit_butterfly.png",
+    "spawnConditions": {
+      "seasons": [
+        "spring"
+      ],
+      "timeStart": 5,
+      "timeEnd": 7,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.002,
-      "location": "sacred_spring",
-      "requiresHighPurity": true,
-      "cannotSell": true,
-      "museumDescription": "精霊が宿る神聖な蝶。捕まえた者に神々の祝福をもたらす。",
-      "uniqueReward": {
-        "type": "blessing",
-        "id": "spirit_blessing",
-        "description": "永続的に全収集活動の経験値 +25%"
-      },
-      "specialEffect": "purification_boost",
-      "godPreference": ["shirogane", "tsukuyomi", "amaterasu"],
-      "experienceGain": 120
-    },
-    {
-      "id": "phoenix_beetle",
-      "name": "不死鳥甲虫",
-      "nameEn": "Phoenix Beetle",
-      "description": "炎のような輝きを持つ伝説の甲虫。",
-      "rarity": "mythical",
-      "category": "bug",
-      "size": "large",
-      "sellPrice": 10000,
-      "behavior": "graceful",
-      "availability": {
-        "seasons": ["summer"],
-        "timeOfDay": ["day"],
-        "weather": ["clear"]
-      },
       "catchDifficulty": 5,
+      "size": "small"
+    },
+    "sellPrice": 8000,
+    "lovedByGods": []
+  },
+  {
+    "id": "phoenix_beetle",
+    "name": "Phoenix Beetle",
+    "nameJP": "不死鳥甲虫",
+    "description": "炎のような輝きを持つ伝説の甲虫。",
+    "category": "bug",
+    "rarity": "legendary",
+    "iconPath": "assets/icons/bug/phoenix_beetle.png",
+    "spritePath": "assets/sprites/bug/phoenix_beetle.png",
+    "spawnConditions": {
+      "seasons": [
+        "summer"
+      ],
+      "timeStart": 6,
+      "timeEnd": 18,
+      "locations": [
+        "pond"
+      ],
+      "weather": [
+        "clear"
+      ]
+    },
+    "gameSettings": {
       "spawnChance": 0.001,
-      "location": "sacred_tree",
-      "requiresHighPurity": true,
-      "requiresSpecialEvent": "summer_solstice",
-      "cannotSell": true,
-      "museumDescription": "不死鳥の化身とされる伝説の甲虫。捕獲は奇跡に等しい。",
-      "uniqueReward": {
-        "type": "blessing",
-        "id": "phoenix_blessing",
-        "description": "永続的に全能力値 +15%、幸運 +20"
-      },
-      "specialEffect": "divine_essence_boost",
-      "godPreference": ["amaterasu", "susanoo"],
-      "experienceGain": 150
-    }
-  ]
-}
+      "catchDifficulty": 5,
+      "size": "large"
+    },
+    "sellPrice": 10000,
+    "lovedByGods": []
+  }
+]

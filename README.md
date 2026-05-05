@@ -209,14 +209,15 @@ KusunokiGarden/
   - ✅ GameManagerへの統合完了
 
 ### 次のステップ（優先度順）
+- [ ] **P0: シーン作成** ⭐ 次のステップ
+  - [ ] 全10シーンの作成（Bootstrapパターン使用）
+  - [ ] UI自動生成の確認
+  - [ ] シーン遷移テスト
+  - 📘 詳細: **COMPLETE_SCENE_GUIDE.md** 参照
 - [ ] **P1: ビジュアル・3Dモデル**
   - [ ] 神様のキャラクターモデル/スプライト
   - [ ] 魚・虫のモデル/アニメーション
   - [ ] 庭園タイル・装飾品のプレハブ
-- [ ] **P2: シーン構築**
-  - [ ] メインゲームシーン
-  - [ ] 庭園3Dビュー
-  - [ ] カメラコントロール
 - [ ] **P2: 残りのシステム**
   - [ ] Foraging & Gathering System（採集システム）
   - [ ] Tool Upgrade System（ツールアップグレード）
@@ -248,25 +249,29 @@ KusunokiGarden/
 
 ### 開発を始める
 
-#### 1. メインシーンの作成
+#### 1. シーンの作成 ⭐ 次のステップ
 
-`assets/scenes/Main.scene` を作成し、以下のノードを追加:
+全10シーンをBootstrapパターンで作成します。
 
+**📘 詳細ガイド**: `COMPLETE_SCENE_GUIDE.md` を参照
+
+**クイックスタート** (最小構成 - 20分):
+1. **Startup** シーン - ゲーム起動・初期化
+2. **MainMenu** シーン - タイトル画面
+3. **Garden** シーン - メインゲーム
+
+各シーンの構造:
 ```
 Scene
-└── GameManager (空のノード)
-    └── GameManager.ts コンポーネントをアタッチ
+├── Main Camera (デフォルト)
+└── Canvas
+    └── BootstrapNode
+        └── [Bootstrap Component]
 ```
 
-#### 2. UIの実装
+**重要**: UIは手動で作成不要！RuntimeUIBuilderが自動生成します。
 
-`assets/scripts/ui/` に以下のUIコンポーネントを作成:
-- `MainHUD.ts` - 時間、通貨、リソース表示
-- `InventoryUI.ts` - インベントリ画面
-- `CollectionBookUI.ts` - 図鑑画面
-- `FishingUI.ts` - 釣りミニゲーム画面
-
-#### 3. 3Dモデル/スプライトの追加
+#### 2. 3Dモデル/スプライトの追加
 
 `assets/textures/` にアセットを配置:
 - `gods/` - 神様のスプライト
@@ -346,6 +351,9 @@ EventManager.instance.on('god_arrived', (god) => {
 
 - **GAME_DESIGN.md** - 詳細なゲームデザインドキュメント
 - **IMPLEMENTATION_STATUS.md** - 実装状況レポート（必読！）
+- **QUICK_START.md** - クイックスタートガイド
+- **COMPLETE_SCENE_GUIDE.md** - 全10シーン作成ガイド（詳細版）⭐ NEW
+- **SCENE_QUICK_REFERENCE.md** - シーン作成クイックリファレンス ⭐ NEW
 - **SAVE_LOAD_SYSTEM.md** - セーブ/ロードシステム詳細
 - [Cocos Creator ドキュメント](https://docs.cocos.com/creator/3.8/manual/ja/)
 - [TypeScript ドキュメント](https://www.typescriptlang.org/docs/)
@@ -388,6 +396,7 @@ EventManager.instance.on('god_arrived', (god) => {
 
 ---
 
-**最終更新**: 2026-04-07
-**バージョン**: 0.2.0-alpha
-**ステータス**: プロトタイプ開発中（✅ Phase 1-3完了 - コアシステム実装済み）
+**最終更新**: 2026-04-18
+**バージョン**: 0.3.0-alpha
+**ステータス**: シーン作成準備完了（✅ 全コードシステム実装済み - シーン作成のみ）
+**次のステップ**: COMPLETE_SCENE_GUIDE.md を参照してシーン作成

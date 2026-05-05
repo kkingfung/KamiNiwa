@@ -1,4 +1,4 @@
-import { _decorator, sys } from 'cc';
+import { _decorator, sys, resources, JsonAsset } from 'cc';
 import { PlayerData } from '../models/PlayerData';
 import { GodData } from '../models/GodData';
 import { OfferingData } from '../models/OfferingData';
@@ -84,21 +84,130 @@ export class DataManager {
      * ゲーム設定データをロード（JSONファイルから）
      */
     private async loadGameConfigs(): Promise<void> {
-        // TODO: resources.loadを使用してJSONファイルを読み込む
-        // 今はデフォルトデータを作成
+        console.log('[DataManager] Loading game configs from JSON files...');
 
-        console.log('[DataManager] Loading game configs...');
+        try {
+            // 採集物データをロード
+            await this.loadCollectibles();
 
-        // デフォルト神データを作成
-        this.createDefaultGods();
+            // 神データをロード
+            await this.loadGods();
 
-        // デフォルト供物データを作成
-        this.createDefaultOfferings();
+            // 供物データをロード
+            await this.loadOfferings();
 
-        // デフォルト採集物データを作成
-        this.createDefaultCollectibles();
+            console.log('[DataManager] Game configs loaded successfully.');
+        } catch (error) {
+            console.error('[DataManager] Failed to load game configs:', error);
+            console.log('[DataManager] Falling back to creating default data...');
 
-        console.log('[DataManager] Game configs loaded.');
+            // フォールバック: デフォルトデータを作成
+            this.createDefaultGods();
+            this.createDefaultOfferings();
+            this.createDefaultCollectibles();
+        }
+    }
+
+    /**
+     * 採集物データをJSON ファイルからロード
+     */
+    private async loadCollectibles(): Promise<void> {
+        return new Promise((resolve, reject) => {
+            resources.load('data/collectibles', JsonAsset, (err, jsonAsset) => {
+                if (err) {
+                    console.error('[DataManager] Failed to load collectibles.json:', err);
+                    reject(err);
+                    return;
+                }
+
+                try {
+                    const collectiblesData = jsonAsset.json;
+                    if (!Array.isArray(collectiblesData)) {
+                        throw new Error('collectibles.json must contain an array');
+                    }
+
+                    this._collectibleDatabase.clear();
+                    for (const itemJson of collectiblesData) {
+                        const collectible = CollectibleData.fromJSON(itemJson);
+                        this._collectibleDatabase.set(collectible.id, collectible);
+                    }
+
+                    console.log(`[DataManager] Loaded ${this._collectibleDatabase.size} collectibles from JSON.`);
+                    resolve();
+                } catch (error) {
+                    console.error('[DataManager] Error parsing collectibles.json:', error);
+                    reject(error);
+                }
+            });
+        });
+    }
+
+    /**
+     * 神データをJSONファイルからロード
+     */
+    private async loadGods(): Promise<void> {
+        return new Promise((resolve, reject) => {
+            resources.load('data/gods', JsonAsset, (err, jsonAsset) => {
+                if (err) {
+                    console.error('[DataManager] Failed to load gods.json:', err);
+                    reject(err);
+                    return;
+                }
+
+                try {
+                    const godsData = jsonAsset.json;
+                    if (!Array.isArray(godsData)) {
+                        throw new Error('gods.json must contain an array');
+                    }
+
+                    this._godDatabase.clear();
+                    for (const godJson of godsData) {
+                        const god = GodData.fromJSON(godJson);
+                        this._godDatabase.set(god.id, god);
+                    }
+
+                    console.log(`[DataManager] Loaded ${this._godDatabase.size} gods from JSON.`);
+                    resolve();
+                } catch (error) {
+                    console.error('[DataManager] Error parsing gods.json:', error);
+                    reject(error);
+                }
+            });
+        });
+    }
+
+    /**
+     * 供物データをJSONファイルからロード
+     */
+    private async loadOfferings(): Promise<void> {
+        return new Promise((resolve, reject) => {
+            resources.load('data/offerings', JsonAsset, (err, jsonAsset) => {
+                if (err) {
+                    console.error('[DataManager] Failed to load offerings.json:', err);
+                    reject(err);
+                    return;
+                }
+
+                try {
+                    const offeringsData = jsonAsset.json;
+                    if (!Array.isArray(offeringsData)) {
+                        throw new Error('offerings.json must contain an array');
+                    }
+
+                    this._offeringDatabase.clear();
+                    for (const offeringJson of offeringsData) {
+                        const offering = OfferingData.fromJSON(offeringJson);
+                        this._offeringDatabase.set(offering.id, offering);
+                    }
+
+                    console.log(`[DataManager] Loaded ${this._offeringDatabase.size} offerings from JSON.`);
+                    resolve();
+                } catch (error) {
+                    console.error('[DataManager] Error parsing offerings.json:', error);
+                    reject(error);
+                }
+            });
+        });
     }
 
     /**
